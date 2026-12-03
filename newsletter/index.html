@@ -32,15 +32,15 @@
 <section class="papers-list" id="papersList"><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 01, 2026</span>
+<span class="date">Dec 02, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">GPSW: a toolkit for Global Protein Stability profiling data analysis</h2>
-<p class="paper-authors">Wit, N., Coates, H. W., +1 author, Nathan, J. A.</p>
+<h2 class="paper-title">OmniK: Prediction of Lysine Post-Translational Modification States and Analysis of Cross-Talk Candidates Based on Multimodal Deep Learning</h2>
+<p class="paper-authors">Chi, Y., Peng, j., +11 authors, Ke, Y.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Motivation Dynamic regulation of the proteome is essential for cellular homeostasis, and its dysregulation underlies diverse human diseases. Global Protein Stability (GPS) profiling enables multiplexed, systems-level quantification of proteome turnover using fluorescent reporter libraries. However, no bioinformatic software exists for the analysis of this type of data. Results Here we describe GPSW, a dedicated Python package that implements the Snakemake workflow management system to deliver reproducible and scalable analysis of GPS profiling data. GPSW automatically generates extensive quality control metrics and essential summary statistics. In GPS libraries, each open reading frame (ORF) is represented by multiple reporter constructs carrying unique DNA barcodes, which act as independent measurements of the same protein. To minimise misclassification of differentially stable ORFs, GPSW optionally excludes barcodes whose reads are split between two separate sorting bins ("twin peaks"), which are unlikely to reflect a genuine biological effect. In a re-analysis of a published GPS profiling screen using the pan-Cullin-RING E3 ubiquitin ligase (CRL) inhibitor MLN4924, this filtering improved the concordance between barcodes associated with the same ORF. Availability and implementation GPSW is freely available for use via GitHub (https://github.com/niekwit/gps-orfeome) and Bioconda. Comprehensive documentation is found at https://gps-orfeome.readthedocs.io/. A permanent record of the code base is deposited at Zenodo (https://doi.org/10.5281/zenodo.15473715).</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.770503v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Lysine post-translational modifications (PTMs) are critical regulators of protein function and metabolic homeostasis, dysregulation associates with cancer and neurodegeneration. While eight major lysine PTMs exist, current prediction methods treat them separately, limiting understanding of site-level modification states and cross-talk. We developed OmniK, a multimodal multi-task deep-learning model for joint prediction of eight lysine PTMs, trained on 140 reanalyzed mass spectrometry projects. OmniK achieves macro-averaged AUROC of 0.965 and 0.944-0.995 across eight species. We constructed LysPTM-StateDB (764,126 unique sites, 172,628 with multiple PTM states) and a perturbation-response dataset. Functional analysis reveals multi-modified proteins are predominantly enriched in mitochondrial and translation-related processes, revealing lysine modifications' central role in energy metabolism and protein synthesis. Together, OmniK, LysPTM-StateDB and the dataset provide an integrated platform for understanding lysine PTM regulation and disease pathogenesis.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770747v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -51,15 +51,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 01, 2026</span>
+<span class="date">Dec 02, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">NeuroBind: De novo design of protein binders against arbitrary targets with programmable properties</h2>
-<p class="paper-authors">Amani, K., Amirabadi, D. G.</p>
+<h2 class="paper-title">A single-molecule atlas of human mitochondrial RNA processing and modification across 15 tissues.</h2>
+<p class="paper-authors">Fonzino, A., Angiulli, V., +4 authors, Pesole, G.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> The programmable design of high-affinity protein binders remains a central challenge in protein engineering, requiring the simultaneous optimization of molecular recognition, structural stability, and developability. Here, we introduce NeuroBind, a multimodal, closed-loop framework for de novo binder generation and automated affinity maturation. NeuroBind integrates deep learning, evolutionary constraints, and physics-based evaluation to guide the design of antibodies, nanobodies, scFvs, and peptides, with support for chemically modified targets and user-defined biophysical objectives. Its dedicated Affinity Module incorporates predicted binding affinity directly into candidate evaluation and optimization, achieving an absolute Spearman correlation of 0.635 with experimentally measured KD. Using 2,640 binder-target pairs from ProteinBase, we characterize associations between computational metrics and experimental binding and expression outcomes. Separately, we compare NeuroBind with BoltzGen, RFdiffusion3, RFAntibody, and FreeBindCraft across IL-6, PD-L1, and TNF-. Among the top 10 designs in each evaluated group, NeuroBind achieves the highest median predicted interface confidence, as measured by minimum ipSAE, in seven of nine target-modality combinations, outperforming all evaluated competing methods for VHH nanobody and Fab antibody design across all three targets. By unifying binder generation, affinity estimation, and property-aware refinement, NeuroBind provides an accessible platform for programmable binder discovery across diverse protein architectures.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.30.769921v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Human mitochondrial RNA processing, polyadenylation and epitranscriptomic modifications have so far been studied with separate, short-read techniques. Here we used native nanopore direct-RNA sequencing to capture all three layers simultaneously, at single-molecule resolution, across 73 post-mortem samples spanning 15 human tissues. We characterized mitochondrial transcript boundaries, maturation states, poly(A)-tail lengths, and epitranscriptomic signatures within natively sequenced molecules. Our analysis demonstrated the potential of this platform and its recently released basecalling systems to simultaneously elucidate extra-long polycistronic transcripts, heterogeneous processing intermediates, and extensive RNA modifications distributed across unprocessed mitochondrial tRNAs, rRNAs, and other biotypes. Epitranscriptomic profiles showed marked tissue-specific variation, with both conserved and tissue-enriched patterns, suggesting a coordinated relationship among RNA modifications, cleavage, and polyadenylation. Overall, our findings support nanopore direct-RNA sequencing as a robust framework for multi-omics integrated analysis of the mitochondrial RNA landscape, with strong potential for investigations in physiological and disease-associated contexts.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770478v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -70,15 +70,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 01, 2026</span>
+<span class="date">Dec 02, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Accelerating open-source biomolecular models with Claude</h2>
-<p class="paper-authors">Shuai, R., Badkundri, R., +3 authors, Shanehsazzadeh, A.</p>
+<h2 class="paper-title">On the Approximation Ratio of the Neighbor-Joining Algorithm</h2>
+<p class="paper-authors">Catanzaro, D., Pesenti, R., Pisanu, F.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Open-source deep-learning models for biomolecular structure prediction, protein design, genomics, and protein language modeling are widely used. Running them at scale is expensive, and modeling the largest molecular machines requires more GPU memory than a single node provides. We asked Claude to optimize inference for these models. Supervised by two scientists experienced in biomolecular modeling but not in inference optimization or kernel engineering, Claude produced optimized packages for 36 model implementations, covering more than 30 open-source models, in just under four weeks. Each package offers up to three modes: Exact, which is designed to reproduce the unmodified model's outputs bit for bit; Fast, which trades a small amount of numerical precision for speed; and Big, which reduces memory use so that larger inputs fit in GPU memory. Exact mode ran the forward pass of 14 structure prediction models on average 1.6x faster than the unmodified models on NVIDIA H100 GPUs, and Fast mode ran the forward pass of the 13 models that have one on average 4.1x faster. The share of acceptably predicted interfaces, pooled over 13 model configurations (1,925 model-target pairs), changed by less than one percentage point in every mode, and no pooled change was distinguishable from zero. Claude also developed FlashPairformer v1, a set of GPU kernels whose triangle attention is on average 2.7x faster than the field-standard kernels at the pair width used by most of these models. Big mode enabled accurate predictions of complexes larger than 10,000 tokens (amino acids, nucleotides, and atoms from small molecules and ions) on a single 8-GPU node, and it ran inference on protein assemblies of up to 70,320 residues on a node of eight B300 GPUs, although these predictions were not accurate. Finally, Claude designed protein binders with in silico scores comparable to those of earlier campaigns that could use about 100 times as many GPU hours. It worked from a simplified prompt, with the optimized models on a single H200 GPU for 24 hours. We release the optimized code for all models.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.29.770035v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Motivation: Nearly four decades after the introduction of the Neighbor-Joining (NJ) algorithm quantifying how close its phylogeny is to the optimum of the Balanced Minimum Evolution Problem (BMEP) on a given dissimilarity matrix remains an open problem. Results: We close this gap with computable, instance-speci[fi]c certi[fi]cates of the NJ approximation ratio, without solving the BMEP to optimality. We combine a hierarchy of lower bounds, including a new quartet-based peeling bound, with a certi[fi]cate based on additive [fi]tting error. We prove that the excess BME length of any phylogeny is at most n times its additive [fi]tting error, and derive a su[ffi]cient condition for exact BME optimality. On nine biological benchmarks with 12 to 500 taxa, a row-wise bound computable in O(n2 log n) time certi[fi]es an excess of at most 43.7%. Peeling improves this bound on eight of the nine datasets; the best available bounds certify approximation ratios from 1.002 to 1.409.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.30.770118v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -89,15 +89,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 01, 2026</span>
+<span class="date">Dec 02, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Guiding a generative model of protein motion with enhanced-sampling methods</h2>
-<p class="paper-authors">Shao, Q.</p>
+<h2 class="paper-title">What is a cell state? A Schrödinger-inspired cell state language for foundation models of life</h2>
+<p class="paper-authors">Liu, L., Yan, J.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Partially unfolded states and folding intermediates are rarely reached by molecular dynamics starting from the native state, and enhanced sampling methods that push simulations over such barriers still require simulation time. Here the same ideas steer a generative model of protein motion, trained on molecular dynamics of many proteins, that proposes how a backbone moves over a time lag; no molecular dynamics is run. A flat-bottomed condition restraint on a collective variable requests a structural feature, and a history-dependent bias of the exploratory on--the fly probability-enhanced sampling (OPES) type pushes the search away from the structures already found. Every proposed structure is rebuilt to all atoms and minimized in implicit solvent under a restraint against stereocentre inversion: none of 803,971 kept structures in the 280 runs of the guidance-scheme and mode comparisons contain an inverted stereocentre, nor do the runs that request a feature, and the rebuilt peptide units of the domains are planar to within 0.15 degrees. From the native state of the FF domain, Fyn SH3 and the engrailed homeodomain, unguided generation reaches force-field minima with the topology of published folding intermediates, and in GB3 minima with a displaced helix or a cracked hairpin. Only the model reaches the undocked helix-1 arrangement of the engrailed homeodomain (4 of 5 runs); moves along soft vibrational or elastic-network modes of the same size, or two and three times larger, reach it in none. Once a run has reached the FF helix-4-loss class, the history-dependent bias raises the number of class members about 55-fold at 150 cycles and about 13-fold at 300; by the prespecified criterion, no scheme reached a protein class sooner or in more runs than unguided generation. When a feature is requested, 9 of 12 pre-specified conditions returned minima that still show it after unrestrained minimization, at 3.6-9.8 times the rate at which unguided generation yields qualifying structures; the gain held against new unguided runs in 9 of the 11 successful conditions, and component-removal runs place it on the condition restraint. The structures are strained local minima, and we do not estimate their populations.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.29.770068v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Large language models work because text has a natural unit, the token, that is discrete, composable, predictable from context and meaningful. Foundation models of the cell have no agreed equivalent: they tokenize nucleotides, genes, expression bins or whole cells, and recent benchmarks show that many still fail to beat linear baselines on perturbation prediction. We argue that Erwin Schrodinger's What Is Life? already contains the physical constraints that a cellular token must satisfy. His {surd}n argument fixes the minimum size of a reliable biological word; his aperiodic crystal implies a finite lexicon used in non-repeating combinations; his "order from order" and negentropy make a cell state a maintained probability distribution rather than a point; and his 1931 bridge problem prescribes how to infer dynamics from destructive snapshots. From these principles we propose a cell state language (CSL) in which co-regulated, cross-modal regulatory programs are the words, cells are sparse sentences, tissues are discourse and perturbations are verbs, and we state eight falsifiable predictions that distinguish CSL from gene-level tokenization. We tested three in public Perturb-seq data: two are supported and one is partly supported. In unperturbed K562 cells a single gene is a nearly unreadable unit (median reliability 0.07), while readouts of 64-128 program genes reach 0.77-0.87, and their noise falls with gene number at the {surd}n rate but only weakly with sequencing depth. Across 674 essential-gene knockouts, one program explains a median 57% of a held-out knockout's transcriptional effect, against 30% for the best principal component learned from the same data and about 180 single genes for half of the effect, and subunits of the same complex consistently select the same program. Combined perturbations are more nearly additive in program space than with random gene sets, though not significantly more than with single genes.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770721v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -108,15 +108,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 01, 2026</span>
+<span class="date">Dec 02, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Segmentation Architecture, Not Pixel Accuracy, Determines Topological Recoverability in Epithelial Tissue Analysis</h2>
-<p class="paper-authors">Adger, J., Naheed, N.</p>
+<h2 class="paper-title">Two-stage Dynamic Control Enabled by Computationally Designed Nanobody Based Enzyme Inhibitors</h2>
+<p class="paper-authors">Kim, Y., Sarkar, P., +2 authors, Lynch, M. D.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Autonomous analysis of epithelial tissue depends on a segmentation step whose quality bounds everything downstream - yet segmentation is usually judged by pixel overlap (IoU) rather than by whether the recovered tissue has the right structure. We evaluate three segmentation models - a trained U-Net baseline, a trained transformer segmenter (SegFormer, MiT-B2 encoder), and a zero-shot promptable foundation model (Segment Anything, ViT-B) - across Drosophila pupal-wing epithelium (fluorescence, membrane segmentation) and two nuclei datasets, BBBC039 and the 2018 Data Science Bowl (DSB2018), both filled-object segmentation. On the epithelial task we additionally benchmark a zero-shot generalist instance segmenter (Cellpose) to test whether recovering cells directly, without an explicit membrane-segmentation step, offers a shortcut to correct topology. On the nuclei tasks U-Net and SegFormer are statistically comparable across three seeds; on the membrane task U-Net leads decisively (0.82 vs 0.56 IoU, a gap robust across seeds). Crucially, we measure the downstream consequence by extracting cell-neighbour (polygon) topology from the epithelial predictions over a held-out, pre-specified validation window: U-Net recovers the ground-truth distribution almost exactly (63.4% vs 63.8% six-sided cells; 6,812 vs 6,793 cells), and Cellpose, run zero-shot, does equally well (65.4%), whereas SegFormer collapses (13.2% hexagonal, over half its cells lost as broken membranes merge neighbours). Strikingly, Cellpose and SegFormer attain near-identical boundary overlap (membrane IoU [~] 0.56) yet opposite topology - pixel IoU does not predict downstream topology; what matters is whether cells are recovered as closed regions. Segment Anything fails on all three datasets and is two orders of magnitude slower. Architecture, not pixel accuracy, determines whether tissue topology is recoverable: for autonomous tissue analysis, a lightweight trained CNN is both accurate and structurally reliable.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.30.769759v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Two-stage dynamic metabolic regulation optimizes biosynthesis by decoupling growth from product synthesis, but current abundance-based controls lack fine resolution and portability. To address this, we report a protein-level regulatory strategy using computationally designed nanobodies (VHHs) as enzyme inhibitors to modulate catalytic activity directly without altering protein abundance. Using glucose 1-dehydrogenase (Gdh) as a model system in E. coli, candidate VHHs targeting key functional epitopes (substrate, catalytic, and cofactor sites) were generated via the RFantibody framework and prioritized through in silico molecular dynamics and energetic ranking. Nine lead candidates were successfully expressed and tested. The top VHH effectively replaced abundance-based control, enabling equivalent two-stage production of myo-inositol in 2-stage microfermentations. This work establishes a versatile, programmable framework for direct enzymatic control with broad applications in metabolic engineering.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.768171v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -127,15 +127,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 01, 2026</span>
+<span class="date">Dec 02, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Distorted Phosphate Groups in Boltz-2 Predictions: A Benchmark of Four Co-Folding Models on Kinase-Rich Phosphoprotein Crystal Structures</h2>
-<p class="paper-authors">Soultana, M., Odesanya, O. I., +1 author, Richman, G.</p>
+<h2 class="paper-title">Toward Bounded Recursive Self-Improvement in Protein Design</h2>
+<p class="paper-authors">Zhang, H., Chang, C., +7 authors, Bai, L.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> In the top-ranked sample, Boltz-2 predicted a distorted phosphate group at 60 of 93 phosphosites, versus 2 (Chai-1), 2 (Protenix-v1) and 0 (OpenFold3) sites and 3 crystal groups. The benchmark had 63 chains predicted alone (93 phosphosites; 13 sequence clusters at 30% identity; 52 kinase chains), from X-ray structures released after 1 June 2023. A group was distorted if a P-O bond or O-P-O angle lay outside fixed ranges. The geometry analysis, including the seeded and steered runs, was post hoc. With a fixed seed, Boltz-2 distorted 63 groups. Boltz-1 with the same workflow, inputs and seed distorted 0 of 23 sites where Boltz-2 distorted 19. With steering potentials, 52 groups were distorted, including 27 of 28 phosphotyrosine and 10 of 31 phosphoserine groups; 95% cluster-bootstrap CI of the paired difference -0.04 to 0.24 (site-level exact McNemar P = 0.035, sites treated as independent). Boltz-2 pLDDT (predicted local distance difference test) did not separate distorted from intact groups (area under the receiver operating characteristic curve, AUROC, 0.56 in the seeded and steered runs). Each model misplaced the phosphate by more than 2.0 [A] at 15% to 20% of sites (differences between models not detectable). Low pLDDT at the phosphorylated residue was associated with misplacement for all four models (AUROC 0.82 to 0.94), but a similar association was found for unmodified hydroxyl oxygens. Most chains (54 of 63) had a close training-period homologue and two kinase clusters held 49 chains, so these rates may not hold for other phosphoproteins.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.30.770179v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Can a protein design model use its own failures to decide what to learn next? We study this question with ProtScribe, a 9B-parameter model that generates protein sequences from natural-language descriptions of desired functions. To broaden the range of functions represented in training, we build a data pipeline that produces approximately 60B tokens of synthetic supervision from 92.71 million TrEMBL sequences retained after near-duplicate removal. We then use a protein knowledge graph to identify the functional requirements the model struggles to satisfy. After an initial stage of reinforcement learning, we combine requirements that the model still fails to meet into new prompts for a second stage. After two stages, ProtScribe reaches a ProTrek validation score of 29.18, exceeding both Claude Opus 5 (25.24) and the laboratory-data reference (28.44) on the same metric. On the ProteinArena design benchmark, the supervised ProtScribe checkpoint achieves 78.11% mean InterPro recovery among sequences that pass validity filtering. This training loop provides a concrete step toward recursive self-improvement in protein design by turning the failures of one model checkpoint into training tasks for the next.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.770703v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -146,15 +146,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 01, 2026</span>
+<span class="date">Dec 02, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">pAlgPred3: Prediction of Allergenic Peptides and Identification of Allergen-Specific Sequence Motifs</h2>
-<p class="paper-authors">Kumar, N., Mehta, N. K., +3 authors, Raghava, G. P. S.</p>
+<h2 class="paper-title">MetaClock unifies epigenetic aging clocks for improved prediction of chronological and biological age</h2>
+<p class="paper-authors">Cheng, Y., Sun, E.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Despite their therapeutic potential, many peptide candidates fail during clinical development due to unforeseen immunogenicity and allergenicity, leading to substantial losses in time and resources. While several computational tools exist for predicting protein allergenicity, primarily within the context of food safety, there is a critical lack of methods optimized specifically for shorter peptide sequences. Here, we present a method specifically developed for predicting allergenicity of peptides. In this study, we introduce a specialized framework designed to address this gap. We curated a robust dataset comprising 3,694 experimentally validated allergenic peptides (predominantly IgE epitopes) and an equivalent number of non-allergenic peptides. Our preliminary benchmarks demonstrate that existing protein-centric methods underperform when applied on allergenic peptides. We employed state-of-the-art approaches, including machine learning, protein language models, and exploratory quantum support vector machines, along with similarity-based methods such as BLAST and motif discovery using MEME/MAST. The best-performing model, based on an Extra Trees classifier with SVC-L1 feature selection, achieved an AUROC of 0.81 and MCC of 0.44 on the independent validation dataset. To facilitate the scientific community, we have developed a web server and standalone software for prediction, design, and scanning of allergenic peptides. (https://webs.iiitd.edu.in/raghava/algpred3/).</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.30.770270v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Aging is a complex and multi-factorial process, making it challenging to reliably measure and track. Epigenetic aging clocks, which are machine learning models trained on DNA methylation features to predict chronological or biological age, have become an increasingly popular approach for developing biomarkers of aging. Over the past decade, many independent epigenetic aging clocks have been proposed and evaluated in both biomedical and biological contexts. However, since different epigenetic aging clocks can often produce very different and even contradictory outputs, there is a need for robust frameworks to integrate outputs from multiple different epigenetic aging clocks. Here we introduce MetaClock, an ensemble meta-learning framework that unifies a large compendium of state-of-the-art epigenetic aging clocks to achieve improved prediction of both chronological age and functionally meaningful physiological age with enhanced consistency and interpretability. We further show that MetaClock provides substantial improvements for generalization of epigenetic aging clocks to new contexts, particularly in settings where existing data are scarce such as for new DNA methylation array platforms, less profiled tissue types, or understudied biological species. MetaClock is also more predictive of mortality and better reflects accelerated aging in age-associated disease conditions. Finally, large-scale application of MetaClock reveals interventions and exposures with putative effects on human aging in different contexts. MetaClock presents a lightweight but highly generalizable machine learning framework that can serve to elevate the accuracy and reliability of aging clocks and accelerate biomedical and biological advances in aging research.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.770688v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -165,15 +165,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 01, 2026</span>
+<span class="date">Dec 02, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">SCapyNetworks: a web server for single-cell transcriptomics data analysis pipeline for inferring gene regulatory networks</h2>
-<p class="paper-authors">Basu, S., Das, T., +3 authors, Pandey, V.</p>
+<h2 class="paper-title">Comprehensive assessment of haplotype phasing with long-read sequencing in the era of complete reference genomes</h2>
+<p class="paper-authors">Zheng, Z., Ten, D., +6 authors, Luo, R.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Analysis of single-cell transcriptomics data (scRNA-seq) provides insight into cellular het-erogeneity and cell type-specific variation in gene expression patterns. However, inference of the un-derlying gene regulatory network is often less investigated. Also, existing tools for single-cell data analysis often require significant computational expertise and cover only limited parts of the analytical pipeline. Here we present SCapyNetworks, a web-based platform and standalone tool that integrates single-cell RNA-seq (scRNA-seq) data analysis steps, from preprocessing and differential gene ex-pression analysis to gene regulatory network (GRN) inference. Designed to be intuitive and easily accessible, our tool simplifies the analysis of diverse single-cell datasets. The key features of our tool, its implementation, and a demonstration of its utility through a representative use case are presented here.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.30.768344v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Accurate haplotype phasing is fundamental to long-read genomic analysis, yet its performance across sequencing conditions and complex genomic regions remains insufficiently characterized. Here, we systematically benchmark different phasing methods using Genome in a Bottle samples across different long-read platforms, reference genomes, sequencing coverages, variant inputs, genomic contexts. Our results show that T2T-CHM13 generally improved read haplotagging recall in difficult genomic regions by 11.9-14.7% compared with GRCh38, while enabling more continuous phasing across previously unresolved regions. Nevertheless, switch error rates in difficult regions remained over 16-fold higher than in easy regions. Among five phasing methods, Margin generally achieved the lowest switch error rates but produced shorter phase blocks, while LongPhase provided the best balance between accuracy, continuity, and computational efficiency. Incorporating additional genetic variants improved phasing continuity but often increased errors, whereas allele-specific methylation increased phase-block NG50 on average ~59% on ONT datasets, with accuracy trade-offs varying by platform and workflow. Notably, despite phasing over 98% of benchmarkable heterozygous SNPs, only 62.40-76.90% of reads could be haplotagged, primarily due to the absence of informative heterozygous variants. Together, our findings reveal key trade-offs and remaining challenges in long-read haplotype reconstruction and provide a reproducible framework for phasing evaluation.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.770700v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -184,15 +184,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 01, 2026</span>
+<span class="date">Dec 02, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Module-guided Method for Ranking of Candidate Pathway Genes in Mycobacterium tuberculosis</h2>
-<p class="paper-authors">Leus, J., Mkassy, F. I., +6 authors, Tzfadia, O.</p>
+<h2 class="paper-title">An interpretable model of T-cell receptor MHC-I recognition predicts clinical response to immune checkpoint blockade</h2>
+<p class="paper-authors">Chen, S. F., Steele, R. J., Oermann, E. K.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> </p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.20.765743v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Adaptive CD8+ T-cell immunity relies on two coupled events: presentation of intracellular peptides by class I human leukocyte antigen (HLA) molecules and engagement of the resulting peptide-HLA (pMHC) complex by a T-cell receptor (TCR). Although modern pMHC presentation prediction models are highly performant, generalizing from sequence inputs to TCR-pMHC recognition, effector function, and immunotherapy benefit remains an open challenge for even the largest, most sophisticated models. We present an alterantive predictive paradigm using a small, interpretable model that embeds and compares sequence windows across peptide, HLA, and complementarity-determining region 3 (CDR3) sequences to model TCR-pMHC recognition and T-cell response. Requiring no large-scale pretraining and orders of magnitude less compute, our model outperforms fine-tuned protein-language-model baselines on held-out TCR recognition benchmarks and transfers zero-shot to ex vivo viral multimer binding, cytotoxicity, and cytokine release assays. When applied to pretreatment intratumoral TCR{beta} repertoires and neoantigen targets across four immune checkpoint blockade cohorts, LAMINA-TCR predicts clinical response, exceeding external pan-epitope TCR baselines, dedicated pMHC-only predictors, and repertoire ecology controls. Together, these findings represent a transparent framework spanning molecular TCR binding to patient-level immunotherapy response, and challenge the paradigm of naively using language models for on biological sequence tasks.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.770633v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -203,15 +203,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 01, 2026</span>
+<span class="date">Dec 02, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">An AI Connector for Skyline Using the Model Context Protocol</h2>
-<p class="paper-authors">MacLean, B. X., Shulman, N., MacCoss, M. J.</p>
+<h2 class="paper-title">Development of a YOLO-Based Automated Analysis System for DNA Fiber Assays and Its Implementation as a Web Application</h2>
+<p class="paper-authors">Yamato, T., Karasawa, H., +4 authors, Abe, T.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> We present an AI Connector for Skyline that enables large language model (LLM) applications to interact with running Skyline instances through the Model Context Protocol (MCP). Rather than embedding AI functionality directly into the Skyline user interface, which would require managing LLM API costs and locking users into a single provider, the AI Connector exposes Skyline capabilities as MCP tools that users reach through AI client applications they already subscribe to, such as Claude Desktop, OpenAI Codex, VS Code Copilot, and others. The Skyline MCP Server provides 66 tools spanning document queries, report generation with filtering and pivoting, target import, command execution with undo support, graph visualization, a generalized interface for operating Skyline forms and menus, and access to tutorial and command-line documentation. Distributed through the Skyline Tool Store, the AI Connector installs the server and registers it with detected AI clients in a single step. The server connects to Skyline through a JSON-RPC interface on named pipes, supports multiple simultaneous Skyline instances, and remains operational as instances start and stop. The same JSON-RPC interface serves conventional Skyline External Tools and is already used by published Tool Store tools. Skyline and the AI Connector are freely available at https://skyline.ms.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.26.769389v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Measurement systems for DNA replication velocity are essential assays for elucidating the mechanisms of DNA replication and characterizing various compounds that act on DNA. Among these, the DNA fiber assay is widely utilized as an effective method for directly evaluating DNA replication rates by visualizing nascent DNA strands. However, acquired fluorescence microscopy images frequently contain background noise, uneven staining, and overlapping fibers, making accurate automated extraction and length measurement of DNA fibers difficult using simple rule-based image analysis algorithms. Consequently, most analyses still rely on manual measurements by researchers, which is labor-intensive and limits reproducibility.Although several machine learning-based automated DNA fiber analysis methods have been proposed in recent years, their training datasets are not publicly available, and they are rarely implemented in user-friendly formats accessible to bench scientists. Furthermore, rapid advancements in computer vision, particularly object detection models, offer the potential to achieve higher accuracy than existing tools. In this study, we developed a novel automated DNA fiber analysis system based on the object detection model YOLOv8 (You Only Look Once v8). To improve annotation quality, we introduced automated segmentation using the Segment Anything Model (SAM) into the training data generation pipeline. Additionally, we applied an AI-based super-resolution technique as an auxiliary preprocessing step for low-resolution microscopy images and evaluated its contribution to analytical accuracy. Beyond ongoing replication tracks, our system enables the automated detection and classification of DNA fibers representing replication initiation and termination stages. Experimental results across datasets acquired under multiple imaging conditions demonstrated that our method achieves superior detection performance compared to conventional approaches and maintains stable analytical accuracy even on datasets acquired under conditions absent from the training set. Because the developed system is implemented as a web application, its generalization performance is expected to further improve through continuous updates incorporating images acquired across diverse laboratory environments.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.770679v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -222,15 +222,15 @@
 </div><div class="paper" data-keywords="bioinformatics, cancer biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 01, 2026</span>
+<span class="date">Dec 02, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Telomere dysfunction in drug resistant glioblastoma can be therapeutically targeted with the nuclear import-export inhibitor Selinexor</h2>
-<p class="paper-authors">Sisbarro, D., Stephens, Z., +12 authors, Tiek, D.</p>
+<h2 class="paper-title">Conditional surface exposition of Calnexin enables Antibody-Drug Conjugate Targeting in Liver Tumors.</h2>
+<p class="paper-authors">LE GUEZENNEC, X., Nguyen, A. T., +6 authors, Bard, F.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> </p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.29.768901v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Antibody-drug conjugates (ADC) have become an important therapeutic modality against cancer. While linker and cytotoxic payload are important for the safety and efficacy of ADC, the target plays a critical role in efficacy and toxicity, as it is often expressed on non-tumoral tissue. Here, we describe the development of ADC against Calnexin (CNX), an endoplasmic reticulum (ER) resident protein transported at the cell surface upon O-glycosylation to participate in extracellular matrix (ECM) degradation, creating a disease-state dependent antigen. We find that CNX is essential for tumor growth and report the development of human CNX antibodies, which block ECM degradation and accumulate in tumors. Quantification of glycosylated CNX using a specific proximity-ligation assay in various liver tumors allows the selection of cancer cell lines and patient derived xenografts (PDX). CNX ADC demonstrates the ability to shrink tumors derived from cell lines and PDX. In sum, we report a new class of ADC against a conditionally surface-exposed target efficacious against liver cancer.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.30.770098v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -241,15 +241,34 @@
 </div><div class="paper" data-keywords="bioinformatics, cancer biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 01, 2026</span>
+<span class="date">Dec 02, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">BCR Mutation Mediates Resistance to Asciminib in BCR::ABL1-positive Leukemia</h2>
-<p class="paper-authors">Nardi, V., Schwieterman, J., +14 authors, Azam, M.</p>
+<h2 class="paper-title">Serglycin's role in Sorafenib Resistance and Is Counteracted by Yin Yang Gong Ji via the SRGN/TGF-β2 Axis in Primary Liver Cancer</h2>
+<p class="paper-authors">Wang, X., Sun, H., +1 author, Li, Y.</p>
 <div class="paper-abstract">
 <p><strong>Abstract:</strong> </p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.29.770061v1?rss=1" target="_blank">
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.29.769400v1?rss=1" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="bioinformatics, cancer biology">
+<div class="paper-meta">
+<span class="keyword">bioinformatics, cancer biology</span>
+<span class="date">Dec 02, 2026</span>
+<span class="journal">bioRxiv</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">Multi-omic characterisation of the prognostically significant signet ring cell state in Oesophageal Adenocarcinoma</h2>
+<p class="paper-authors">Bleaney, C. W., Baker, S. M., +8 authors, Sharrocks, A.</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> A subset of oesophageal adenocarcinomas (OAC) contains morphologically distinct signet ring cell populations, which confer a poorer prognosis than tumours consisting of the more common intestinal type. However, the molecular features and regulatory programmes that define this clinically important cell state remain poorly understood. Integrating spatial transcriptomics, single-nucleus RNA-seq and single-nucleus ATAC-seq, we identified a well-defined signet ring-associated malignant state characterised by a Barretts/goblet-like secretory programme. This signet ring-associated state occurred across different genetic subclones, indicating that its identity was not confined to a single genetically defined lineage. Signet ring cells also exhibited a distinct accessible chromatin landscape, implicating core OAC transcription factors from the HNF4 and FOX families, together with KLF5 and ATOH1, as candidate regulators. Gene expression programmes derived from the signet ring-associated population mapped to spatially restricted tumour regions and were enriched in signet ring-positive tumour tissue samples from the nationwide Oesophageal Cancer Clinical and Molecular Stratification (OCCAMS) OAC cohort. Molecular scoring within this cohort also highlighted tumours initially classified as signet ring-negative, a subset of which contained signet ring cells on expert pathological re-review. Together, these data define a molecular blueprint for the OAC signet ring cell state, linking it to a Barretts/goblet-like secretory programme and identifying candidate transcriptional regulators that may contribute to its emergence and maintenance.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.30.770151v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -260,300 +279,15 @@
 </div><div class="paper" data-keywords="machine learning, cancer biology">
 <div class="paper-meta">
 <span class="keyword">machine learning, cancer biology</span>
-<span class="date">Dec 01, 2026</span>
+<span class="date">Dec 02, 2026</span>
 <span class="journal">PubMed</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Artificial intelligence and computational approaches involving PALB2 gene alterations: a scoping review of variant interpretation and clinical implications.</h2>
-<p class="paper-authors">Juliana Almeida Oliveira, Shreya Pal, +2 authors, Flávia Ribeiro de Oliveira</p>
+<h2 class="paper-title">Nano-enabled RNA and gene therapeutics for genetic and rare diseases: a data-driven landscape analysis.</h2>
+<p class="paper-authors">Bowen Ni, Yawei Liu, +3 authors, Minyi He</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> The Partner and Localizer of BRCA2 (PALB2) gene is a key component of homologous recombination DNA repair, and its alterations are associated with increased risks of breast, ovarian, pancreatic, and other cancers. Artificial intelligence (AI) has emerged as a promising tool to improve genomic interpretation, variant classification, and precision oncology decision-making. However, the current landscape of AI applications involving PALB2 has not been comprehensively mapped.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/43117627/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology</span>
-<span class="date">Dec 01, 2026</span>
-<span class="journal">MED</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">The Next Frontier in Quantitative Co-clinical Imaging to Advance Functional Precision Oncology.</h2>
-<p class="paper-authors">Shoghi KI, Badea CT, +16 authors, Mankoff DA.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Precision oncology seeks to transform cancer treatment into one tailored for individual patients. Genomic alterations have been the dominant drivers of patient-specific therapeutic strategies. Although genomic insights can guide treatment planning, genotype-directed therapies do not guarantee response to therapy. Functional confirmation of target expression, target engagement, and downstream biological effects is essential to defining therapeutic endpoints. Translational imaging can play a central role in closing the loop between genome and function to operationalize functional precision medicine (FPM). Quantitative co-clinical imaging provides a powerful framework to link genotype with function by confirming drug delivery, target engagement, pharmacodynamic effects, and tumor function and heterogeneity across animal models and patients to advance FPM. Over the past decade, the Co-Clinical Imaging Research Resource Program of the NCI has made considerable progress in advancing quantitative imaging biomarker development. However, critical gaps remain in the integration and standardization of co-clinical imaging biomarkers. The next frontier requires moving beyond quantitative endpoints toward predictive oncology. This includes validating imaging-aware models, developing quantitative imaging strategies to support new precision medicine trials, and embedding co-clinical data into computational and in silico frameworks such as radiomics, cross-species mathematical modeling, digital twins, and virtual imaging trials. Equally important is the development of a domain-specific repository that vertically integrates imaging with multimodal data to enable reproducible, artificial intelligence-ready pipelines. These advances will accelerate the translation of co-clinical imaging biomarkers into decision models that complement genomics, improve patient stratification, and guide selection and personalization of therapies-advancing the promise of FPM.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/42776062/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology</span>
-<span class="date">Dec 01, 2026</span>
-<span class="journal">MED</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Generative Adversarial Networks for Omics Data: An Overview and Future Directions for Livestock Applications.</h2>
-<p class="paper-authors">Vargas EC, Bresolin T.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Generative adversarial networks (GANs) are artificial intelligence models designed to generate novel data that is indistinguishable from real data. Originally developed to generate images to complement existing datasets and create more diverse samples, GAN-based data can enhance downstream analysis for machine learning and deep learning applications. GAN-based approaches are also versatile and suitable for augmenting omics data, improving downstream analyses such as genotype prediction, biomarker detection, and protein de novo design. In addition, GANs can preserve and reconstruct genomic regions under selective pressure, increase sample sizes from underrepresented groups, and mitigate class imbalance effects in genomic analyses, transcriptomics, and single-cell omics. Recent work also demonstrates that GAN-generated data can support privacy-preserving data sharing and the design of novel biological sequences and proteins. This literature review presents the foundational concepts of GANs, explores diverse applications across omics fields, and highlights novel opportunities for applying GAN approaches in livestock genomics.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/42946016/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology</span>
-<span class="date">Dec 01, 2026</span>
-<span class="journal">MED</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Metabolomics Reveals Multiple Metabolic Alterations and Biomarkers of Disease Severity in Facioscapulohumeral Muscle Dystrophy.</h2>
-<p class="paper-authors">Reynier P, Michel M, +12 authors, Spinazzi M.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Facioscapulohumeral muscular dystrophy type 1 (FSHD1) is one of the most common adult-onset myopathies and is causally associated with a contraction of the D4Z4 macrosatellite repeat array on chromosome 4. It presents with a variable pattern of progressive muscle weakness affecting the face, shoulder girdle and lower limbs. Pathophysiological mechanisms remain incompletely understood, and no effective treatments are available. Moreover, the lack of validated biomarkers limits the assessment of disease progression and therapeutic effects in clinical trials. Metabolic dysfunction has been hypothesized as a contributing factor, yet remains poorly explored.In this multicentre, observational, cross-sectional case-control study, we performed quantitative plasma metabolomics by mass spectrometry in 57 patients (age: 41.8 ± 11.9; females/males ratio: 1.04) with mild to moderate facioscapulohumeral muscular dystrophy (FSHD clinical score 6.4 ± 2.6) and age- and sex-comparable controls (age: 41.1 ± 11.2; females/males ratio: 1.13) recruited from three tertiary neuromuscular reference centres. We restricted inclusion to patients with preserved ambulatory capacity to better capture systemic metabolic alterations not primarily driven by advanced disability. We analysed the data using an integrative framework combining univariate and multivariate analyses with five machine-learning classifiers.We identified 57 circulating metabolites discriminating patients from controls, suggesting systemic perturbations in nitric oxide, mitochondrial and one-carbon metabolism, as well as oxidative stress, muscle mass maintenance and lipid membrane remodelling. Notably, decreased creatinine (fold change in patients vs. controls: 0.754; FDR-corrected p = 0.000003) and increased asymmetric dimethylarginine (ADMA; fold change in patients vs. controls: 1.168; FDR-corrected p = 0.000704) emerged as the most significantly altered metabolites, both showing strong correlations with clinical neuromuscular functional scores, including muscle strength (creatinine ρ = 0.62, p = 0.0001; ADMA ρ = 0.34, p = 0.0124), facioscapulohumeral muscular dystrophy severity score (creatinine ρ = 0.53, p = 0.0001; ADMA ρ = 0.32, p = 0.0145) and the daily activity limitation ACTIVLIM scale (creatinine ρ = 0.38, p = 0.0035; ADMA ρ = 0.35, p = 0.008). Plasma levels of GDF15, a biomarker commonly used to support the diagnosis of mitochondrial diseases, were modestly but significantly elevated in patients versus controls (542.3 pg/mL ± 277.2 vs. 444.4 pg/mL ± 164.5, p = 0.043). Further analysis of a predefined mitochondria-related metabolite panel showed coordinated alterations involving mitochondrial metabolic pathways and discriminated FSHD1 patients from controls (best AUC = 0.83).These findings highlight systemic metabolic disturbances already detectable in mild-to-moderate stages of facioscapulohumeral muscular dystrophy, identifying creatinine and ADMA as promising biomarkers of disease severity, and expand current knowledge of disease pathophysiology.ClinicalTrials.gov identifier: NCT06086548.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/42995481/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology</span>
-<span class="date">Dec 01, 2026</span>
-<span class="journal">MED</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Intraoral Subsite, Histopathological Subtype, and Completeness of Pathological Characterization as Determinants of Cancer-Specific Mortality in Minor Salivary Gland Carcinoma: A Population-Based Competing-Risks Analysis of 5820 Tumors.</h2>
-<p class="paper-authors">Rmaidh ZJ, Mafrachi A, Alghzawi HM.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> To quantify how completely intraoral minor salivary gland carcinomas are characterized pathologically across subsites, and whether subsite and subtype predict cancer-specific death after accounting for characterization, competing mortality, and stage.SEER cohort (17 registries, 2000-2023) of 5820 tumors in 5777 patients. Cause-specific Cox, Fine-Gray, and Lunn-McNeil models adjusted for age, sex, race, subtype, grade, stage, era, and treatment were refitted without treatment and after excluding unclassified histology and unrecorded grade. Cause-of-death coding was checked by relative survival.Unclassified histology ranged from 8.7% (retromolar area) to 57.5% (mobile tongue) and unrecorded grade from 23.1% to 61.8% (both p &lt; 0.001); unclassified histology was itself prognostic (hazard ratio 2.95, 95% CI 2.37-3.68). Ten-year cancer mortality ranged from 10.1% (buccal mucosa) to 35.1% (mobile tongue; p &lt; 0.001); adjusted hazards were 2.03 (1.60-2.57) for mobile tongue, 2.01 (1.58-2.55) for floor of mouth, and 1.70 (1.26-2.30) for gingiva/alveolus. After excluding unclassified histology and unrecorded grade, floor of mouth (2.20, 1.48-3.26) and gingiva/alveolus (2.53, 1.47-4.35) persisted, whereas the mobile-tongue estimate became imprecise (1.61, 0.86-3.01). Other-cause mortality overtook cancer mortality at 9.4 years (13.2 years without a prior malignancy); 27.1% of other-cause deaths were second malignancies. Conditional 5-year cancer mortality in 10-year survivors was 12.7% for adenoid cystic and 1.2% for mucoepidermoid carcinoma. Machine learning gave no meaningful gain over logistic regression.Completeness of pathological characterization in registry data is patterned by anatomy and strongly prognostic, so anatomical prognosis and registry documentation are entangled; it is not a measure of diagnostic quality. Floor of mouth and gingiva/alveolus are robust subsite determinants of cancer death; the mobile-tongue excess cannot be separated from incomplete characterization. Competing mortality is substantial, largely from second malignancy. Findings may help inform risk-adapted surveillance, but cancer-specific mortality alone cannot define its intensity.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/43043885/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology</span>
-<span class="date">Dec 01, 2026</span>
-<span class="journal">MED</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">A co-learning framework for maternal and pediatric pharmacotherapy knowledge gap discovery.</h2>
-<p class="paper-authors">Liu X, O'Kane AM, Wang L, +26 authors, Li L.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Pregnant and breastfeeding women, along with children, represent populations persistently underrepresented in clinical research, leading to uncertainty in clinical decision-making. This study investigated the landscape of pharmacology research concerning pharmacokinetics (PK), pharmaco-epidemiology (PE), and clinical trials (CT) within maternal and pediatric patient populations.A pharmacology research landscape in maternal and pediatric patient populations was analyzed using a novel co-learning framework applied to 38 million PubMed abstracts. It incorporated an evolving annotation guideline for abstract labeling, uncertain sampling, annotation error calibration, and large language model training. The co-learning framework enabled human annotators and language models to iteratively learn from each other, optimizing the classification of PK/PE/CT papers. Analysis was restricted to medications prescribed for maternal and pediatric patients, focusing on publication evidence.Co-learning significantly increased the F1-scores for classifying the CT, PE, and PK abstracts from (0.81, 0.84, 0.73) to (0.96, 0.94, 0.93), respectively. On the external validation set, the F1-score increased from (0.81, 0.60, 0.42) to (0.95, 0.88, 0.91) for CT, PE, and PK, respectively. The models identified 376 231 and 879 936 abstracts relevant to maternal and pediatric patients, respectively. In pregnant or postpartum women, 22%-66% prescribed drugs lacked either PK or PE/CT evidence. Among pediatric patients, 8%-40% prescribed drugs had no or weak PK or PE/CT evidence.Co-learning is a more effective approach than active learning in obtaining feedback from human annotators for optimizing the language model. With sufficiently labeled samples, a language model such as BioBERT outperformed large language models.In both maternal and pediatric pharmacology research, the absence of PK evidence was notably more frequent compared to PE and CT. This significant finding calls for more pharmacokinetics studies within pediatric and maternal patient populations.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/42773747/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology</span>
-<span class="date">Dec 01, 2026</span>
-<span class="journal">MED</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Impact of Vitamin D on the Colon Cancer Immune Microenvironment: Results of a Randomized Clinical Trial of Preoperative Vitamin D Supplementation in Patients with Stage I-III Colon Cancer.</h2>
-<p class="paper-authors">Dias Costa A, Kim S, +25 authors, Ng K.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Although vitamin D (VitD) exhibits antitumor activity in colorectal cancer preclinically, its effects in the human tumor microenvironment (TME) remain unclear. We conducted a randomized, placebo-controlled trial of preoperative high-dose VitD supplementation in patients with stage I to III colon cancer to assess its impact on the TME. Forty-two patients received either VitD3 (50,000 IU/day for 7 days, then 10,000 IU/day) or placebo before surgery. Spatial immune profiling and assessment of VitD receptor (VDR) and CYP27B1 expression were performed on paired tumor samples from 24 patients. VitD significantly increased plasma 25-hydroxyvitamin D levels (P &lt; 0.001), increased CD3+CD8+ memory T cells (P = 0.03), reduced CD3+CD4+FoxP3+ regulatory T cells (P = 0.02), and spatially re-organized the TME, leading to greater T-cell and tumor cell proximity. Posttreatment VDR expression was heterogeneous and decreased overall (P = 0.02). Spatial transcriptomic profiling of posttreatment resections reflected predominantly repressive VDR activity. These findings support an immunomodulatory role for VitD, warranting further mechanistic investigation.Colorectal cancer remains a leading cause of cancer-related death with limited long-term survival. We evaluated the effects of short-term, preoperative high-dose VitD supplementation on the colon cancer microenvironment in a randomized, placebo-controlled trial. Our findings support VitD as an immune modulator and may inform future treatment strategies.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/42417469/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology</span>
-<span class="date">Dec 01, 2026</span>
-<span class="journal">MED</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Synthetic Data in MR Spectroscopy: Current Practices, Applications, and Considerations.</h2>
-<p class="paper-authors">LaMaster JT, Gudmundson AT, +71 authors, Kaiser A.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Synthetic data generation has become an increasingly important component of methodological development in magnetic resonance spectroscopy (MRS), particularly in contexts where ground-truth in vivo measurements are limited, noisy, or inaccessible. This review provides a structured overview of current practices in synthetic MRS data generation, with emphasis on the physical, biochemical, and computational assumptions that underpin commonly used models. A decomposition of synthetic MRS data is presented in terms of core building blocks, including basis sets, signal formation models, and metabolite parameter distributions such as concentration and relaxation properties. This framework is extended to advanced components required for realistic data synthesis, including baseline and nuisance signals, spatial encoding effects such as coil sensitivities and field inhomogeneities, k-space sampling and gradient imperfections, as well as sample-specific and temporal dynamics. Beyond single-voxel modeling, synthetic data generation across multiple MRS modalities is discussed, including functional MRS, diffusion-weighted MRS, and spectroscopic imaging, with emphasis on modality-specific challenges such as physiological variability, motion, and confounding signal contributions. The role of synthetic data in clinical and preclinical research, acquisition optimization, software validation, and emerging artificial intelligence applications is further examined, with particular attention to domain shift and representational realism. Current practices in validation, reporting standards, and data accessibility are also reviewed, and key gaps limiting reproducibility and interoperability across studies are identified. Overall, this work provides a unified conceptual framework for synthetic MRS data generation, clarifies underlying assumptions across modeling choices, and outlines open challenges toward improving realism, standardization, and utility in both methodological and translational applications. Conducted by the MRS Synthetic Data Working Group under the Code &amp; Data Sharing Committee of the MRS Study Group of the International Society for Magnetic Resonance in Medicine (ISMRM), this review encompasses the existing literature, supplemented by the collective experience and in-house methodologies of its contributors, providing a community perspective that extends beyond the published record.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/43042594/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology</span>
-<span class="date">Dec 01, 2026</span>
-<span class="journal">MED</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Systematic Targeting of Protein Complexes with Molecular COUPLrs.</h2>
-<p class="paper-authors">Yang D, Harry SA, +48 authors, Bar-Peled L.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Small molecules that modulate protein complexes have transformed cell biology and oncology, yet few chemical starting points exist to probe protein-protein interactions. To expand this space, we developed molecular COvalent Protein Ligators (COUPLr), elaborated small molecules flanked by two cysteine-reactive warheads. Using COuplr NEtwork deteCTor (CONNECT), an integrated chemical proteomic platform that identifies proteins and complexes amenable to coupling, we revealed 171 targetable protein classes, including mutant-selective complexes and assemblies not traditionally addressed by small molecules. We then optimized a COUPLr against the oncogenic fusion EML4-ALK. This compound engages EML4-ALK by binding its EML4 domain, remodeling protein dynamics, disrupting downstream signaling, and inducing proteasome-mediated degradation of the fusion. Finally, we show that FDA-approved drugs can be converted into COUPLrs to degrade their targets, indicating that this modality can endow existing therapeutics with new functional properties. Overall, molecular COUPLrs offer an unbiased framework to discover, characterize, and pharmacologically exploit protein complexes.Developing drugs against multi-protein complexes is traditionally challenging. In this study, we develop molecular COUPLrs, dual cysteine-reactive small molecules, that can engage complexes across the proteome. As proof of concept, we designed COUPLrs targeting EML4-ALK and show that COUPLrs can reshape protein dynamics, drive degradation, and reprogram approved drugs.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/42506886/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology</span>
-<span class="date">Dec 01, 2026</span>
-<span class="journal">MED</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Deep learning-based structure modeling of the Treponema pallidum proteome: Insights into pathogenesis and syphilis vaccine development.</h2>
-<p class="paper-authors">Houston S, Marshall S, +3 authors, Cameron CE.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Treponema pallidum ssp. pallidum, the causative agent of syphilis, has a small proteome and encompasses numerous strains. Knowledge gaps remain in understanding the molecular mechanisms of pathogenesis of this bacterium, as well as the structure and function of the full complement of proteins encoded by T. pallidum. Here, an artificial intelligence-based structure-to-function modeling workflow was used to investigate the complement of proteins encoded by T. pallidum. High-confidence structure models were generated for 976 T. pallidum proteins, covering 99% of the proteome. Analysis of the generated models using the protein structure comparison server distance-matrix alignment (DALI) enabled high-confidence, structure-based functional annotation of 877 T. pallidum proteins, including 240 of the 323 proteins of unknown function encoded by this pathogen. Additionally, 63 putative pathogenesis-related proteins (PPRPs) and seven treponemal proteins with previously uncharacterized similarity to outer membrane proteins (OMPs) from Gram-negative bacteria were identified. A workflow for B cell epitope (BCE) prediction identified 1133 surface-exposed, host-facing potential epitopes in known and predicted T. pallidum OMPs, of which 90 were prioritized based on bioinformatic analyses, biophysical properties, amino acid sequence conservation, and previous protein expression data. This work provides insight into T. pallidum pathogenesis through structure modeling-based functional annotation, including characterization of proteins of unknown function. This study also informs syphilis vaccine design by identifying new potential T. pallidum OMPs, as well as host-facing regions of T. pallidum OMPs that have conserved amino acid sequences in globally circulating strains.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/43006705/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology, complete blood count">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology, complete blood count</span>
-<span class="date">Dec 01, 2026</span>
-<span class="journal">MED</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Marking Time: Multilayered and Multimodal Frameworks for Measuring Human Biological Aging.</h2>
-<p class="paper-authors">Izquierdo JM.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Human aging is a complex and multifactorial process characterized by progressive physiological decline, increased susceptibility to chronic diseases, and reduced stress resistance. Chronological age (CA) alone is insufficient to reflect significant interindividual differences in biological aging (BA) or the asynchronous decline of organs. This limitation has driven the development of biomarkers of BA, or "biological clocks" (BC), which have evolved from chronological predictors based on a single omics analysis to sophisticated multidimensional approaches. These modern systems integrate multiomic data derived from epigenomic, transcriptomic, proteomic, metabolomic, clinical, and physiological analyses of distinct organs and species. This perspective traces the evolution of the aging clock (AC) framework from first-generation predictors of CA to phenotypic/mortality, aging rate, causality-based, cross-species, and multimodal models. Consequently, a primary multidimensional framework for AC can be proposed based on their training objectives, biological scope, and validation properties, highlighting their potential applications in risk stratification, personalized medicine, monitoring of interventions, clinical trial design, guidelines for healthy aging, and public health planning. Two recent studies illustrated the emergence of highly integrated BC of aging. Special attention is given to the technical and practical trade-offs of multiomic integration, which encompasses dimensionality, reproducibility, computational complexity, cost, interpretability, and clinical scalability. Despite substantial progress, significant obstacles remain, including overfitting, unfavorable trade-offs between dimensionality and cost, population-specific calibration, limited generalizability across species and various demographic groups, and uncertainty regarding whether biomarker associations reflect true causal mechanisms. Overcoming current limitations is essential for developing reliable and widely applicable AC for routine integration in personalized geromedicine.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/43078670/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology, complete blood count">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology, complete blood count</span>
-<span class="date">Dec 01, 2026</span>
-<span class="journal">MED</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">A panel of plasma oncofetal chondroitin sulfate proteoglycans enables sensitive detection of colorectal cancer.</h2>
-<p class="paper-authors">Jørgensen AM, Ørum-Madsen MS, Hupfeld NB, +12 authors, Agerbæk MØ.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Despite the success of stool-based colorectal cancer (CRC) screening programs, their reliance on patient compliance and variable sensitivity/specificity underscores the need for complementary blood-based biomarkers enabling early and accurate detection. We previously identified oncofetal chondroitin sulfate (ofCS), a tumour-associated glycosaminoglycan broadly expressed as a post-translational modification on proteoglycans across multiple malignancies.This study aimed to identify and evaluate circulating ofCS-modified proteoglycans (ofCSPGs) as potential plasma biomarkers for CRC detection. The primary endpoint was the diagnostic performance of individual circulating ofCSPGs for distinguishing CRC patients from healthy individuals. Secondary endpoints included assessment of the requirement for ofCS modification for cancer-specific detection, and performance of a multimarker panel across disease stages. Plasma samples from CRC patients and healthy donors were analysed in two independent cohorts (n = 64 and n = 176). Levels of seven candidate proteoglycans, including agrin, colony-stimulating factor 1, decorin, endocan, neuropilin-1, syndecan-1, and tenascin-C, were measured using a novel ofCS-capture ELISA based on the high-affinity ofCS-binding reagent rVAR2.Across both cohorts, the ofCSPGs were significantly elevated in CRC plasma compared with healthy controls (p &lt; .01). Notably, the ofCS modification was required for cancer-specific detection of neuropilin-1, syndecan-1, and tenascin-C. A combined panel of colony-stimulating factor 1 and syndecan-1 demonstrated strong diagnostic performance for CRC detection, distinguishing CRC patients from controls with an area under the receiver operating characteristic curve (AUC) of .96. Performance was maintained across disease stages.Plasma ofCS-modified proteoglycans represent a promising class of blood-based biomarkers for CRC detection. These findings support further clinical development of ofCSPG-based assays as complementary tools for CRC screening and early diagnosis.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/43098956/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology</span>
-<span class="date">Nov 23, 2026</span>
-<span class="journal">PubMed</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">mapfx.norm: a method for removing unwanted variation from massively parallel cytometry data.</h2>
-<p class="paper-authors">Hsiao-Chi Liao, Terence P Speed, +1 author, Agus Salim</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Massively parallel cytometry (MPC) experiments allow cost-effective quantification of &gt;200 surface proteins at single-cell resolution. The Infinity Flow protocol was developed to measure highly informative protein 'Backbone' markers on all cells in wells distributed across plates, along with well-specific exploratory protein 'Infinity' markers. Backbone markers are then used to impute the Infinity markers using machine learning methods. This protocol offers unprecedented opportunities for more comprehensive classification of cell types. However, the protocol can be improved, particularly in removal of unwanted variation. Here, we propose mapfx.norm, a novel method for removing background noise and batch effects from MPC data. It is developed as part of the MAssively Parallel Flow cytometry Xplorer R package, an end-to-end toolbox for analysing MPC data, including pre-processing and imputing missing Infinity markers in wells where those markers were not measured. Unique features of our method include performing background correction to eliminate the noise from electronic baseline restoration and fluorescence compensation prior to imputation, and removing unwanted variation at the cell level while explicitly accounting for the potential association between biology and unwanted factors. We benchmark our method against alternatives and demonstrate that our approach is better at preserving biological signals, removing unwanted variation, and imputing unmeasured Infinity markers.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/43074858/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology</span>
-<span class="date">Nov 01, 2026</span>
-<span class="journal">PubMed</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Crystallographic fragment screening in cancer and antiviral drug discovery: from electron density to translational outcomes.</h2>
-<p class="paper-authors">Esra Balıkçı, Jonathan M Grimes</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Crystallographic fragment screening (CFS) provides an experimental starting point for small-molecule discovery by defining a fragment's binding site, pose and routes for chemical elaboration. By establishing a structural hypothesis before major medicinal-chemistry investment, CFS reduces early uncertainty and the risk of pursuing a binding mode inferred from activity or modeling but not supported by experimental structural evidence.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/42968513/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology</span>
-<span class="date">Oct 28, 2026</span>
-<span class="journal">PubMed</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Identification of ageing-related genes in prostate cancer with type 2 Diabetes using machine learning: a multi-omics study focusing on SOX4, PRNP, and FOXO4.</h2>
-<p class="paper-authors">Wei Zhang, Xueqian Zhang, +9 authors, Weijun Fu</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Prostate cancer (PCa) demonstrates complex associations with type 2 diabetes mellitus (T2DM) and ageing, though their interconnected molecular mechanisms remain poorly defined. This study aimed to identify and validate diagnostic biomarkers at the intersection of these pathways to enable early detection and risk stratification in high-risk populations. Bioinformatic analysis was performed on PCa and T2DM transcriptomic data downloaded from the GEO database, followed by differential expression analysis, weighted gene co-expression network analysis (WGCNA), and functional enrichment. Eight machine learning algorithms were applied to identify hub ageing-related genes (ARGs), with SHAP analysis interpreting feature importance. A nomogram model was constructed and validated across multiple cohorts. Immune infiltration, drug sensitivity, single-cell RNA sequencing, and spatial transcriptomics were used for mechanistic exploration. Three key ARGs (SOX4, PRNP, and FOXO4) were identified and used to develop a diagnostic model with high accuracy (AUCs: 0.726-0.905). SOX4 promoted immune evasion, PRNP exhibited context-dependent duality, and FOXO4 functioned as a tumor suppressor. Spatial and single-cell analyses revealed cell-type-specific expression and fibroblast-epithelial communication via MIF, LRP1, and FZD1. Drug sensitivity profiling identified abiraterone and docetaxel as potential therapeutics for high- and low-risk patients, respectively. In conclusion, SOX4, PRNP, and FOXO4 are key biomarkers linking PCa, T2DM, and ageing, and the diagnostic model shows robust performance and clinical utility, providing insights into microenvironment-driven mechanisms and personalized treatment strategies for PCa patients with T2DM.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/42952172/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology</span>
-<span class="date">Oct 24, 2026</span>
-<span class="journal">PubMed</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Integrative machine learning for identifying transcriptomic signatures of neoadjuvant chemoradiotherapy response in locally advanced rectal cancer.</h2>
-<p class="paper-authors">Mohammad Mehdi Rezaei Mirghayed, Amirhossein Amini Soror, +6 authors, Yasin Fadaei</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Predicting tumour response to neoadjuvant chemoradiotherapy (nCRT) in locally advanced rectal cancer remains an unresolved clinical problem. The substantial inter-patient variability in pathological response means that molecular biomarkers capable of prospective patient stratification are urgently needed. However, transcriptomic biomarker studies in this setting are prone to methodological limitations - particularly data leakage - that produce irreproducible performance estimates and hinder translation.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/42964907/" target="_blank">
+<p><strong>Abstract:</strong> This study provides a macro-level, data-driven synthesis of the global research landscape at the intersection of nanotechnology, molecular biology, and clinical translation for inherited diseases.</p>
+<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/43126329/" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
