@@ -32,15 +32,15 @@
 <section class="papers-list" id="papersList"><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 02, 2026</span>
+<span class="date">Dec 04, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">OmniK: Prediction of Lysine Post-Translational Modification States and Analysis of Cross-Talk Candidates Based on Multimodal Deep Learning</h2>
-<p class="paper-authors">Chi, Y., Peng, j., +11 authors, Ke, Y.</p>
+<h2 class="paper-title">ProtFunc: A Shared Sequence-Structure Backbone for Joint and Task-Specialized Protein Function Prediction</h2>
+<p class="paper-authors">Voss, T., Stickel, T., +2 authors, Serra, G.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Lysine post-translational modifications (PTMs) are critical regulators of protein function and metabolic homeostasis, dysregulation associates with cancer and neurodegeneration. While eight major lysine PTMs exist, current prediction methods treat them separately, limiting understanding of site-level modification states and cross-talk. We developed OmniK, a multimodal multi-task deep-learning model for joint prediction of eight lysine PTMs, trained on 140 reanalyzed mass spectrometry projects. OmniK achieves macro-averaged AUROC of 0.965 and 0.944-0.995 across eight species. We constructed LysPTM-StateDB (764,126 unique sites, 172,628 with multiple PTM states) and a perturbation-response dataset. Functional analysis reveals multi-modified proteins are predominantly enriched in mitochondrial and translation-related processes, revealing lysine modifications' central role in energy metabolism and protein synthesis. Together, OmniK, LysPTM-StateDB and the dataset provide an integrated platform for understanding lysine PTM regulation and disease pathogenesis.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770747v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Protein function arises at several scales: catalytic residues drive enzymatic reactions, binding pockets determine which ligands a protein recognizes, and together they define its overall activity. Computational methods, however, largely treat these levels as separate problems, with dedicated tools for active- and binding-site detection, ligand identification, and Enzyme Commission (EC) classification. Answering a single functional question therefore requires chaining several models, each trained and evaluated in isolation. This is most limiting for ligand prediction, where classifiers are usually evaluated on known pockets, even though, in practice, the pocket must first be found. We introduce ProtFunc, a unified sequence-structure model that predicts active-site residues, binding-site residues, ligand classes, and third-level EC (EC3) classes from a shared protein representation. Predicted active- and binding-site states feed directly into the enzyme and ligand classifiers, so no annotated sites are needed at inference. Compared with specialists retrained on the same data split, ProtFunc reaches F1 scores of 0.870 for active sites (approximately 0.1% higher than MERA), 0.730 for binding sites (1.3% higher than CLAPE-SMB and 1.2% lower than MPBind), and 0.831 for EC3 (1.4% higher than CLEAN). Site specialists achieve higher average precision. In end-to-end ligand prediction across 29 classes, where pockets must first be located, ProtFunc reaches a micro-F1 of 0.739 versus 0.602 for the MPBind-ErePOC cascade, an approximately 23% relative improvement under the same pocket-matching and error-counting rules. These results show that ProtFunc can provide all four functional outputs in a single model while improving end-to-end ligand prediction over the evaluated cascade of specialized models. By connecting site localization directly with functional classification, ProtFunc integrates prediction across residue, pocket, and protein scales without requiring annotated sites at inference.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770713v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -51,15 +51,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 02, 2026</span>
+<span class="date">Dec 04, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">A single-molecule atlas of human mitochondrial RNA processing and modification across 15 tissues.</h2>
-<p class="paper-authors">Fonzino, A., Angiulli, V., +4 authors, Pesole, G.</p>
+<h2 class="paper-title">ABRomicsKG: integrating multimodal antibiotic resistance data across time, space, and One Health reservoirs</h2>
+<p class="paper-authors">Quemeneur, B., Batut, B., +8 authors, Gaignard, A.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Human mitochondrial RNA processing, polyadenylation and epitranscriptomic modifications have so far been studied with separate, short-read techniques. Here we used native nanopore direct-RNA sequencing to capture all three layers simultaneously, at single-molecule resolution, across 73 post-mortem samples spanning 15 human tissues. We characterized mitochondrial transcript boundaries, maturation states, poly(A)-tail lengths, and epitranscriptomic signatures within natively sequenced molecules. Our analysis demonstrated the potential of this platform and its recently released basecalling systems to simultaneously elucidate extra-long polycistronic transcripts, heterogeneous processing intermediates, and extensive RNA modifications distributed across unprocessed mitochondrial tRNAs, rRNAs, and other biotypes. Epitranscriptomic profiles showed marked tissue-specific variation, with both conserved and tissue-enriched patterns, suggesting a coordinated relationship among RNA modifications, cleavage, and polyadenylation. Overall, our findings support nanopore direct-RNA sequencing as a robust framework for multi-omics integrated analysis of the mitochondrial RNA landscape, with strong potential for investigations in physiological and disease-associated contexts.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770478v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Antimicrobial resistance is a major global health threat whose surveillance, under the One Health framework, requires integrating heterogeneous data across human, animal, and environmental reservoirs. However, the bioinformatics workflows used to analyse genomic and metagenomic sequences typically produce isolated, tabular outputs that are difficult to compare across samples, time, and environments. Here we present ABRomicsKG, a knowledge graph designed to represent multimodal data following the FAIR principles. We first collectively conducted a review of existing ontologies within a working group of biologists, bioinformaticians, and knowledge-graph experts, and selected a relevant subset meeting community needs. The resulting model is observation-centric and integrates both temporal and spatial dimensions. It captures the results of genomic and metagenomic analyses including quality control, taxonomic assignment, resistance-gene prediction, and supports reasoning over established ontologies. To validate the model, we selected three use cases covering several applications of the One Health approach ({em Acinetobacter baumannii}, ESBL-producing {em Escherichia coli}, and aquatic microbiomes), and qualitatively evaluated its capability to answer six biologist-defined competency questions through concrete SPARQL queries. These queries retrieve resistance genes within a given time frame or geographic area, filter predictions by quality, identify genes shared between human and animal samples, and exploit the ARO hierarchy to infer antibiotic classes likely to be ineffective. All data, source code, and a web demonstrator are openly available, providing a reusable foundation for interoperable data integration across the One Health continuum.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770900v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -70,15 +70,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 02, 2026</span>
+<span class="date">Dec 04, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">On the Approximation Ratio of the Neighbor-Joining Algorithm</h2>
-<p class="paper-authors">Catanzaro, D., Pesenti, R., Pisanu, F.</p>
+<h2 class="paper-title">MANGO: Mapping Multi-cell-type Multi-scale Spatial Relationships in Spatially Resolved Omics</h2>
+<p class="paper-authors">Yang, Z., Shang, L.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Motivation: Nearly four decades after the introduction of the Neighbor-Joining (NJ) algorithm quantifying how close its phylogeny is to the optimum of the Balanced Minimum Evolution Problem (BMEP) on a given dissimilarity matrix remains an open problem. Results: We close this gap with computable, instance-speci[fi]c certi[fi]cates of the NJ approximation ratio, without solving the BMEP to optimality. We combine a hierarchy of lower bounds, including a new quartet-based peeling bound, with a certi[fi]cate based on additive [fi]tting error. We prove that the excess BME length of any phylogeny is at most n times its additive [fi]tting error, and derive a su[ffi]cient condition for exact BME optimality. On nine biological benchmarks with 12 to 500 taxa, a row-wise bound computable in O(n2 log n) time certi[fi]es an excess of at most 43.7%. Peeling improves this bound on eight of the nine datasets; the best available bounds certify approximation ratios from 1.002 to 1.409.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.30.770118v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Spatially resolved omics technologies enable molecular profiling while preserving the spatial organization of cells within tissues, facilitating the characterization of multicellular tissue architecture. Existing computational methods primarily evaluate pairwise spatial relationships between cell types, yet many biological tissue structures depend on the coordinated spatial organization of multiple cell types. Here we present MANGO (MAppiNG multi-cell-type multi-scale spatial relationships in spatially resolved Omics), a computational framework for detecting higher-order spatial co-localization across multiple spatial scales. In simulations, MANGO produces low false positives under pairwise-only spatial structure and achieves higher power than pairwise approaches for detecting higher-order spatial aggregation. Applied to MIBI-TOF data from triple-negative breast cancer patients, MANGO identifies lymphocyte aggregates composed of B cells, CD4+ T cells, and CD8+ T cells that are not recovered by pairwise testing, detects immune aggregates for which only one of the constituent pairwise interactions is individually significant, and distinguishes subgroups of cancer-associated fibroblasts based on their distinct spatial aggregation patterns. In a three-dimensional Deep-STARmap mouse brain dataset, MANGO recapitulates known neuroanatomical organization and detects neuron-glia co-localization patterns consistent with spatially organized neural microenvironments. In STARmap PLUS data from an Alzheimer's disease mouse model, MANGO identifies coordinated glial aggregation around amyloid-beta plaques and links these spatial microenvironments to differential expression of disease-associated genes. MANGO is available as an open-source R package at https://github.com/ZihanYang030/mango.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.771101v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -89,15 +89,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 02, 2026</span>
+<span class="date">Dec 04, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">What is a cell state? A Schrödinger-inspired cell state language for foundation models of life</h2>
-<p class="paper-authors">Liu, L., Yan, J.</p>
+<h2 class="paper-title">TileSig enables rapid atlas-scale heatmap visualization of multi-omics data</h2>
+<p class="paper-authors">Gatyas, B., Nemes, K., +5 authors, Pongor, L.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Large language models work because text has a natural unit, the token, that is discrete, composable, predictable from context and meaningful. Foundation models of the cell have no agreed equivalent: they tokenize nucleotides, genes, expression bins or whole cells, and recent benchmarks show that many still fail to beat linear baselines on perturbation prediction. We argue that Erwin Schrodinger's What Is Life? already contains the physical constraints that a cellular token must satisfy. His {surd}n argument fixes the minimum size of a reliable biological word; his aperiodic crystal implies a finite lexicon used in non-repeating combinations; his "order from order" and negentropy make a cell state a maintained probability distribution rather than a point; and his 1931 bridge problem prescribes how to infer dynamics from destructive snapshots. From these principles we propose a cell state language (CSL) in which co-regulated, cross-modal regulatory programs are the words, cells are sparse sentences, tissues are discourse and perturbations are verbs, and we state eight falsifiable predictions that distinguish CSL from gene-level tokenization. We tested three in public Perturb-seq data: two are supported and one is partly supported. In unperturbed K562 cells a single gene is a nearly unreadable unit (median reliability 0.07), while readouts of 64-128 program genes reach 0.77-0.87, and their noise falls with gene number at the {surd}n rate but only weakly with sequencing depth. Across 674 essential-gene knockouts, one program explains a median 57% of a held-out knockout's transcriptional effect, against 30% for the best principal component learned from the same data and about 180 single genes for half of the effect, and subunits of the same complex consistently select the same program. Combined perturbations are more nearly additive in program space than with random gene sets, though not significantly more than with single genes.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770721v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Large omics matrices often exceed the resolution available in a heatmap. We present TileSig, an open-source Python package for producing annotated, aligned heatmaps with access from R through reticulate. TileSig combines native rendering, reusable row and column orders, and numerical aggregation within predefined groups. We evaluated PNG, PDF and SVG export and demonstrated TileSig on cancer genomics and single-cell datasets. In a fetal lung RNA benchmark of 10,000 genes and 71,752 cells, median times from loaded inputs to PNG export were 5.85 s with TileSig, 330.76 s with PyComplexHeatmap and 588.74 s with R ComplexHeatmap. In a separate fetal lung demonstration, TileSig exported aligned RNA and ATAC-derived GeneScore heatmaps in a median of 8.39 s from prepared inputs containing approximately 1.70 billion matrix entries before aggregation. These results illustrate how TileSig supports rapid, repeated visualization of large omics matrices while preserving predefined group boundaries during aggregation.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.771100v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -108,15 +108,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 02, 2026</span>
+<span class="date">Dec 04, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Two-stage Dynamic Control Enabled by Computationally Designed Nanobody Based Enzyme Inhibitors</h2>
-<p class="paper-authors">Kim, Y., Sarkar, P., +2 authors, Lynch, M. D.</p>
+<h2 class="paper-title">Post-transcriptional buffering in human skeletal muscle</h2>
+<p class="paper-authors">Popov, D. V., Kulakovskiy, I. V., +1 author, Buyan, A. I.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Two-stage dynamic metabolic regulation optimizes biosynthesis by decoupling growth from product synthesis, but current abundance-based controls lack fine resolution and portability. To address this, we report a protein-level regulatory strategy using computationally designed nanobodies (VHHs) as enzyme inhibitors to modulate catalytic activity directly without altering protein abundance. Using glucose 1-dehydrogenase (Gdh) as a model system in E. coli, candidate VHHs targeting key functional epitopes (substrate, catalytic, and cofactor sites) were generated via the RFantibody framework and prioritized through in silico molecular dynamics and energetic ranking. Nine lead candidates were successfully expressed and tested. The top VHH effectively replaced abundance-based control, enabling equivalent two-stage production of myo-inositol in 2-stage microfermentations. This work establishes a versatile, programmable framework for direct enzymatic control with broad applications in metabolic engineering.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.768171v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Post-transcriptional protein buffering is a process that compensates for changes in gene and/or mRNA copy number to prevent proportional changes in specific proteins. We examined the influence of post-transcriptional protein buffering on changes in the human skeletal muscle proteomic profile (~1,800 proteins and corresponding mRNAs) after short-term and chronic reductions in physical activity and aging, as well as in comparisons of skeletal muscles with differing functional capabilities - m. vastus lateralis and m. soleus. Surprisingly, most mRNA changes (~82% of differentially expressed mRNAs included in the nalysis) induced by 3-wk bed rest and chronic inactivity were not accompanied by detectable changes in protein abundance, consistent with post-transcriptional buffering. However, complex chronic influences (combined impact of aging, chronic inactivity and inflammation) reduced this proportion to 60%, and it was only 22% for the difference between the two muscles. The activation of this mechanism is apparently limited to genes with particular functions, yet it is strongly modulated by the physiological context (e.g., kind of cell stress). Finally, we examined the contribution of protein abundance regulation at the mRNA level to changes in the proteomic profile. Among the proteins with altered abundance, the proportion of proteins regulated at the mRNA level was only ~30% (range 4% to 57%), indicating a strong contribution of post-transcriptional regulation via protein degradation and/or synthesis. In conclusion, our study revealed, for the first time, the role of post-transcriptional buffering in gene expression regulation in human skeletal muscle under physiological perturbations.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.771027v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -127,129 +127,91 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 02, 2026</span>
+<span class="date">Dec 04, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Toward Bounded Recursive Self-Improvement in Protein Design</h2>
-<p class="paper-authors">Zhang, H., Chang, C., +7 authors, Bai, L.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Can a protein design model use its own failures to decide what to learn next? We study this question with ProtScribe, a 9B-parameter model that generates protein sequences from natural-language descriptions of desired functions. To broaden the range of functions represented in training, we build a data pipeline that produces approximately 60B tokens of synthetic supervision from 92.71 million TrEMBL sequences retained after near-duplicate removal. We then use a protein knowledge graph to identify the functional requirements the model struggles to satisfy. After an initial stage of reinforcement learning, we combine requirements that the model still fails to meet into new prompts for a second stage. After two stages, ProtScribe reaches a ProTrek validation score of 29.18, exceeding both Claude Opus 5 (25.24) and the laboratory-data reference (28.44) on the same metric. On the ProteinArena design benchmark, the supervised ProtScribe checkpoint achieves 78.11% mean InterPro recovery among sequences that pass validity filtering. This training loop provides a concrete step toward recursive self-improvement in protein design by turning the failures of one model checkpoint into training tasks for the next.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.770703v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 02, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">MetaClock unifies epigenetic aging clocks for improved prediction of chronological and biological age</h2>
-<p class="paper-authors">Cheng, Y., Sun, E.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Aging is a complex and multi-factorial process, making it challenging to reliably measure and track. Epigenetic aging clocks, which are machine learning models trained on DNA methylation features to predict chronological or biological age, have become an increasingly popular approach for developing biomarkers of aging. Over the past decade, many independent epigenetic aging clocks have been proposed and evaluated in both biomedical and biological contexts. However, since different epigenetic aging clocks can often produce very different and even contradictory outputs, there is a need for robust frameworks to integrate outputs from multiple different epigenetic aging clocks. Here we introduce MetaClock, an ensemble meta-learning framework that unifies a large compendium of state-of-the-art epigenetic aging clocks to achieve improved prediction of both chronological age and functionally meaningful physiological age with enhanced consistency and interpretability. We further show that MetaClock provides substantial improvements for generalization of epigenetic aging clocks to new contexts, particularly in settings where existing data are scarce such as for new DNA methylation array platforms, less profiled tissue types, or understudied biological species. MetaClock is also more predictive of mortality and better reflects accelerated aging in age-associated disease conditions. Finally, large-scale application of MetaClock reveals interventions and exposures with putative effects on human aging in different contexts. MetaClock presents a lightweight but highly generalizable machine learning framework that can serve to elevate the accuracy and reliability of aging clocks and accelerate biomedical and biological advances in aging research.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.770688v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 02, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Comprehensive assessment of haplotype phasing with long-read sequencing in the era of complete reference genomes</h2>
-<p class="paper-authors">Zheng, Z., Ten, D., +6 authors, Luo, R.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Accurate haplotype phasing is fundamental to long-read genomic analysis, yet its performance across sequencing conditions and complex genomic regions remains insufficiently characterized. Here, we systematically benchmark different phasing methods using Genome in a Bottle samples across different long-read platforms, reference genomes, sequencing coverages, variant inputs, genomic contexts. Our results show that T2T-CHM13 generally improved read haplotagging recall in difficult genomic regions by 11.9-14.7% compared with GRCh38, while enabling more continuous phasing across previously unresolved regions. Nevertheless, switch error rates in difficult regions remained over 16-fold higher than in easy regions. Among five phasing methods, Margin generally achieved the lowest switch error rates but produced shorter phase blocks, while LongPhase provided the best balance between accuracy, continuity, and computational efficiency. Incorporating additional genetic variants improved phasing continuity but often increased errors, whereas allele-specific methylation increased phase-block NG50 on average ~59% on ONT datasets, with accuracy trade-offs varying by platform and workflow. Notably, despite phasing over 98% of benchmarkable heterozygous SNPs, only 62.40-76.90% of reads could be haplotagged, primarily due to the absence of informative heterozygous variants. Together, our findings reveal key trade-offs and remaining challenges in long-read haplotype reconstruction and provide a reproducible framework for phasing evaluation.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.770700v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 02, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">An interpretable model of T-cell receptor MHC-I recognition predicts clinical response to immune checkpoint blockade</h2>
-<p class="paper-authors">Chen, S. F., Steele, R. J., Oermann, E. K.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Adaptive CD8+ T-cell immunity relies on two coupled events: presentation of intracellular peptides by class I human leukocyte antigen (HLA) molecules and engagement of the resulting peptide-HLA (pMHC) complex by a T-cell receptor (TCR). Although modern pMHC presentation prediction models are highly performant, generalizing from sequence inputs to TCR-pMHC recognition, effector function, and immunotherapy benefit remains an open challenge for even the largest, most sophisticated models. We present an alterantive predictive paradigm using a small, interpretable model that embeds and compares sequence windows across peptide, HLA, and complementarity-determining region 3 (CDR3) sequences to model TCR-pMHC recognition and T-cell response. Requiring no large-scale pretraining and orders of magnitude less compute, our model outperforms fine-tuned protein-language-model baselines on held-out TCR recognition benchmarks and transfers zero-shot to ex vivo viral multimer binding, cytotoxicity, and cytokine release assays. When applied to pretreatment intratumoral TCR{beta} repertoires and neoantigen targets across four immune checkpoint blockade cohorts, LAMINA-TCR predicts clinical response, exceeding external pan-epitope TCR baselines, dedicated pMHC-only predictors, and repertoire ecology controls. Together, these findings represent a transparent framework spanning molecular TCR binding to patient-level immunotherapy response, and challenge the paradigm of naively using language models for on biological sequence tasks.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.770633v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 02, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Development of a YOLO-Based Automated Analysis System for DNA Fiber Assays and Its Implementation as a Web Application</h2>
-<p class="paper-authors">Yamato, T., Karasawa, H., +4 authors, Abe, T.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Measurement systems for DNA replication velocity are essential assays for elucidating the mechanisms of DNA replication and characterizing various compounds that act on DNA. Among these, the DNA fiber assay is widely utilized as an effective method for directly evaluating DNA replication rates by visualizing nascent DNA strands. However, acquired fluorescence microscopy images frequently contain background noise, uneven staining, and overlapping fibers, making accurate automated extraction and length measurement of DNA fibers difficult using simple rule-based image analysis algorithms. Consequently, most analyses still rely on manual measurements by researchers, which is labor-intensive and limits reproducibility.Although several machine learning-based automated DNA fiber analysis methods have been proposed in recent years, their training datasets are not publicly available, and they are rarely implemented in user-friendly formats accessible to bench scientists. Furthermore, rapid advancements in computer vision, particularly object detection models, offer the potential to achieve higher accuracy than existing tools. In this study, we developed a novel automated DNA fiber analysis system based on the object detection model YOLOv8 (You Only Look Once v8). To improve annotation quality, we introduced automated segmentation using the Segment Anything Model (SAM) into the training data generation pipeline. Additionally, we applied an AI-based super-resolution technique as an auxiliary preprocessing step for low-resolution microscopy images and evaluated its contribution to analytical accuracy. Beyond ongoing replication tracks, our system enables the automated detection and classification of DNA fibers representing replication initiation and termination stages. Experimental results across datasets acquired under multiple imaging conditions demonstrated that our method achieves superior detection performance compared to conventional approaches and maintains stable analytical accuracy even on datasets acquired under conditions absent from the training set. Because the developed system is implemented as a web application, its generalization performance is expected to further improve through continuous updates incorporating images acquired across diverse laboratory environments.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.770679v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, cancer biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 02, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Conditional surface exposition of Calnexin enables Antibody-Drug Conjugate Targeting in Liver Tumors.</h2>
-<p class="paper-authors">LE GUEZENNEC, X., Nguyen, A. T., +6 authors, Bard, F.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Antibody-drug conjugates (ADC) have become an important therapeutic modality against cancer. While linker and cytotoxic payload are important for the safety and efficacy of ADC, the target plays a critical role in efficacy and toxicity, as it is often expressed on non-tumoral tissue. Here, we describe the development of ADC against Calnexin (CNX), an endoplasmic reticulum (ER) resident protein transported at the cell surface upon O-glycosylation to participate in extracellular matrix (ECM) degradation, creating a disease-state dependent antigen. We find that CNX is essential for tumor growth and report the development of human CNX antibodies, which block ECM degradation and accumulate in tumors. Quantification of glycosylated CNX using a specific proximity-ligation assay in various liver tumors allows the selection of cancer cell lines and patient derived xenografts (PDX). CNX ADC demonstrates the ability to shrink tumors derived from cell lines and PDX. In sum, we report a new class of ADC against a conditionally surface-exposed target efficacious against liver cancer.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.30.770098v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, cancer biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 02, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Serglycin's role in Sorafenib Resistance and Is Counteracted by Yin Yang Gong Ji via the SRGN/TGF-β2 Axis in Primary Liver Cancer</h2>
-<p class="paper-authors">Wang, X., Sun, H., +1 author, Li, Y.</p>
+<h2 class="paper-title">MaizeSiteTrace V3.3 for transcript-level prioritization of microRNA target sites in maize</h2>
+<p class="paper-authors">Cocozza, L.</p>
 <div class="paper-abstract">
 <p><strong>Abstract:</strong> </p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.29.769400v1?rss=1" target="_blank">
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.771111v1?rss=1" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
+<div class="paper-meta">
+<span class="keyword">bioinformatics, synthetic biology</span>
+<span class="date">Dec 04, 2026</span>
+<span class="journal">bioRxiv</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">Multi-omics integration reveals a hepatic Fgf21-glucose-lipid axis linking HMGCR inhibition to mitochondrial dysfunction and statin-related side effects</h2>
+<p class="paper-authors">Grausa, K., Banabazi, M. H., +8 authors, Oskolkov, N.</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> Statins inhibit 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) reductase (HMGCR) and have been reported to exert adverse effects on mitochondrial function, yet the underlying mechanisms remain unclear. To investigate this, we developed an analytical integrative multi-omics model based on transcriptomic, metabolomic, and phenotypic information from mice with Hmgcr knockout. The resulting integrative multi-omics network identifies glucose and the hepatokine fibroblast growth factor 21 (Fgf21) as central hubs, with acylcarnitines and ceramides as the key lipid metabolites within this network. The observed gene-glucose-lipid axis is consistent with hepatic stress signalling, particularly via upregulated Fgf21, likely representing an adaptive response to reduced glucose availability and impaired lipid utilization. Together, these findings suggest that Hmgcr knockout is accompanied by glucose insufficiency, mitochondrial lipid accumulation, and Fgf21-mediated stress signalling, which may explain the systemic metabolic consequences of disrupting cholesterol biosynthesis, analogous to statin treatment. This study additionally demonstrates the power of integrative multi-omics analysis to uncover coordinated molecular relationships across biological layers, revealing potential regulatory and metabolic connections, such as the novel linkage between Fgf21, acylcarnitines, and ceramides, that remain hidden when individual omics datasets are analyzed in isolation.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.771131v1?rss=1" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
+<div class="paper-meta">
+<span class="keyword">bioinformatics, synthetic biology</span>
+<span class="date">Dec 04, 2026</span>
+<span class="journal">bioRxiv</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">Human-based and nuclease-free programmable RNA knockdown with reduced transcriptome-wide toxicity</h2>
+<p class="paper-authors">Sinnott, R. W., Dickinson, B. C.</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> Programmable RNA degradation enables both biological research and emerging RNA-directed therapeutics, but existing genetically encodable platforms rely on applying nucleases that drive significant off-target transcript degradation resulting in cellular toxicity and immunogenicity. Here we report CIRTSv2-ZFP36F126N, a 459-amino-acid programmable RNA-degradation system built entirely from human proteins. We screened human proteins for proximity-dependent, but RNA-binding independent knockdown of disease-relevant transcripts and paired the most active effector, ZFP36, with CIRTS, a humanized, guide-dependent RNA-targeting module. Rather than cleaving RNA directly, CIRTSv2-ZFP36F126N recruits endogenous decay and translational silencing machinery, reducing the number of significantly perturbed off-target transcripts by ~80% relative to Cas13d and shRNA. The platform achieves efficient knockdown of multiple disease-relevant mRNAs and lncRNA, lowers toxic -synuclein protein by over 50%, and improves cell viability in an -synuclein-overexpression model. Its compact, all-human design expands the mechanistic space available for RNA-targeting therapeutics and provides an improved platform for programmable RNA control.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770920v1?rss=1" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
+<div class="paper-meta">
+<span class="keyword">bioinformatics, synthetic biology</span>
+<span class="date">Dec 04, 2026</span>
+<span class="journal">bioRxiv</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">Target-cached co-folding and diffusion compression for accelerated large-scale virtual screening</h2>
+<p class="paper-authors">Wen, K., Bi, S., +4 authors, Ma, D.</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> All-atom co-folding models accurately predict protein-ligand structures; in particular, Boltz-2 combines structural modeling with quantitative binding affinity prediction, showing strong potential for structure-based drug discovery. However, recomputing deep Pairformer layers and multi-step diffusion for each candidate prevents screening large chemical libraries. In virtual screening, early Pairformer computation is largely redundant because receptor inputs remain constant across millions of ligands. Here, we present a training-free target-caching framework, TaiFoldHT, which reuses cached receptor representations in early layers while keeping terminal layers unfrozen to preserve induced-fit co-folding accuracy. Extending this design, TaiFoldHT-VS skips diffusion during affinity scoring to match uncached Boltz-2 across benchmarks at 9.8-fold speedup, while TaiFold-vinaHT handles large receptors under low memory. Deployed across 18 targets against 355 million ZINC22 compounds each, this framework bridges all-atom modeling and large-scale drug discovery.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.770953v1?rss=1" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
+<div class="paper-meta">
+<span class="keyword">bioinformatics, synthetic biology</span>
+<span class="date">Dec 04, 2026</span>
+<span class="journal">bioRxiv</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction</h2>
+<p class="paper-authors">Zhang, T., Li, Y., +3 authors, Cai, H.</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> Predicting transcriptional responses to genetic perturbations in new cellular contexts or for unmeasured targets is central to virtual-cell modeling. Here we analyzed harmonized single-cell Perturb-seq screens from independent studies under study-family holdout (Context-OOD), global target holdout (Target-OOD) and their combination (Double-OOD) to determine what transfers from existing measurements and where additional measurements improve prediction. Across held-out study families, a source-scaled mean of measured same-target responses provided a strong baseline that learned models did not consistently outperform. In X-Atlas, finite-cell sampling accounted for an estimated 64% of measured response energy, and the unperturbed-cell features we tested did not reliably predict the response scale required in each query context. At 32 reference cells per target, distributing measurements across four donor contexts improved both response accuracy and target discrimination relative to concentrating them in one. In X-Atlas, profiling eight local anchor perturbations at 32 cells each in every query context recovered 78% of the gain over the donor mean attainable by fitting a single scale to the held-out responses. In Double-OOD, allocating 4,096 cells to local anchors yielded higher response accuracy but slightly lower target discrimination than profiling the evaluation targets in reference contexts. In Target-OOD, gains from prior-informed models were concentrated among targets with reproducible responses, and the model that performed best on the development panel did not outperform a zero-response baseline on 7,323 out-of-panel targets from the same K562 genome-wide screen. The value of additional measurements therefore depends on existing perturbation evidence and on whether the goal is response accuracy or target discrimination.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.771076v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -260,15 +222,91 @@
 </div><div class="paper" data-keywords="bioinformatics, cancer biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 02, 2026</span>
+<span class="date">Dec 04, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Multi-omic characterisation of the prognostically significant signet ring cell state in Oesophageal Adenocarcinoma</h2>
-<p class="paper-authors">Bleaney, C. W., Baker, S. M., +8 authors, Sharrocks, A.</p>
+<h2 class="paper-title">An integrated single-cell atlas resolves malignant and stromal subtype heterogeneity in pancreatic ductal adenocarcinoma</h2>
+<p class="paper-authors">Yang, Y. E., Cui, Q., +3 authors, Peng, X. L.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> A subset of oesophageal adenocarcinomas (OAC) contains morphologically distinct signet ring cell populations, which confer a poorer prognosis than tumours consisting of the more common intestinal type. However, the molecular features and regulatory programmes that define this clinically important cell state remain poorly understood. Integrating spatial transcriptomics, single-nucleus RNA-seq and single-nucleus ATAC-seq, we identified a well-defined signet ring-associated malignant state characterised by a Barretts/goblet-like secretory programme. This signet ring-associated state occurred across different genetic subclones, indicating that its identity was not confined to a single genetically defined lineage. Signet ring cells also exhibited a distinct accessible chromatin landscape, implicating core OAC transcription factors from the HNF4 and FOX families, together with KLF5 and ATOH1, as candidate regulators. Gene expression programmes derived from the signet ring-associated population mapped to spatially restricted tumour regions and were enriched in signet ring-positive tumour tissue samples from the nationwide Oesophageal Cancer Clinical and Molecular Stratification (OCCAMS) OAC cohort. Molecular scoring within this cohort also highlighted tumours initially classified as signet ring-negative, a subset of which contained signet ring cells on expert pathological re-review. Together, these data define a molecular blueprint for the OAC signet ring cell state, linking it to a Barretts/goblet-like secretory programme and identifying candidate transcriptional regulators that may contribute to its emergence and maintenance.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.11.30.770151v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Pancreatic ductal adenocarcinoma (PDAC) comprises basal-like and classical tumor subtypes and tumor-promoting (proCAF) and tumor-restraining (restCAF) subtypes of cancer-associated fibroblasts, both of them being prognostic. Each subtype gene list was derived from a single dataset, and its transferability across datasets is compromised by differences in experimental and analysis protocols. Here we curate 15 single-cell and single-nucleus RNA-seq datasets of primary PDAC, comprising 786,736 cells from 174 samples, and analyze each dataset with one workflow. We call tumor and fibroblast subtypes in every dataset, identify the genes that distinguish them, and integrate the per-dataset gene lists into master lists of the 25 most recurrent genes per subtype. In leave-one-out tests, the fibroblast master list is detected more widely and separates proCAF from restCAF better than lists derived from a single dataset, and the tumor master list improves the detection of basal-like cells and the separation of classical cells. Across 151 patients, basal-like tumors are coupled with proCAF-rich stroma, a relationship that the master lists capture and the single-dataset lists do not. This integrated atlas provides a reference for malignant and stromal subtype heterogeneity in PDAC, and the master lists are reusable for scoring tumor and fibroblast subtypes in new single-cell datasets.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.770369v1?rss=1" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="bioinformatics, cancer biology">
+<div class="paper-meta">
+<span class="keyword">bioinformatics, cancer biology</span>
+<span class="date">Dec 04, 2026</span>
+<span class="journal">bioRxiv</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">Apoptotic Caspases Limit Drug-Induced Inflammatory Response in Small Cell Lung Cancer</h2>
+<p class="paper-authors">Sothyratnam, S., Dammert, M. A., +14 authors, Sos, M. L.</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> Small-cell lung cancer (SCLC) is an aggressive malignancy characterized by an immunologically cold tumor microenvironment (TME) and limited long-term therapeutic responses. Although apoptotic caspases are central mediators of programmed cell death, their role in regulating tumor immunogenicity remains poorly understood. Here, we employed spatial, single-cell and bulk transcriptomic analyses of in vitro and in vivo SCLC models, to demonstrate that SCLC cells exhibit high basal caspase activity that is, however, disconnected from their cell death commitment. Instead, caspase suppression during cytotoxic treatment markedly enhances inflammatory signalling, characterized by the activation of interferon (IFN)- and NF-{kappa}B-associated transcriptional programs and increased expression of inflammatory chemokines. Notably, disruption of mitochondrial apoptosis through BAX/BAK depletion substantially reduces cell death without abolishing inflammatory signalling, suggesting that cell death execution and inflammatory activation can be uncoupled. In autochthonous SCLC mouse models, combined caspase inhibition and cytotoxic treatment increases intratumoral T-cell abundance. Moreover, Casp9-deficient tumors exhibit enhanced inflammatory and antigen-presentation programs even in the absence of chemotherapy, accompanied by alterations in the immune microenvironment and improved responses to cisplatin-etoposide treatment. Overall, our data suggest that caspases may represent therapeutically actionable targets to reprogram the TME of SCLC and improve the efficacy of chemotherapeutic regimens.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.770233v1?rss=1" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="bioinformatics, cancer biology">
+<div class="paper-meta">
+<span class="keyword">bioinformatics, cancer biology</span>
+<span class="date">Dec 04, 2026</span>
+<span class="journal">bioRxiv</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">Repressor element-1 silencing transcription factor dependent anti-IR/IGF1R sensitivity in Ewing sarcoma.</h2>
+<p class="paper-authors">Barnes, D. J., Dutton, P., +25 authors, HASSAN, A. B.</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> Evaluation of the extremes of phenotype can lead to mechanism discovery, such as in the rare enigmatic responses to an anti-cancer agent. Here, we performed a Bayesian Phase IIa biomarker directed trial (EuroSarc-LINES) of sixteen participants with advanced and refractory Ewing sarcoma (EWS) that underwent bulk tumour RNA-Seq and 18FDG-PET-CT before and after administration of a dual oral anti-IR/IGF1R kinase inhibitor (Linsitinib). A single partial metabolic responder had low baseline 18FDG tumour uptake and expressed the EWSR1::FLI1 fusion gene, a neuronal gene signature normally repressed by the RE-1 silencing transcription factor (REST/NRSF), a REST mRNA splice variant (REST209) and neuronal differentiation protein biomarkers. REST normally represses neuronal gene expression via RE-1 consensus DNA binding and recruitment of SIN3A/B-HDAC1/2 and Co-REST/LSD1 mediated chromatin repressor complexes. CRISPR/Cas9 mediated REST heterozygote deletion in an EWS cell line resulted in increased Linsitinib sensitivity, rescued by REST complementation. The associated REST neuronal gene signature included multiple IGF signaling pathway (IR/IGF1R) modifiers (REST-Sig), also observed in 6.4% of 622 cancer cell lines. DepMap CRISPR perturbation screen dependencies also identified additional REST expression dependent IR/IGF1R pathway mechanistic modifiers. Chemical induced REST-less-ness using either iHDAC1/2 (Entinostat) or iLSD1 (SP2509) inhibition did not regenerate REST-Sig alone, but iLSD1 increased Linsitinib dependent sensitivity in a REST dependent manner. Experimental evaluation of a rare clinical responder to an anti-IR/IGF1R small molecule inhibitor identified REST dependent sensitivity associated with multiple mechanistic pathway signaling modifiers. REST-less and associated neuronal differentiation may account for a rare anti-IR/IGF1R pathway sensitivity mechanism in EWS.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770737v1?rss=1" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="bioinformatics, cancer biology">
+<div class="paper-meta">
+<span class="keyword">bioinformatics, cancer biology</span>
+<span class="date">Dec 04, 2026</span>
+<span class="journal">bioRxiv</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">Macrophage targeting in meningioma: tumor-associated immune niche determines differential sensitivity to CSF1R blockade</h2>
+<p class="paper-authors">Lotsch, C., Warta, R., +14 authors, Herold-Mende, C.</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> </p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770722v1?rss=1" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="bioinformatics, cancer biology">
+<div class="paper-meta">
+<span class="keyword">bioinformatics, cancer biology</span>
+<span class="date">Dec 04, 2026</span>
+<span class="journal">bioRxiv</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">PANCprofiler: a transcriptional framework for resolving tumour-cell heterogeneity and therapeutic vulnerabilities in pancreatic cancer</h2>
+<p class="paper-authors">Fraunhoffer, N., Chocoloff, V., +16 authors, Dusetti, N.</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> Pancreatic ductal adenocarcinoma (PDAC) exhibits extensive tumour-cell heterogeneity, yet its patient-specific configuration and therapeutic implications remain unclear. Using single-cell RNA sequencing of 41 patient-derived PDAC cultures, we developed PANCprofiler, a transcriptional framework identifying 28 recurrent tumour-cell programs and four tumour-cell macrostates: Classical, Squamoid, Squamous and EMT-like. These macrostates coexisted within individual tumours, varied between patients and were recovered across independent cohorts. They were associated with clinical outcomes, with Classical and Squamous defining a prognostic axis with the most favourable and adverse outcomes, respectively. Treatment was associated with reduced Squamoid and increased EMT-like tumour-cell proportions. Within individual macrostates, distinct transcriptional programs showed different drug responses. Analysis of treatment-induced pathways identified ATF3 as a candidate modulator of drug response. Pharmacological induction of ATF3 reduced cytotoxic responses to standard-of-care chemotherapies while enhancing cytotoxic responses to daraxonrasib.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.770744v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -279,15 +317,34 @@
 </div><div class="paper" data-keywords="machine learning, cancer biology">
 <div class="paper-meta">
 <span class="keyword">machine learning, cancer biology</span>
-<span class="date">Dec 02, 2026</span>
+<span class="date">Dec 04, 2026</span>
 <span class="journal">PubMed</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Nano-enabled RNA and gene therapeutics for genetic and rare diseases: a data-driven landscape analysis.</h2>
-<p class="paper-authors">Bowen Ni, Yawei Liu, +3 authors, Minyi He</p>
+<h2 class="paper-title">Computational protocol for precise identification of microbial species in human genomic data using PRISM.</h2>
+<p class="paper-authors">Ahmad Salman Sirajee, Bassel Ghaddar, +1 author, Subhajyoti De</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> This study provides a macro-level, data-driven synthesis of the global research landscape at the intersection of nanotechnology, molecular biology, and clinical translation for inherited diseases.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/43126329/" target="_blank">
+<p><strong>Abstract:</strong> We present PRISM, a computational pipeline for identifying microbial signatures in low-biomass sequencing data. We describe steps for installing PRISM, preparing required reference databases and annotations, and organizing paired-end RNA sequencing reads. We then detail how to execute PRISM, including taxonomic screening, host-read depletion, full-length alignment, and machine-learning-based microbial profiling. Finally, we explain how to review taxon-level scores, read-level annotations, and retained microbial sequences. This protocol is designed to mitigate false-positive microbial signals that arise from sequencing misclassification and environmental/reagent contamination. For complete details on the use and execution of this protocol, please refer to Ghaddar et al.</p>
+<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/43138052/" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="machine learning, cancer biology">
+<div class="paper-meta">
+<span class="keyword">machine learning, cancer biology</span>
+<span class="date">Jun 09, 2026</span>
+<span class="journal">PubMed</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">Mathematical and machine learning-assisted modelling of Raman spectroscopy for biomedical applications.</h2>
+<p class="paper-authors">Jorge Servert Lerdo de Tejada, Jan Vališ, +6 authors, Pavel Matějka</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> Over the past few decades, Raman spectroscopy has emerged as a powerful biomedical tool. Its non-destructive nature and sensitivity to subtle biochemical changes, particularly when combined with machine learning, have enabled promising applications such as surgical assistance and cancer diagnosis. Nevertheless, there are still several challenges, including high data dimensionality, biological sample variability, and imbalanced datasets, which can limit its clinical potential. These challenges also complicate the design of reliable instrumentation and analytical software pipelines. In this critical review, we focus on mathematical and machine learning-assisted spectral generation methods that aim to enhance the applicability of Raman spectroscopy in biomedical research. We explore various spectral generation techniques, ranging from bottom-up approaches (like DFT and TD-DFT) that involve quantum mechanics simulations, to AI-assisted spectral generation techniques (such as GANs and Auto-encoders), while examining their advantages and limitations. Additionally, we discuss the challenges of transitioning Raman spectroscopy from controlled in vitro applications to comprehensive in vivo use. Instead of proposing new methodologies, we summarise and critically evaluate existing mathematical approaches that may assist with signal optimisation, safety analysis, and probe design. By making these methodologies more accessible, we outline open challenges and future directions to provide guidance with reduced costs, shorter development cycles, and improved safety profiles. Finally, we highlight open challenges and outline future research directions to inspire further progress in this field.</p>
+<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/42302682/" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
