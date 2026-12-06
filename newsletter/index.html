@@ -32,15 +32,15 @@
 <section class="papers-list" id="papersList"><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 04, 2026</span>
+<span class="date">Dec 05, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">ProtFunc: A Shared Sequence-Structure Backbone for Joint and Task-Specialized Protein Function Prediction</h2>
-<p class="paper-authors">Voss, T., Stickel, T., +2 authors, Serra, G.</p>
+<h2 class="paper-title">PointillViz: an extensible workbench for dynamic exploration and AI-enhanced analysis of spatial omics data</h2>
+<p class="paper-authors">Gargoori Motlagh, A., Blaser, L. L., +7 authors, La Manno, G.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Protein function arises at several scales: catalytic residues drive enzymatic reactions, binding pockets determine which ligands a protein recognizes, and together they define its overall activity. Computational methods, however, largely treat these levels as separate problems, with dedicated tools for active- and binding-site detection, ligand identification, and Enzyme Commission (EC) classification. Answering a single functional question therefore requires chaining several models, each trained and evaluated in isolation. This is most limiting for ligand prediction, where classifiers are usually evaluated on known pockets, even though, in practice, the pocket must first be found. We introduce ProtFunc, a unified sequence-structure model that predicts active-site residues, binding-site residues, ligand classes, and third-level EC (EC3) classes from a shared protein representation. Predicted active- and binding-site states feed directly into the enzyme and ligand classifiers, so no annotated sites are needed at inference. Compared with specialists retrained on the same data split, ProtFunc reaches F1 scores of 0.870 for active sites (approximately 0.1% higher than MERA), 0.730 for binding sites (1.3% higher than CLAPE-SMB and 1.2% lower than MPBind), and 0.831 for EC3 (1.4% higher than CLEAN). Site specialists achieve higher average precision. In end-to-end ligand prediction across 29 classes, where pockets must first be located, ProtFunc reaches a micro-F1 of 0.739 versus 0.602 for the MPBind-ErePOC cascade, an approximately 23% relative improvement under the same pocket-matching and error-counting rules. These results show that ProtFunc can provide all four functional outputs in a single model while improving end-to-end ligand prediction over the evaluated cascade of specialized models. By connecting site localization directly with functional classification, ProtFunc integrates prediction across residue, pocket, and protein scales without requiring annotated sites at inference.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770713v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Converting spatial omics data into biological discovery requires an iterative process of exploration, hypothesis identification, and quantitative analysis. This process is supported by a constellation of community-developed methods and can be augmented by the use of artificial intelligence. Here, we introduce PointillViz, a scalable and extensible workbench designed to facilitate biological discovery by unifying interactive data visualization and quantitative analysis across spatial scales, tissue volumes and molecular modalities. PointillViz serves an open registry of community-driven tools that extend its built-in features and provides dedicated in-app support for AI agents to explore data, leverage existing methods and write new analyses. Together, these capabilities establish a platform that can evolve alongside the needs of the scientific community and advances in artificial intelligence. PointillViz is available at pointillviz.com.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770895v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -51,15 +51,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 04, 2026</span>
+<span class="date">Dec 05, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">ABRomicsKG: integrating multimodal antibiotic resistance data across time, space, and One Health reservoirs</h2>
-<p class="paper-authors">Quemeneur, B., Batut, B., +8 authors, Gaignard, A.</p>
+<h2 class="paper-title">spDecon: a simple, unified model for spatial omics deconvolution</h2>
+<p class="paper-authors">Xu, S., Li, S., +1 author, Song, D.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Antimicrobial resistance is a major global health threat whose surveillance, under the One Health framework, requires integrating heterogeneous data across human, animal, and environmental reservoirs. However, the bioinformatics workflows used to analyse genomic and metagenomic sequences typically produce isolated, tabular outputs that are difficult to compare across samples, time, and environments. Here we present ABRomicsKG, a knowledge graph designed to represent multimodal data following the FAIR principles. We first collectively conducted a review of existing ontologies within a working group of biologists, bioinformaticians, and knowledge-graph experts, and selected a relevant subset meeting community needs. The resulting model is observation-centric and integrates both temporal and spatial dimensions. It captures the results of genomic and metagenomic analyses including quality control, taxonomic assignment, resistance-gene prediction, and supports reasoning over established ontologies. To validate the model, we selected three use cases covering several applications of the One Health approach ({em Acinetobacter baumannii}, ESBL-producing {em Escherichia coli}, and aquatic microbiomes), and qualitatively evaluated its capability to answer six biologist-defined competency questions through concrete SPARQL queries. These queries retrieve resistance genes within a given time frame or geographic area, filter predictions by quality, identify genes shared between human and animal samples, and exploit the ARO hierarchy to infer antibiotic classes likely to be ineffective. All data, source code, and a web demonstrator are openly available, providing a reusable foundation for interoperable data integration across the One Health continuum.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770900v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Spatial molecular measurements often combine signals from multiple cell populations, and differences in reference availability, tissue composition and assay properties make these mixtures difficult to resolve. Here, we introduce spDecon, a unified framework for reference-free, reference-based, histology-informed, multi-sample and paired multi-omics deconvolution. spDecon accounts for the total signal at each spot using a non-negative mixture model with a generalized Kullback-Leibler objective. Molecular profiles can be estimated from the data, fixed using references or linked across samples and modalities, with spatial regularization guiding reference-free inference. Across seven RNA pseudo-spot datasets, spDecon performed best overall among seven reference-free methods in recovering cell-type composition and expression profiles. Reference-based benchmarks also showed competitive accuracy using supplied cell-type profiles. Adding histology improved recovery of annotated tissue compartments, with effects on boundary delineation varying across sections. Independent protein deconvolution recovered spatial structures consistent with paired RNA measurements and pathology annotations, while chromatin-accessibility benchmarks showed recovery of known cell-type mixtures. Joint analysis of 102,544 spots from 12 colorectal liver metastasis sections across five patients recovered shared hepatic, immune and stromal programs and allowed their expression profiles to be compared across conditions. Joint RNA-protein and RNA-ATAC analyses also resolved tissue structures that were less apparent in protein-only or ATAC-only analyses. Together, these results support spDecon as a flexible framework for linking spatial mixture estimation to tissue organization and molecular variation across samples and modalities.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.771269v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -70,15 +70,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 04, 2026</span>
+<span class="date">Dec 05, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">MANGO: Mapping Multi-cell-type Multi-scale Spatial Relationships in Spatially Resolved Omics</h2>
-<p class="paper-authors">Yang, Z., Shang, L.</p>
+<h2 class="paper-title">Incorporating RNA 3D Motifs into RNA secondary structure prediction</h2>
+<p class="paper-authors">Sebeke, M., Voss, B.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Spatially resolved omics technologies enable molecular profiling while preserving the spatial organization of cells within tissues, facilitating the characterization of multicellular tissue architecture. Existing computational methods primarily evaluate pairwise spatial relationships between cell types, yet many biological tissue structures depend on the coordinated spatial organization of multiple cell types. Here we present MANGO (MAppiNG multi-cell-type multi-scale spatial relationships in spatially resolved Omics), a computational framework for detecting higher-order spatial co-localization across multiple spatial scales. In simulations, MANGO produces low false positives under pairwise-only spatial structure and achieves higher power than pairwise approaches for detecting higher-order spatial aggregation. Applied to MIBI-TOF data from triple-negative breast cancer patients, MANGO identifies lymphocyte aggregates composed of B cells, CD4+ T cells, and CD8+ T cells that are not recovered by pairwise testing, detects immune aggregates for which only one of the constituent pairwise interactions is individually significant, and distinguishes subgroups of cancer-associated fibroblasts based on their distinct spatial aggregation patterns. In a three-dimensional Deep-STARmap mouse brain dataset, MANGO recapitulates known neuroanatomical organization and detects neuron-glia co-localization patterns consistent with spatially organized neural microenvironments. In STARmap PLUS data from an Alzheimer's disease mouse model, MANGO identifies coordinated glial aggregation around amyloid-beta plaques and links these spatial microenvironments to differential expression of disease-associated genes. MANGO is available as an open-source R package at https://github.com/ZihanYang030/mango.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.771101v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> The function of a non-coding RNA is tightly linked to its structure, which is formed in a hierarchical folding process. During the folding process, the secondary structure forms first and provides the building blocks for the tertiary structure, which include hairpin, bulge, internal, and multi-loops. Some of these loops recur in experimentally determined tertiary structures of evolutionarily distinct RNAs. These RNA 3D motifs are characterized by non-Watson-Crick base pairs and play crucial roles in stabilizing the native RNA conformation and in facilitating protein interactions. In this work, we present RNAMotiFold, an algorithm that simultaneously predicts RNA secondary structure and detects RNA 3D loop motifs, based on motif annotations from the RNA 3D Motif Atlas. Our results show that it is competitive with other state-of-the-art approaches, in terms of both computation speed and prediction accuracy. A position-aware variant together with a partition function based probabilistic analysis makes it possible to compute individual motif occurrence probabilities. In summary, we think that RNAmotiFold significantly extends the possibilities to analyse RNA secondary structures and could serve as a valuable source of information for tertiary structure elucidation.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.04.771361v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -89,15 +89,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 04, 2026</span>
+<span class="date">Dec 05, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">TileSig enables rapid atlas-scale heatmap visualization of multi-omics data</h2>
-<p class="paper-authors">Gatyas, B., Nemes, K., +5 authors, Pongor, L.</p>
+<h2 class="paper-title">Flow matching-based transcript assignment with EBB&amp;Flow</h2>
+<p class="paper-authors">Tosh, C., Quinn, J. F., +1 author, Tansey, W.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Large omics matrices often exceed the resolution available in a heatmap. We present TileSig, an open-source Python package for producing annotated, aligned heatmaps with access from R through reticulate. TileSig combines native rendering, reusable row and column orders, and numerical aggregation within predefined groups. We evaluated PNG, PDF and SVG export and demonstrated TileSig on cancer genomics and single-cell datasets. In a fetal lung RNA benchmark of 10,000 genes and 71,752 cells, median times from loaded inputs to PNG export were 5.85 s with TileSig, 330.76 s with PyComplexHeatmap and 588.74 s with R ComplexHeatmap. In a separate fetal lung demonstration, TileSig exported aligned RNA and ATAC-derived GeneScore heatmaps in a median of 8.39 s from prepared inputs containing approximately 1.70 billion matrix entries before aggregation. These results illustrate how TileSig supports rapid, repeated visualization of large omics matrices while preserving predefined group boundaries during aggregation.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.771100v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Imaging-based spatial transcriptomics resolves individual transcripts at subcellular resolution, but nearly every downstream analysis first requires those transcripts to be partitioned into cells. Existing segmentation methods miss cells without detected nuclei, improperly merge adjacent cells, and misassign transcripts across cell boundaries, introducing systematic bias and errors into cell typing, differential expression, and spatial analyses. We introduce EBB&amp;Flow, a self-supervised approach that treats transcript assignment as a continuous transport problem and learns a flow matching model to map transcripts to their correct cell of origin, even if that cell was not captured in the original segmentation. In benchmarks spanning 13 datasets, five commercial platforms, and seven tissue types, EBB&amp;Flow was the only method tested to consistently lower transcript spillover from nearby cells and best increased concordance with matched single-cell RNA-seq data. EBB&amp;Flow distinguishes itself from other methods in that it is able to split undersegmented cells and discover de novo cells missed in the original segmentation. Across datasets, we find that current 2D nuclei segmentation approaches lose a median of 53% of cells, which EBB&amp;Flow subsequently recovers. We show through extensive analyses that these additional cells are biologically plausible, often can be found in the z-stack of the DAPI imaging, and improve the overall structural coherence of tissue regions. Open source code, package, and documentation for EBB&amp;Flow are publicly available at (https://tansey-lab.github.io/ebbflow).</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.04.771369v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -108,15 +108,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 04, 2026</span>
+<span class="date">Dec 05, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Post-transcriptional buffering in human skeletal muscle</h2>
-<p class="paper-authors">Popov, D. V., Kulakovskiy, I. V., +1 author, Buyan, A. I.</p>
+<h2 class="paper-title">ASSIGN: Agent-aSsisted, Structure-Informed and reference-Guided computational screeNing of small molecules</h2>
+<p class="paper-authors">XIAO, Y., Wang, Y., +7 authors, Zheng, Y.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Post-transcriptional protein buffering is a process that compensates for changes in gene and/or mRNA copy number to prevent proportional changes in specific proteins. We examined the influence of post-transcriptional protein buffering on changes in the human skeletal muscle proteomic profile (~1,800 proteins and corresponding mRNAs) after short-term and chronic reductions in physical activity and aging, as well as in comparisons of skeletal muscles with differing functional capabilities - m. vastus lateralis and m. soleus. Surprisingly, most mRNA changes (~82% of differentially expressed mRNAs included in the nalysis) induced by 3-wk bed rest and chronic inactivity were not accompanied by detectable changes in protein abundance, consistent with post-transcriptional buffering. However, complex chronic influences (combined impact of aging, chronic inactivity and inflammation) reduced this proportion to 60%, and it was only 22% for the difference between the two muscles. The activation of this mechanism is apparently limited to genes with particular functions, yet it is strongly modulated by the physiological context (e.g., kind of cell stress). Finally, we examined the contribution of protein abundance regulation at the mRNA level to changes in the proteomic profile. Among the proteins with altered abundance, the proportion of proteins regulated at the mRNA level was only ~30% (range 4% to 57%), indicating a strong contribution of post-transcriptional regulation via protein degradation and/or synthesis. In conclusion, our study revealed, for the first time, the role of post-transcriptional buffering in gene expression regulation in human skeletal muscle under physiological perturbations.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.771027v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Selecting compounds for experimental evaluation requires chemical identity, structural predictions and molecular properties to be considered together. We developed ASSIGN to integrate these evidence types into human-guided nomination of putative ROR1 small-molecule inhibitors. Among 18 chemically identified candidates, four parents (Current4: PV-ENT-004, -008, -012 and -013) met joint criteria for predicted potency, structural quality and reference contacts; only 008 also ranked among the four lowest predicted IC50 values. A Boltz-2 inference protocol combining affinity-stage physical guidance with post-cropping constraint remapping (D2) preserved source-defined stereochemistry in all nine selected structures across three compounds and three seeds, compared to none under the matched baseline protocol. Removing both contact criteria expanded the retained set from four to all 16 primary-eligible candidates. All eight registered SynCraft derivatives had lower molecular weights than their parents, while predicted potency and residue contacts changed differently across edits (derived compounds). Integrating these comparisons with property and ADMET predictions supported nomination of two parents and four derivatives for experimental evaluation. The six-compound set links pendant-group simplification, halogen substitution and furan deletion to defined parent-derivative comparisons. ASSIGN connects computational screening to experimental questions through chemistry-aware inference and reference-guided evidence integration.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770938v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -127,15 +127,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 04, 2026</span>
+<span class="date">Dec 05, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">MaizeSiteTrace V3.3 for transcript-level prioritization of microRNA target sites in maize</h2>
-<p class="paper-authors">Cocozza, L.</p>
+<h2 class="paper-title">Hazard ratios can be gamed to inflate aging clock performance</h2>
+<p class="paper-authors">de Lima Camillo, L. P., Reinhard, J., +3 authors, Sehgal, R.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> </p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.771111v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> The hazard ratio (HR) is commonly used in survival analysis to compare the performance of biomarkers. We found two hacks that artificially inflate the statistic, prompting a change in how the second phase of the Biomarkers of Aging Challenge was scored. A rank-preserving transformation and blending scores with age can raise the HR of aging clocks by orders of magnitude without improving their prognostic power. We propose a robust transform that makes HR calculation resistant to the hacks. This is a cautionary analysis of the flaws of this widely used metric in the context of longevity research.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.771124v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -146,15 +146,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 04, 2026</span>
+<span class="date">Dec 05, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Multi-omics integration reveals a hepatic Fgf21-glucose-lipid axis linking HMGCR inhibition to mitochondrial dysfunction and statin-related side effects</h2>
-<p class="paper-authors">Grausa, K., Banabazi, M. H., +8 authors, Oskolkov, N.</p>
+<h2 class="paper-title">Hyper-CITE: a probe-augmented GEM-X Flex single-cell assay for joint transcriptome, protein, sample hashing, and HLA donor identity profiling</h2>
+<p class="paper-authors">Davis, R. T., Reyes, G. A., Stawiski, E. W.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Statins inhibit 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) reductase (HMGCR) and have been reported to exert adverse effects on mitochondrial function, yet the underlying mechanisms remain unclear. To investigate this, we developed an analytical integrative multi-omics model based on transcriptomic, metabolomic, and phenotypic information from mice with Hmgcr knockout. The resulting integrative multi-omics network identifies glucose and the hepatokine fibroblast growth factor 21 (Fgf21) as central hubs, with acylcarnitines and ceramides as the key lipid metabolites within this network. The observed gene-glucose-lipid axis is consistent with hepatic stress signalling, particularly via upregulated Fgf21, likely representing an adaptive response to reduced glucose availability and impaired lipid utilization. Together, these findings suggest that Hmgcr knockout is accompanied by glucose insufficiency, mitochondrial lipid accumulation, and Fgf21-mediated stress signalling, which may explain the systemic metabolic consequences of disrupting cholesterol biosynthesis, analogous to statin treatment. This study additionally demonstrates the power of integrative multi-omics analysis to uncover coordinated molecular relationships across biological layers, revealing potential regulatory and metabolic connections, such as the novel linkage between Fgf21, acylcarnitines, and ceramides, that remain hidden when individual omics datasets are analyzed in isolation.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.771131v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Multimodal single cell profiling can resolve engineered cell therapy heterogeneity, but reagent costs, sample throughput, and identification of cells within pooled preparations remain practical constraints. Here, we describe Hyperscaled CITE-SEQ (Hyper-CITE), a workflow that combines cell hashing before antibody-derived tag (ADT) staining with GEM-X Flex v2 (APEX) probe-based gene expression (GEX) profiling and plate-based sample barcoding. We evaluated the workflow using four unedited or genome-edited cell preparations generated from three leukopak donors. In a matched comparison, hashed and independently processed cells generated highly correlated pseudobulk GEX and ADT profiles (Pearson r = 0.96 and 0.99, respectively). Hashtag oligo (HTO) readouts supported sample demultiplexing, while ADT measurements recapitulated surface protein changes associated with TRAC and B2M disruption. Custom probe spike-ins detected enrichment of CD19- and BCMA-targeting chimeric antigen receptor (CAR) transcripts in the corresponding engineered samples alongside endogenous gene expression. To provide an additional donor identity readout, we designed 157 probes targeting polymorphic motifs across seven human leukocyte antigen (HLA) class I/II genes. Clustering of HLA probe expression identified three donor-associated populations, with 96.7-97.7% concordance between cluster membership and expected donor origin inferred from HTO assignments. Donor-associated HLA profiles remained detectable in B2M-disrupted cells despite reduced cell surface HLA class I expression. Cost modeling projected 72-83% lower per-sample reagent and sequencing costs than the specified conventional workflow, depending on sequencing platform. Together, these results demonstrate that Hyper-CITE combines multimodal phenotyping, custom transgene quantification, and complementary sample and donor identity readouts in a workflow designed to support scalable characterization of allogeneic cell therapies.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.768729v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -165,15 +165,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 04, 2026</span>
+<span class="date">Dec 05, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Human-based and nuclease-free programmable RNA knockdown with reduced transcriptome-wide toxicity</h2>
-<p class="paper-authors">Sinnott, R. W., Dickinson, B. C.</p>
+<h2 class="paper-title">scAI Scientist: A Verification-Gated AI Scientist for Autonomous Rare Cell State Discovery in Single-Cell Biology</h2>
+<p class="paper-authors">Ravideshik, V. L., Kellis, M.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Programmable RNA degradation enables both biological research and emerging RNA-directed therapeutics, but existing genetically encodable platforms rely on applying nucleases that drive significant off-target transcript degradation resulting in cellular toxicity and immunogenicity. Here we report CIRTSv2-ZFP36F126N, a 459-amino-acid programmable RNA-degradation system built entirely from human proteins. We screened human proteins for proximity-dependent, but RNA-binding independent knockdown of disease-relevant transcripts and paired the most active effector, ZFP36, with CIRTS, a humanized, guide-dependent RNA-targeting module. Rather than cleaving RNA directly, CIRTSv2-ZFP36F126N recruits endogenous decay and translational silencing machinery, reducing the number of significantly perturbed off-target transcripts by ~80% relative to Cas13d and shRNA. The platform achieves efficient knockdown of multiple disease-relevant mRNAs and lncRNA, lowers toxic -synuclein protein by over 50%, and improves cell viability in an -synuclein-overexpression model. Its compact, all-human design expands the mechanistic space available for RNA-targeting therapeutics and provides an improved platform for programmable RNA control.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770920v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Existing AI scientist systems reason from scientific literature to generate hypotheses, but lack the ability to ground their findings in primary biological data. We present scAI Scientist, the first data-native AI scientist for single-cell RNA-seq biology. Given a plain English research question, scAI Scientist autonomously retrieves disease-relevant single-cell data, identifies rare disease-enriched cell clusters through statistically rigorous detection, and enters an iterative hypothesis-oracle-verification loop that refines biological hypotheses until convergence. The core contribution is a verification-gated loop: hypotheses cannot advance without passing a multi-component verification score that combines literature novelty, cluster rarity, hypothesis specificity, and falsifiability. Tested across 20 disease contexts spanning oncology, autoimmune, neurodegenerative, fibrotic, and metabolic disease, the system analyzed 83 rare clusters and converged on 51 distinct findings (61.4%). The highest-scoring result overall (score 0.921) identifies a rare FOXJ1-driven motile-cilia-enriched NSCLC subpopulation with validated TF drivers FOXJ1 and RFX3 (both [≤]5 papers in EGFR-TKI resistance context), which co-activate a Hedgehog-cilia signaling axis; the ciliary structural protein CFAP276 supports this axis mechanistically but is not itself a transcription factor. The axis converges on anti-apoptotic effectors. To test whether hypothesis reliability depends on the underlying LLM rather than the verification-gated architecture itself, we further compared three model backends (gpt-oss-20b, gpt-4o, and claude-opus-4.7) on identical inputs across the original six disease questions: TF-driver validity, checked against a curated human transcription factor reference set, ranged from 0% (gpt-4o) to 52.9% (claude-opus-4.7), with convergence rate showing no consistent relationship to either model scale or TF-driver accuracy. Unlike text-native systems such as Kosmos, which synthesize hypotheses from existing literature, scAI Scientist discovers hypotheses from transcriptomic patterns that have never appeared in any paper, grounding each claim in real gene expression evidence with an attached falsifiable experiment design.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.770868v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -184,15 +184,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 04, 2026</span>
+<span class="date">Dec 05, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Target-cached co-folding and diffusion compression for accelerated large-scale virtual screening</h2>
-<p class="paper-authors">Wen, K., Bi, S., +4 authors, Ma, D.</p>
+<h2 class="paper-title">nf-core/stampseq: a Nextflow pipeline for STAMP analysis</h2>
+<p class="paper-authors">Sundaravadivelu, A., Maniero, L. H., +3 authors, Brannan, K. W.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> All-atom co-folding models accurately predict protein-ligand structures; in particular, Boltz-2 combines structural modeling with quantitative binding affinity prediction, showing strong potential for structure-based drug discovery. However, recomputing deep Pairformer layers and multi-step diffusion for each candidate prevents screening large chemical libraries. In virtual screening, early Pairformer computation is largely redundant because receptor inputs remain constant across millions of ligands. Here, we present a training-free target-caching framework, TaiFoldHT, which reuses cached receptor representations in early layers while keeping terminal layers unfrozen to preserve induced-fit co-folding accuracy. Extending this design, TaiFoldHT-VS skips diffusion during affinity scoring to match uncached Boltz-2 across benchmarks at 9.8-fold speedup, while TaiFold-vinaHT handles large receptors under low memory. Deployed across 18 targets against 355 million ZINC22 compounds each, this framework bridges all-atom modeling and large-scale drug discovery.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.770953v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Motivation: STAMP (Surveying Targets by APOBEC-Mediated Profiling) enables antibody-free, sequencing-based readout of RNA-protein interactions and translational activity by recording protein binding as C-to-U editing events in RNA. Analyzing STAMP data requires chaining several independent tools for alignment, edit calling, false-positive filtering, cluster identification, and meta-transcriptomic annotation. These tools were developed as standalone applications optimized for specific steps, which currently requires users to manually integrate them into a sequential workflow. Consolidating these steps into a unified workflow streamlines reproducible STAMP analysis. Results: We present nf-core/stampseq, a Nextflow pipeline that unifies the analysis of both RBP-STAMP and Ribo-STAMP datasets in bulk and single-cell modes. nf-core/stampseq integrates two orthogonal edit-calling strategies into a single interface, applies a common, fully configurable filtering framework to their output, and optionally identifies significant edit clusters. Availability and implementation: nf-core/stampseq is available under the MIT license from GitHub: https://github.com/nf-core/stampseq and the development version used to benchmark results is archived on Zenodo at https://doi.org/10.5281/zenodo.24605138. The pipeline has been accepted into the nf-core community project, where future releases will occur.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.04.771166v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -203,15 +203,15 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 04, 2026</span>
+<span class="date">Dec 05, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction</h2>
-<p class="paper-authors">Zhang, T., Li, Y., +3 authors, Cai, H.</p>
+<h2 class="paper-title">An AI-driven epistemic knowledge graph maintains an adjudicated claim state, not just retrieved evidence, as clinical trial and regulatory records evolve</h2>
+<p class="paper-authors">Nouri, N., Cabaleiro, P., +6 authors, Cingolani, P.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Predicting transcriptional responses to genetic perturbations in new cellular contexts or for unmeasured targets is central to virtual-cell modeling. Here we analyzed harmonized single-cell Perturb-seq screens from independent studies under study-family holdout (Context-OOD), global target holdout (Target-OOD) and their combination (Double-OOD) to determine what transfers from existing measurements and where additional measurements improve prediction. Across held-out study families, a source-scaled mean of measured same-target responses provided a strong baseline that learned models did not consistently outperform. In X-Atlas, finite-cell sampling accounted for an estimated 64% of measured response energy, and the unperturbed-cell features we tested did not reliably predict the response scale required in each query context. At 32 reference cells per target, distributing measurements across four donor contexts improved both response accuracy and target discrimination relative to concentrating them in one. In X-Atlas, profiling eight local anchor perturbations at 32 cells each in every query context recovered 78% of the gain over the donor mean attainable by fitting a single scale to the held-out responses. In Double-OOD, allocating 4,096 cells to local anchors yielded higher response accuracy but slightly lower target discrimination than profiling the evaluation targets in reference contexts. In Target-OOD, gains from prior-informed models were concentrated among targets with reproducible responses, and the model that performed best on the development panel did not outperform a zero-response baseline on 7,323 out-of-panel targets from the same K562 genome-wide screen. The value of additional measurements therefore depends on existing perturbation evidence and on whether the goal is response accuracy or target discrimination.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.771076v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Records of scientific knowledge change as new evidence arrives, and each change can narrow, replace or leave intact earlier claims. Retrieval makes evidence accessible, but maintaining knowledge also requires preserving which claims a change replaces and which it leaves standing. We present Sage, an AI-driven system that builds and maintains an epistemic knowledge graph. Using language models, Sage interprets each new record against the claims already held, records the sources that support each claim, and adjudicates contradiction and supersession according to each claim's scope, valid time and source authority. These relationships persist across updates with their provenance, and each claim's standing is recorded with the claim. We compared Sage with five established baselines, from standard retrieval-augmented generation to graph-based systems, using a constructed record and real oncology clinical-trial and regulatory documents spanning multiple time points. Sage's comparative advantages extended from preserving revision scope and carrying forward unchanged values to ordering events across records and supplying evidence specific to the subject of each question. It also declined more reliably when the records held no answer, and its build used substantially fewer tokens than every graph baseline. The findings support maintaining the interpretation of evidence as knowledge that can be reused, inspected and revised as its sources change. Such knowledge could provide a traceable basis for AI-assisted decision-making systems.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770764v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -222,15 +222,15 @@
 </div><div class="paper" data-keywords="bioinformatics, cancer biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 04, 2026</span>
+<span class="date">Dec 05, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">An integrated single-cell atlas resolves malignant and stromal subtype heterogeneity in pancreatic ductal adenocarcinoma</h2>
-<p class="paper-authors">Yang, Y. E., Cui, Q., +3 authors, Peng, X. L.</p>
+<h2 class="paper-title">Lineage tracing reveals sustained growth arrest and therapy resistance of post-hypoxia GBM cells via KDM3A mediated H3K9me2 remodeling</h2>
+<p class="paper-authors">Sattiraju, A., Shen, C., +10 authors, Zou, H.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Pancreatic ductal adenocarcinoma (PDAC) comprises basal-like and classical tumor subtypes and tumor-promoting (proCAF) and tumor-restraining (restCAF) subtypes of cancer-associated fibroblasts, both of them being prognostic. Each subtype gene list was derived from a single dataset, and its transferability across datasets is compromised by differences in experimental and analysis protocols. Here we curate 15 single-cell and single-nucleus RNA-seq datasets of primary PDAC, comprising 786,736 cells from 174 samples, and analyze each dataset with one workflow. We call tumor and fibroblast subtypes in every dataset, identify the genes that distinguish them, and integrate the per-dataset gene lists into master lists of the 25 most recurrent genes per subtype. In leave-one-out tests, the fibroblast master list is detected more widely and separates proCAF from restCAF better than lists derived from a single dataset, and the tumor master list improves the detection of basal-like cells and the separation of classical cells. Across 151 patients, basal-like tumors are coupled with proCAF-rich stroma, a relationship that the master lists capture and the single-dataset lists do not. This integrated atlas provides a reference for malignant and stromal subtype heterogeneity in PDAC, and the master lists are reusable for scoring tumor and fibroblast subtypes in new single-cell datasets.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.770369v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Glioblastoma (GBM) invariably recurs after therapy. A major contributing factor is tumor hypoxia, but the mechanisms are unclear and long-term cell fate of hypoxic GBM cells has not been mapped. Here, we designed a genetic hypoxia-lineage reporter to track hypoxia-exposed cells during GBM expansion and relapse. We show that both hypoxic and post-hypoxic cells sustain growth-arrest and DNA repair-competent state, but different regulatory mechanisms are engaged involving oxygen sensitive demethylase KDM3A and H3K9me2 modeling. Although KDM3A is induced in hypoxic GBM cells, its enzymatic activity requires oxygen, leading to biphasic H3K9me2 remodeling - H3K9me2high in hypoxic zone (KDM3A inactive) and H3K9melow in post-hypoxia (KDM3A active). Lineage tracing further revealed distinct migratory and immune-evasive phenotypes during hypoxia to post-hypoxia transition, with morphological transformation from rounded shape to fusiform alignment in chain migration, spatially shunning tumor-associated myeloid cells and cytotoxic T cells, and transcriptional shifts featuring chemotaxis, ECM remodeling, and immunosuppression. We further show that a subpopulation of post-hypoxic GBM cells can escape radiotherapy and contribute to GBM relapse by re-entering cell cycle. Pharmacological inhibition of KDM3A could reverse epigenetic reprogramming and enhance radio-sensitivity of post-hypoxia GBM cells by reawaking them from growth-arrested state while weakening DNA-repair and immune-evasion capability. Importantly, combined therapy of KDM3A inhibition with irradiation significantly reduced tumor burden. Collectively, our studies establish H3K9me2 as a sensitive histone mark that distinguishes hypoxic from post-hypoxic GBM cells and unveil a KDM3A driven epigenetic mechanism that maintains post-hypoxic GBM cells in a growth-arrested but DNA repair-competent and immune-evasive state. KDM3A is a promising target to sensitize GBM to standard therapy by erasing the 'post-hypoxia memory' and reawakening hypoxia-exposed GBM cells from quiescence but therapy-resistant state.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770854v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -241,72 +241,15 @@
 </div><div class="paper" data-keywords="bioinformatics, cancer biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 04, 2026</span>
+<span class="date">Dec 05, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Apoptotic Caspases Limit Drug-Induced Inflammatory Response in Small Cell Lung Cancer</h2>
-<p class="paper-authors">Sothyratnam, S., Dammert, M. A., +14 authors, Sos, M. L.</p>
+<h2 class="paper-title">Pan-cancer single-cell atlas defines cellular modules and exhausted CD8⁺ T-cell coupling in tumour microenvironments</h2>
+<p class="paper-authors">Xiong, X., Wang, K., Cai, H.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Small-cell lung cancer (SCLC) is an aggressive malignancy characterized by an immunologically cold tumor microenvironment (TME) and limited long-term therapeutic responses. Although apoptotic caspases are central mediators of programmed cell death, their role in regulating tumor immunogenicity remains poorly understood. Here, we employed spatial, single-cell and bulk transcriptomic analyses of in vitro and in vivo SCLC models, to demonstrate that SCLC cells exhibit high basal caspase activity that is, however, disconnected from their cell death commitment. Instead, caspase suppression during cytotoxic treatment markedly enhances inflammatory signalling, characterized by the activation of interferon (IFN)- and NF-{kappa}B-associated transcriptional programs and increased expression of inflammatory chemokines. Notably, disruption of mitochondrial apoptosis through BAX/BAK depletion substantially reduces cell death without abolishing inflammatory signalling, suggesting that cell death execution and inflammatory activation can be uncoupled. In autochthonous SCLC mouse models, combined caspase inhibition and cytotoxic treatment increases intratumoral T-cell abundance. Moreover, Casp9-deficient tumors exhibit enhanced inflammatory and antigen-presentation programs even in the absence of chemotherapy, accompanied by alterations in the immune microenvironment and improved responses to cisplatin-etoposide treatment. Overall, our data suggest that caspases may represent therapeutically actionable targets to reprogram the TME of SCLC and improve the efficacy of chemotherapeutic regimens.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.770233v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, cancer biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 04, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Repressor element-1 silencing transcription factor dependent anti-IR/IGF1R sensitivity in Ewing sarcoma.</h2>
-<p class="paper-authors">Barnes, D. J., Dutton, P., +25 authors, HASSAN, A. B.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Evaluation of the extremes of phenotype can lead to mechanism discovery, such as in the rare enigmatic responses to an anti-cancer agent. Here, we performed a Bayesian Phase IIa biomarker directed trial (EuroSarc-LINES) of sixteen participants with advanced and refractory Ewing sarcoma (EWS) that underwent bulk tumour RNA-Seq and 18FDG-PET-CT before and after administration of a dual oral anti-IR/IGF1R kinase inhibitor (Linsitinib). A single partial metabolic responder had low baseline 18FDG tumour uptake and expressed the EWSR1::FLI1 fusion gene, a neuronal gene signature normally repressed by the RE-1 silencing transcription factor (REST/NRSF), a REST mRNA splice variant (REST209) and neuronal differentiation protein biomarkers. REST normally represses neuronal gene expression via RE-1 consensus DNA binding and recruitment of SIN3A/B-HDAC1/2 and Co-REST/LSD1 mediated chromatin repressor complexes. CRISPR/Cas9 mediated REST heterozygote deletion in an EWS cell line resulted in increased Linsitinib sensitivity, rescued by REST complementation. The associated REST neuronal gene signature included multiple IGF signaling pathway (IR/IGF1R) modifiers (REST-Sig), also observed in 6.4% of 622 cancer cell lines. DepMap CRISPR perturbation screen dependencies also identified additional REST expression dependent IR/IGF1R pathway mechanistic modifiers. Chemical induced REST-less-ness using either iHDAC1/2 (Entinostat) or iLSD1 (SP2509) inhibition did not regenerate REST-Sig alone, but iLSD1 increased Linsitinib dependent sensitivity in a REST dependent manner. Experimental evaluation of a rare clinical responder to an anti-IR/IGF1R small molecule inhibitor identified REST dependent sensitivity associated with multiple mechanistic pathway signaling modifiers. REST-less and associated neuronal differentiation may account for a rare anti-IR/IGF1R pathway sensitivity mechanism in EWS.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770737v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, cancer biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 04, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Macrophage targeting in meningioma: tumor-associated immune niche determines differential sensitivity to CSF1R blockade</h2>
-<p class="paper-authors">Lotsch, C., Warta, R., +14 authors, Herold-Mende, C.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> </p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.02.770722v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, cancer biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 04, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">PANCprofiler: a transcriptional framework for resolving tumour-cell heterogeneity and therapeutic vulnerabilities in pancreatic cancer</h2>
-<p class="paper-authors">Fraunhoffer, N., Chocoloff, V., +16 authors, Dusetti, N.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Pancreatic ductal adenocarcinoma (PDAC) exhibits extensive tumour-cell heterogeneity, yet its patient-specific configuration and therapeutic implications remain unclear. Using single-cell RNA sequencing of 41 patient-derived PDAC cultures, we developed PANCprofiler, a transcriptional framework identifying 28 recurrent tumour-cell programs and four tumour-cell macrostates: Classical, Squamoid, Squamous and EMT-like. These macrostates coexisted within individual tumours, varied between patients and were recovered across independent cohorts. They were associated with clinical outcomes, with Classical and Squamous defining a prognostic axis with the most favourable and adverse outcomes, respectively. Treatment was associated with reduced Squamoid and increased EMT-like tumour-cell proportions. Within individual macrostates, distinct transcriptional programs showed different drug responses. Analysis of treatment-induced pathways identified ATF3 as a candidate modulator of drug response. Pharmacological induction of ATF3 reduced cytotoxic responses to standard-of-care chemotherapies while enhancing cytotoxic responses to daraxonrasib.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.03.770744v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Cellular modules describe groups of cell states whose proportions co-vary across tumours. Establishing reproducible modules requires a source-traceable atlas and explicit assessment of capture, annotation and factorisation choices. We assembled linked resources spanning a discovery collection of 4,676,787 cells from 54 GEO series and 1,322 samples, a uniformly reprocessed atlas of 4,720,931 cells from 72 sources, a 3.35-million-cell non-malignant tumour microenvironment (TME) view, and a reference of 1,974,309 cells in 44 identities. We used these resources to audit composition-based module discovery and identify reproducible cell-state combinations. Source composition, frequency scaling, rank selection, network membership and annotation granularity each affected module content. An endothelial-pericyte module recovered the expected anatomical pairing in spatial transcriptomic data, with partial support from cell-resolved imaging. Curated re-annotation of 276,787 T cells identified a module centred on exhausted, tumour-reactive CD8+ T cells (Tex), linked separately to FOXP3+ regulatory T cells (Treg) and CXCL13+ peripheral-helper-like CD4+ T cells (Tph). The two CD4+ partners did not co-vary with each other. This configuration recurred in the separately built TME identity reference, was retained after removal of any contributing source, and was re-discovered de novo in two cohorts not used for discovery (pooled patient-level Spearman rho = 0.53, 95% CI 0.17 to 0.76). The Treg-Tex correlation was absent in adjacent normal lung. A bulk Treg x Tex readout was not associated with immunotherapy response in two held-out cohorts, and the Tph partner was not separable in bulk RNA. Together, the atlas and audit define the conditions under which composition modules recur and resolve a Tex-centred combination with independently varying regulatory and helper partners. The atlas registry and analysis code provide a framework for subsequent spatial and clinical tests.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.01.769934v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -317,34 +260,15 @@
 </div><div class="paper" data-keywords="machine learning, cancer biology">
 <div class="paper-meta">
 <span class="keyword">machine learning, cancer biology</span>
-<span class="date">Dec 04, 2026</span>
+<span class="date">Dec 05, 2026</span>
 <span class="journal">PubMed</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Computational protocol for precise identification of microbial species in human genomic data using PRISM.</h2>
-<p class="paper-authors">Ahmad Salman Sirajee, Bassel Ghaddar, +1 author, Subhajyoti De</p>
+<h2 class="paper-title">Artificial Intelligence in Drug Repurposing for Cancer across Knowledge Contexts.</h2>
+<p class="paper-authors">Uvindu Thilanka, Drishty B Sarker, +3 authors, Qing-Xiang Amy Sang</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> We present PRISM, a computational pipeline for identifying microbial signatures in low-biomass sequencing data. We describe steps for installing PRISM, preparing required reference databases and annotations, and organizing paired-end RNA sequencing reads. We then detail how to execute PRISM, including taxonomic screening, host-read depletion, full-length alignment, and machine-learning-based microbial profiling. Finally, we explain how to review taxon-level scores, read-level annotations, and retained microbial sequences. This protocol is designed to mitigate false-positive microbial signals that arise from sequencing misclassification and environmental/reagent contamination. For complete details on the use and execution of this protocol, please refer to Ghaddar et al.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/43138052/" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="machine learning, cancer biology">
-<div class="paper-meta">
-<span class="keyword">machine learning, cancer biology</span>
-<span class="date">Jun 09, 2026</span>
-<span class="journal">PubMed</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Mathematical and machine learning-assisted modelling of Raman spectroscopy for biomedical applications.</h2>
-<p class="paper-authors">Jorge Servert Lerdo de Tejada, Jan Vališ, +6 authors, Pavel Matějka</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Over the past few decades, Raman spectroscopy has emerged as a powerful biomedical tool. Its non-destructive nature and sensitivity to subtle biochemical changes, particularly when combined with machine learning, have enabled promising applications such as surgical assistance and cancer diagnosis. Nevertheless, there are still several challenges, including high data dimensionality, biological sample variability, and imbalanced datasets, which can limit its clinical potential. These challenges also complicate the design of reliable instrumentation and analytical software pipelines. In this critical review, we focus on mathematical and machine learning-assisted spectral generation methods that aim to enhance the applicability of Raman spectroscopy in biomedical research. We explore various spectral generation techniques, ranging from bottom-up approaches (like DFT and TD-DFT) that involve quantum mechanics simulations, to AI-assisted spectral generation techniques (such as GANs and Auto-encoders), while examining their advantages and limitations. Additionally, we discuss the challenges of transitioning Raman spectroscopy from controlled in vitro applications to comprehensive in vivo use. Instead of proposing new methodologies, we summarise and critically evaluate existing mathematical approaches that may assist with signal optimisation, safety analysis, and probe design. By making these methodologies more accessible, we outline open challenges and future directions to provide guidance with reduced costs, shorter development cycles, and improved safety profiles. Finally, we highlight open challenges and outline future research directions to inspire further progress in this field.</p>
-<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/42302682/" target="_blank">
+<p><strong>Abstract:</strong> Drug repurposing offers a cost-effective and accelerated strategy for oncology drug discovery, yet the complexity and heterogeneity of cancer exceed the capabilities of conventional computational and experimental approaches. Artificial intelligence (AI) has emerged as a powerful tool for extracting therapeutic insights from diverse biomedical data sources, enabling repurposing strategies that can adapt to different levels of prior knowledge. We organize AI-driven cancer drug repurposing approaches into four complementary knowledge contexts. In the known target context, AI prioritizes candidate therapeutics for established molecular targets by using drug-target interaction modeling. In the known cancer biology context, machine learning and deep learning leverage multiomics, interactome, and single-cell data to decode disease mechanisms and identify therapeutically feasible targets. In the known drug effect context, drug perturbation signatures, pharmacogenomic profiles, and network relationships functionally match drugs to cancer states and uncover previously unrecognized therapeutic opportunities. In the known biomedical evidence context, knowledge graphs, biomedical language models, and graph learning methods integrate biomedical and clinical knowledge to identify latent drug-disease associations and generate repurposing hypotheses on a large scale. Across these contexts, AI shifts repurposing from isolated association testing toward integrated inference across molecular, cellular, pharmacological, and clinical evidence layers. Finally, we discuss the current limitations and future directions to facilitate translational success.</p>
+<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/43142449/" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
