@@ -23,44 +23,42 @@
 </div>
 </aside>
 <main class="newsletter-container">
-    <header class="newsletter-intro">
-      <h1>Latest in Science</h1>
-    </header>
-
-    <div class="paper-toolbar">
-      <div id="filterBar" role="group" aria-label="Filter by research area"></div>
-      <div class="paper-tools">
-        <details class="paper-sort" id="paperSort">
-          <summary>Sort
-            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none">
-              <path d="M2 5l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </summary>
-          <div class="sort-options" role="radiogroup" aria-label="Sort papers">
-            <label><input type="radio" name="order" value="new" checked/>Newest → Oldest</label>
-            <label><input type="radio" name="order" value="old"/>Oldest → Newest</label>
-          </div>
-        </details>
-        <label class="summary-toggle">
+<header class="newsletter-intro">
+<h1>Latest in Science</h1>
+</header>
+<div class="paper-toolbar">
+<div aria-label="Filter by research area" id="filterBar" role="group"></div>
+<div class="paper-tools">
+<details class="paper-sort" id="paperSort">
+<summary>Sort
+            <svg aria-hidden="true" fill="none" height="14" viewbox="0 0 14 14" width="14">
+<path d="M2 5l5 5 5-5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path>
+</svg>
+</summary>
+<div aria-label="Sort papers" class="sort-options" role="radiogroup">
+<label><input checked="" name="order" type="radio" value="new"/>Newest → Oldest</label>
+<label><input name="order" type="radio" value="old"/>Oldest → Newest</label>
+</div>
+</details>
+<label class="summary-toggle">
           TL;DR
-          <input type="checkbox" id="showSummaries" role="switch" aria-label="Show TL;DR summaries" checked/>
-        </label>
-      </div>
-    </div>
-
-    <section class="papers-list" id="papersList"><div class="paper" data-keywords="bioinformatics, synthetic biology">
+          <input aria-label="Show TL;DR summaries" checked="" id="showSummaries" role="switch" type="checkbox"/>
+</label>
+</div>
+</div>
+<section class="papers-list" id="papersList"><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 11, 2026</span>
+<span class="date">Dec 12, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Single-cell perturbation and outcome prediction in CAR-T therapy with CAR-CellGemma</h2>
-<p class="paper-authors">Ling, R., Zhang, C., +5 authors, Zhou, R.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> We harmonize 49 single-cell RNA sequencing cohorts and train CAR-CellGemma, a language-conditioned continuous perturbation model built on a low-rank adapted CellGem Emma-E4B backbone and bounded feature-wise linear modulation (FiLM), which improves clinical response and progression-free survival stratification across unseen hospitals.</p>
+<h2 class="paper-title">ViroCatch: sensitive enrichment of divergent human-infecting viruses via nanopore adaptive sampling</h2>
+<p class="paper-authors">Jaya, R., Jalali, T., +8 authors, Nagarajan, N.</p>
+<p class="paper-tldr"><strong>TL;DR:</strong> We extend nanopore adaptive sampling to viruses absent from the reference index, adding selective enrichment as a software-only layer at no additional wet-lab cost.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Chimeric antigen receptor T-cell (CAR-T) therapy induces durable remissions in hematologic malignancies and refractory autoimmune diseases, yet clinical efficacy remains constrained by T-cell exhaustion, variable co-stimulatory signaling, and immunosuppressive tumor microenvironments. Here, we harmonize 49 human single-cell RNA sequencing cohorts comprising 5,553,113 quality-controlled cells, 546 patients or donors, and 19,662 paired transitions across 20,273 genes to train CAR-CellGemma, a language-conditioned continuous perturbation model built on a low-rank adapted CellGemma-E4B backbone and bounded feature-wise linear modulation (FiLM). CAR-CellGemma predicts whole-transcriptome perturbation residuals in a single forward pass. Across held-out benchmarks, it surpasses linear, graph, and single-cell foundation-model baselines on unseen genetic perturbations and generalizes across six external clinical centers. Removing the language backbone degrades six-module CAR pathway concordance sixfold (+0.301 versus +0.050). Applied zero-shot to a blind clinical lymphoma infusion product, an in silico screen of 36 edits and CAR constructs recovers validated epigenetic and checkpoint enhancers of stemness (SUV39H1, DNMT3A, PDCD1, TCF7, ID3, NR4A1) over T-cell receptor and effector knockout controls (8/8 controls negative; P = 0.0063). Transferred without exposure to clinical outcome labels across 446 baseline patients, CAR-CellGemma stratifies clinical response (AUROC = 0.638) and complete response (AUROC = 0.640) across unseen hospitals, and early post-infusion landmark updating improves progression-free survival stratification (disease-stratified C-index = 0.747; Harrell C = 0.778).</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.09.772501v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Summary: Nanopore adaptive sampling can enrich target sequences during sequencing, but mapping-based approaches lose sensitivity for reads that diverge from indexed genomes and cannot detect viruses absent from the reference. ViroCatch combines minimap2 with a compact DNA convolutional neural network trained with outlier exposure to recover viral read chunks missed by mapping. On held-out human-infecting viruses, ViroCatch achieved higher normalized ANI-recall AUC than minimap2 and ReadBouncer across 200, 400, and 800 bp chunks, while rejecting more than 98% of unseen background organisms. In adaptive-sampling simulations using real nanopore wastewater data with 0.01% viral spike-in, ViroCatch achieved the highest median absolute enrichment factor (AEF) AUC and significantly outperformed both baselines in paired genome-level comparisons. In MinKNOW playback of wastewater experimentally spiked with Enterovirus and Rhinovirus, ViroCatch achieved higher AEF than minimap2 and ReadBouncer at 0.01% spike-in, by 37.9% and 54.3% for Enterovirus and by 25.7% and 49.4% for Rhinovirus, respectively. ViroCatch thus extends nanopore adaptive sampling to viruses absent from the reference index, adding selective enrichment as a software-only layer at no additional wet-lab cost. Availability and Implementation: ViroCatch is freely available under an open-source license at https://github.com/csb5/ViroCatch; the version reported here, together with documentation and the nanopore playback dataset of viruses spiked into wastewater, is archived at https://doi.org/10.5281/zenodo.25012239.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.10.772541v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -71,16 +69,16 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 11, 2026</span>
+<span class="date">Dec 12, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Interface mimicry enables proteome-scale interaction discovery and modeling beyond coevolution</h2>
-<p class="paper-authors">Xiao, S., Galli, P., +8 authors, Correia, B. E.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> We apply MaSIF-mimicry, a previously introduced framework for identifying interface mimicry, to discover PPIs at proteome-scale and demonstrate interface similarity as a transferable source of structural information.</p>
+<h2 class="paper-title">eGPS 2.0: A VOICE-powered platform for evolutionary and multi-omics analysis</h2>
+<p class="paper-authors">Zhang, J., Yang, J., +4 authors, Yu, D.</p>
+<p class="paper-tldr"><strong>TL;DR:</strong> We develop eGPS 2.0, a standalone multifunctional platform that combines a graphical user interface (GUI), command-line interface (CLI), and scripted execution interface (SEI) within a unified Java-based framework.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Protein-protein interactions (PPIs) are governed by geometric and physicochemical complementarity at binding interfaces. Although PPI modeling has advanced significantly in recent years, it remains challenging when protein partners lack coevolutionary signals in their sequences. We reason that this limitation can be addressed by a complementary approach that leverages recurring local geometric and physicochemical patterns at the surface level. Here, we apply MaSIF-mimicry, a previously introduced framework for identifying interface mimicry, to discover PPIs at proteome-scale. Evidence from our analysis of two predicted human interactomes supports this strategy: structurally diverse proteins extensively reused related interfaces across a range of interface-backbone similarity levels. We applied this framework to uncover cross-species host-pathogen interactions and chemically induced interactions with the ubiquitin ligase cereblon. Across these cases, MaSIF-mimicry-derived binding poses provided structural priors that improved co-folding predictions and enabled prioritization of experimentally validated binders. Together, these findings establish interface similarity as a transferable source of structural information for discovering and modeling interactions beyond sequence homology and coevolution.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.09.771118v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Background: Bioinformatics workflows for evolutionary biology and multi-omics studies are often fragmented across graphical applications, command-line tools, and ad hoc scripts. This fragmentation increases the learning burden, complicates reproducibility, and limits the accessibility of advanced analyses to users with different computational backgrounds. Methods: We developed eGPS 2.0, a standalone multifunctional platform that combines a graphical user interface (GUI), command-line interface (CLI), and scripted execution interface (SEI) within a unified Java-based framework. The platform introduces VOICE (Versatile Open Input Click Execute), a module development model that standardizes data input, parameter management, and execution across heterogeneous modules. eGPS 2.0 also extends its functionality to the R and Python ecosystems through the companion packages R4eGPS and Py4eGPS. Results: eGPS 2.0 currently provides more than 100 built-in modules spanning phylogenetic visualization, alignment browsing, gene-family exploration, heatmaps, Venn plots, sequence logos, gene-structure visualization, utility workbenches, and pathway-level analysis. The framework supports reusable parameter histories, key-value configuration files, plug-in development, and export of publication-ready graphics in both bitmap and vector formats. Together, these features provide a common infrastructure for existing and future plug-ins and external modules. Conclusions: eGPS 2.0 provides a flexible and extensible environment for integrated evolutionary and multi-omics research. By bridging interactive, command-line, and script-based workflows, the platform lowers technical barriers while supporting reproducible analysis and modular software development. VOICE further offers a practical framework for scaling multifunctional bioinformatics software to diverse analytical scenarios.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.08.772407v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -91,16 +89,16 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 11, 2026</span>
+<span class="date">Dec 12, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">AgenticCRE: Agentic framework for cis-regulatory element design</h2>
-<p class="paper-authors">Kim, Y. J., Janssen, V., +5 authors, Royer, L. A.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> We introduce AgenticCRE, a conversational multi-agent system that unites them in one reviewable design loop.</p>
+<h2 class="paper-title">Alignment-aware spatial inference of differential expression across tissue sections with MAISE</h2>
+<p class="paper-authors">Zhao, Q., Greenwood, C. M. T., Zhang, Q.</p>
+<p class="paper-tldr"><strong>TL;DR:</strong> A method for inference of spatial effects from aligned tissue sections that treats alignment error as Berkson measurement error and carries it into differential expression analysis.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Designing cell-type-specific cis-regulatory elements draws on three complementary sources of knowledge that are rarely combined: decades of experimental biology, sequence-to-function AI models, and computational biology. We introduce AgenticCRE, a conversational multi-agent system that unites them in one reviewable design loop. It coordinates a Biologist agent that contributes biological priors, an AI/ML Scientist agent that selects an oracle and optimizes an objective, and a Computational Biologist agent that checks motif content and naturalness, with a human-in-the-loop for reviewing and approving the plan. As an initial proof of concept, we experimentally validate two AgenticCRE-designed enhancers in zebrafish; the interchangeable model layer lets this agentic framework easily extend to new and improved data and models.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.08.772396v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Spatial transcriptomics can localize where gene expression differs between biological conditions, but such comparisons require registering tissue sections to a common frame. Since alignment error arises from an estimated spatial transformation, it is correlated across neighboring locations and is not attenuated by local smoothing. Therefore, inference conditional on the aligned coordinates understates the standard error of a local condition effect, and the shortfall grows where that effect varies more rapidly across space. Here we present MAISE (Multi-section Alignment-aware Inference of Spatial Effects), a two-stage method that treats alignment error as Berkson measurement error and carries it into spatially resolved differential expression analysis. MAISE registers sections with a conditional variational autoencoder, returns a covariance for each aligned coordinate, and flags locations it cannot match in the other section. MAISE then fits a spatially varying coefficient model with covariates for condition, library size, cell-type composition and segmented cell volume, and reports a standard error that adds the alignment contribution to the sampling contribution. In simulations, the gene-level false discovery proportion is 0.601 when alignment error is ignored and close to the nominal 0.05 when it is propagated. We apply MAISE to MERFISH sections from a Ts65Dn model of Down syndrome and to Visium sections from a 5xFAD model of Alzheimer's disease. In the Ts65Dn comparison, all nine triplicated positive-control genes show positive disease-associated effects after covariate adjustment but not before, and interferon receptor and interferon-stimulated genes show their strongest increases near the subventricular zone.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.09.772618v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -111,16 +109,16 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 11, 2026</span>
+<span class="date">Dec 12, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Benchmarking computational methods for spatial multi-omics integration</h2>
-<p class="paper-authors">Xiao, G., Wang, C., +13 authors, Guan, R.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> Spatial multi-omics integration methods do not consistently outperform single-omics methods, with improvements observed in only 14% of evaluable comparisons. We provide practical recommendations to guide method selection.</p>
+<h2 class="paper-title">ont-region-report: an auditable gene centered regional evidence report for Oxford Nanopore sequencing</h2>
+<p class="paper-authors">LOPES, E. N., Gai, X.</p>
+<p class="paper-tldr"><strong>TL;DR:</strong> We developed ont-region-report to integrate read coverage and haplotype context with site modified base evidence, allowing users to examine both the distribution of DNA modification across a genomic region of interest and the observational support underlying that pattern.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Spatial multi-omics enables the study of complex biological processes in the tissue spatial context. Although numerous computational methods for spatial multi-omics integration have been developed, a comprehensive benchmark study remains lacking. Here, we benchmark 15 spatial multi-omics integration methods across 39 spatial multi-omics slices from 23 datasets, systematically evaluating their performance from five perspectives: integration quality, integration gain, robustness, scalability, and usability. Our study reveals that integrating multiple omics does not consistently outperform the best single-omics counterparts, with improvements observed in only 14% of evaluable comparisons. Given the complementary strengths of these methods, we provide practical recommendations to guide method selection. Moreover, to address the scalability limitations of existing methods, we develop Spatial-OEC, a lightweight strategy successfully applied to a slice containing over 650,000 cells. Together, our study provides a multidimensional assessment of existing spatial multi-omics integration methods, offering valuable insights for future algorithm development and practical application.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.10.772854v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Oxford Nanopore Technologies (ONT) data combine long range sequence context with direct modified base observations, enabling locus specific epigenetic analysis. A regional modification profile gains scientific meaning when its estimates are interpreted together with coverage, haplotype context and the site level evidence supporting them. We developed ont-region-report to integrate read coverage and haplotype context with site modified base evidence, allowing users to examine both the distribution of DNA modification across a genomic region of interest and the observational support underlying that pattern. Each regional estimate is reported with the retained sites and modified and valid calls used in its calculation, allowing differences within and among profiles to be evaluated in relation to their support. We applied ont-region-report to investigate SNRPN region using the public ONT Genome in a Bottle 2023.05 HG002/NA24385 alignment (BioSample SAMN03283347). Requiring at least 10 valid modification calls per site retained nearly all sites in the combined profile and left its minus strand 5mC estimate near 64.4%. In contrast, only approximately one third of sites remained in the profile supplied as the non-HP1/HP2 residual group, increasing its estimate from 62.8% to 64.7%. By relating each regional estimate to the sites contributing to it, the analysis distinguished a stable aggregate profile from a subset whose apparent methylation level depended more strongly on observational support. Across five fibroblast samples from patients with mitochondrial disease, ont-region-report characterized POLG profiles with HP1 and HP2 5mC estimates ranging from 58.5% to 72.8%, while ungrouped estimates ranged from 60.2% to 87.7% and had uneven valid call support. Regional 5hmC remained low relative to 5mC. By reporting these estimates with their supporting observations, the analysis related regional percentage differences to the evidence available for their calculation. Together, the SNRPN and POLG applications demonstrate that ont-region-report supports characterization of DNA modification patterns within and across samples while retaining the coverage and haplotype context needed to evaluate their stability and comparability.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.09.772603v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -131,116 +129,16 @@
 </div><div class="paper" data-keywords="bioinformatics, synthetic biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 11, 2026</span>
+<span class="date">Dec 12, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Ballistic : Recovering spatial domain trajectories with Optimal Transport</h2>
-<p class="paper-authors">Chabrier, L., Ozier Lafontaine, A., Cantini, L.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> We present Ballistic, a framework connecting spatially informed cellular trajectories with spatial domains.</p>
+<h2 class="paper-title">Herbal medicine knowledge-guided representation learning identifies botanical modulators of PD-L1 blockade</h2>
+<p class="paper-authors">Zhang, Z., Liu, R., +10 authors, Wang, Y.</p>
+<p class="paper-tldr"><strong>TL;DR:</strong> HerbNetSpace, a knowledge-guided representation learning framework that integrates herb-target, drug-drug, disease-gene, protein-protein interaction, and semantic similarity relationships into a unified herb-drug-disease embedding space.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Trajectory inference and spatial domain identification are two pillars of spatial transcriptomics analysis, yet they have so far been addressed separately. We present Ballistic, a framework connecting spatially informed cellular trajectories with spatial domains. Ballistic links spatial domains between consecutive time points through unbalanced optimal transport , with a maximum mean discrepancy cost comparing predicted cell-state distributions with target domain expression profiles. Applied to mouse cardiac injury repair (Xenium), Ballistic delineated injury-associated domains with distinct fates, with most transported mass validated by domain composition. Across embryonic stages of mouse organogenesis (Stereo-seq), Ballistic recovered organ continuity and known differentiation events. An interactive dashboard enables exploration of spatial domains, domain transitions and parameter sensitivity.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.10.772842v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 11, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Perturbation-specific gene prioritization improves effect detection and representation learning for heterogeneous CRISPR screens</h2>
-<p class="paper-authors">Hugi, F., von Kügelgen, J., Collenberg, Y., +3 authors, Tanna, T.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> Pertscan, a statistical procedure that detects perturbations with transcriptomic effects by operating in each perturbation's most discriminative gene space instead of a shared feature space.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> In single-cell CRISPR screens, perturbation effects range from broad transcriptional shifts to changes confined to a few genes. We develop pertscan, a statistical procedure that detects perturbations with transcriptomic effects by operating in each perturbation's most discriminative gene space instead of a shared feature space. Across 13 in vivo and in vitro screens, pertscan matches or exceeds shared-space tests at a 5% false discovery rate, recovering more experimentally validated effects in a focused cortical screen and up to 2.2 times as many effects in larger screens. We also introduce a gene-prioritized autoencoder (gpAE) that retains perturbation-specific signal within a shared latent representation by prioritizing responsive genes. gpAE embeddings separate perturbations with detected effects from controls more effectively than comparable autoencoders trained without gene prioritization and existing embedding methods, most clearly for weak and intermediate effects. A quantile-based decoder that we introduce reconstructs population structure better than widely used (variational) autoencoders.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.09.772780v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 11, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">GToTree v2: a user-friendlier workflow for phylogenomics</h2>
-<p class="paper-authors">Lee, M. D.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> GToTree v2 is a complete rewrite of phylogenomics workflow that retains robustness, adds resume capabilities, and incorporates many new features that make GToTree more helpful and even easier to use.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> The quantity of microbial genomes available for analysis continues to increase rapidly, and placing these genomes into an evolutionary context (i.e., phylogenomics) is a common task for biologists. Introduced in 2019, the original GToTree automated a standard phylogenomics workflow by: accepting wanted reference accessions and local input genomes in various formats; identifying single-copy genes (SCGs); filtering, aligning, trimming, and concatenating SCG alignments, swapping in taxonomy or other useful labels; and ultimately inferring a tree. Here I present GToTree v2, a complete rewrite that retains this core workflow but improves robustness, adds resume capabilities, and incorporates many new features that make GToTree more helpful and even easier to use. For instance, reference genomes the user would like to include can now be directly specified via taxa names, with optional rank-based dereplication settings to keep trees manageable while covering the breadth of diversity desired. Taxon-specifying runs can also auto-select an appropriate SCG set to use from the 46 newly built SCG-sets spanning various taxonomic groups that come packaged with GToTree. Also included are new helper programs that let the user create their own SCG-sets based on any specified input genomes, relabel the alignments and trees of an already finished run, and help with other tasks. A single command can download taxa-specified reference genomes and create a phylogenomic tree spanning the Alteromonas genus auto-dereplicated at the species rank in about 30 seconds on a standard laptop (79 genomes with GTDB release 232). While it takes ~10 minutes to create a phylogenomic tree spanning Bacteria and Archaea auto-dereplicated at the class rank (645 genomes). GToTree continues to give researchers the capability to generate and rapidly iterate phylogenomic trees.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.10.772863v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 11, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">How far do DNA barcode embeddings go as phylogenetic distances? Taxonomy-guided tree building from millions of insect COI barcodes</h2>
-<p class="paper-authors">Awasthi, K., Bertental, G., +12 authors, Vos, R. A.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> We embedded 6.98 million DNA barcodes of insects from the Barcode of Life Data System with Omni-DNA in about 20 minutes on GPU hardware, without computing a global distance matrix.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Phylogenetic diversity metrics need reference trees with meaningful branch lengths, but DNA barcode libraries now hold millions of sequences, far beyond what conventional phylogenetic inference can handle. We asked whether embeddings from DNA language models can stand in for phylogenetic distances at this scale. We embedded 6.98 million cytochrome *c* oxidase subunit I (COI) barcodes of insects from the Barcode of Life Data System with Omni-DNA in about 20 minutes on GPU hardware, without computing a global distance matrix. From Omni-DNA embeddings of Lepidoptera, we then built two trees: one by neighbour-joining constrained by the Linnaean taxonomy, the other by unconstrained k-means clustering followed by neighbour-joining. We compared both with a maximum-likelihood reference tree. On 61,381 shared tips the taxonomy-constrained tree had a normalised Robinson-Foulds distance of 0.79 to the reference, against 0.82 for a tree built from the taxonomy alone. The embeddings raised the share of reference splits recovered from 11% to 20%, but only 21% of the constrained tree's splits occurred in the reference, against 49% for the taxonomy-only tree. The unconstrained tree recovered almost no reference splits (normalised distance {approx} 1.00). On tip pairs stratified by the rank at which they diverge, distances on the embedding tree tracked reference distances among conspecifics (Spearman {rho} = 0.62) but only weakly within genera (0.40) and not significantly between families. Simple *k*-mer and Kimura distances showed higher correlations with the reference than embedding-tree distances within species, genera and families; between-family correlations were weak. All distances compressed strongly at deeper divergences. Barcode embeddings therefore carry usable phylogenetic signal at shallow depths only. We argue that they are better used for placement and shallow resolution under an independently inferred, dated backbone than for building whole-database trees. Because they need no alignment, they are most promising for barcodes such as fungal ITS that are hard to align at database scale, a use our results motivate but do not yet test. We release all code and outputs openly.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.10.772833v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 11, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">FragSift: Learning from Quantum-Scored Fragments Enables Efficient Molecular Screening</h2>
-<p class="paper-authors">Eyrilmez, S. M., Kopko, J., +4 authors, Bednar, D.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> We train target-specific graph neural networks with quantum-mechanical scores of favorable and unfavorable configurations to identify the six highest-ranked candidates per target (36 in total) and reduce the computational cost of molecular screening by 33% .</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Screening large molecular libraries requires identifying promising compounds before applying expensive physical calculations. Machine-learning models can accelerate this selection, but often rely on limited experimental binding-affinity data. Here we dock and relax fragments containing at most 13 heavy atoms into each target's binding site. We train target-specific graph neural networks contrastively using semi-empirical quantum-mechanical (SQM) scores of favorable and unfavorable configurations. These models generalize to ranking larger, drug-sized molecules. Across six retrospective DEKOIS 2.0 targets, our FragSift model forwards 3% of each library to SQM rescoring, reducing this dominant computational cost 33-fold. Selecting the six highest-ranked candidates per target (36 in total) recovers 23 known active compounds, compared with 24 after full-library SQM rescoring. On its own, the learned model places an active among the top six for every target, including one where docking and molecular-mechanics scoring place none. Together, target-specific physical supervision and transfer across molecular size enable efficient screening without experimental binding-affinity labels.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.10.772846v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 11, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Searching a Billion Molecules for a Dollar per Thousand Queries: BitBIRCH Clusters as a Similarity Search Index</h2>
-<p class="paper-authors">Lzicar, M., Surendran, A. A., +1 author, Miranda Quintana, R. A.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> We present an approach that repurposes existing BitBIRCH clusters as an inverted-file index, leveraging the efficiency of a clustering algorithm proven to perform on multi-billion libraries.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Similarity searching is a fundamental task in cheminformatics, but the growing size of make-on-demand compound collections makes this an increasingly taxing problem. Just the storage of one billion 2048-bit fingerprints alone requires substantial memory, making exhaustive searches computationally expensive. Here, we present an approach that repurposes existing BitBIRCH clusters as an inverted-file index, leveraging the efficiency of a clustering algorithm proven to perform on multi-billion libraries. Clusters are split and merged into approximately sqrt{N} balanced search lists. Then, a routing procedure ranks these lists, restricting exact similarity comparisons only to the most promising candidates. The approach is implemented in the open-source bblean package, which provides three routing strategies. On a library of one billion Enamine REAL molecules, the default router achieved 95% nearest-neighbor recall while substantially reducing search time relative to exhaustive search, with the representative-scoring showing sublinear scaling across multiple datasets.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.08.772400v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Immune checkpoint blockade has transformed cancer treatment, yet durable responses remain limited by tumor heterogeneity and immune variability. Herbal medicines hold potential to work as immune-modulating adjuncts, but their rational combination with PD-1/PD-L1 antibodies is hindered by the lack of computational representations that can place multi-component herbs and single drugs in a shared pharmacological space. Here, we develop HerbNetSpace, a knowledge-guided representation learning framework that integrates herb-target, drug-target, disease-gene, protein-protein interaction, and semantic similarity relationships into a unified herb-drug-disease embedding space. The drug combination prediction model based on HerbNetSpace representation outperforms existing biomedical models (such as Biolink, BioLORD, and SapBERT). Applied to PD-L1 blockade, the model prioritized Cuscuta chinensis as a potential combination with atezolizumab to improve the drug sensitivity. In a syngeneic lung cancer model, Cuscuta enhanced the antitumor effect of anti-PD-L1 therapy without direct cytotoxicity toward tumor cells. Single-cell virtual perturbation analysis linked this synergy to antigen-presentation-associated stromal remodeling, and flow cytometry confirmed increased tumor-infiltrating CD11b+ cells and CD8+ T cells. Additionally, retrospective real-world validation on 17,318 patients with cancer and 235,547 clinical records confirmed the clinical benefit and safety of the combination of atezolizumab and Cuscuta chinensis. These findings establish a generalizable framework for interpretable botanical drug discovery and provide a rational route for designing immune checkpoint combinations with botanical medicines.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.09.772751v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -251,16 +149,16 @@
 </div><div class="paper" data-keywords="bioinformatics, cancer biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 11, 2026</span>
+<span class="date">Dec 12, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Screening of NF-κB-directed inhibitors against Small Cell Lung Cancer Circulating Tumor Cell lines</h2>
-<p class="paper-authors">Eggerstorfer, M.-T., Rath, S., +2 authors, Hamilton, G.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> A large compound library including 33 NF-{kappa}B inhibitors with a favorable preclinical safety profile may be employed to treat SCLC patients and ameliorate their dismal prognosis.</p>
+<h2 class="paper-title">A single-cell transcriptomic atlas of head and neck squamous cell carcinoma with human papillomavirus quantification</h2>
+<p class="paper-authors">Rahit, K. M. T. H., An, J., +3 authors, Bose, P.</p>
+<p class="paper-tldr"><strong>TL;DR:</strong> A single-cell HPV-quantified HNSCC transcriptomic data resource designed for reuse and extension.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Background: Nuclear factor-{kappa}B (NF-{kappa}B) is a family of transcription factors that activate genes associated with proliferation, immune responses, inflammation and survival. In tumors, NF-{kappa}B activation causes increases in tumor cell proliferation, survival, metastasis, angiogenesis and chemoresistance. Small cell lung cancer (SCLC) is highly metastatic cancer and appears as an ultimately chemoresistant tumor that is associated with an extremely poor survival. NF-{kappa}B signaling plays an important role in promoting SCLC, thus targeting the I{kappa}B kinase/NF-{kappa}B pathway is a promising therapeutic avenue. Methods: In this project, a large compound library including 33 NF-{kappa}B inhibitors was screened against two unique SCLC circulating tumor cell lines (CTC), namely BHGc10 and BHGc16, using MTT cell viability tests. Results: A subset of fourteen NF-{kappa}B inhibitors appears to be most closely related to the NF-{kappa}B pathway, in contrast to the majority of compounds that target multiple cellular mechanisms. These inhibitors revealed IC50-values ranging from &lt; 10 nM to 4 mikroM for both SCLC CTC cell lines (correlation coefficient r2 = 0.6). Compounds such as Bay-11-785, CLEFMA and Parthenolide exhibit marked antiproliferative activity at low concentrations against SCLC CTCs, corroborating the significance of NF-{kappa}B for this tumor entity. These three compounds synergize with cisplatin, the main cytotoxic drug in first-line treatment of SCLC. Conclusion: Several of these compounds with a favorable preclinical safety profile may be employed to treat SCLC patients and ameliorate their dismal prognosis. Efficient drug concentrations can be more easily achieved in peripheral circulation targeting CTCs for suppression of tumor dissemination. Furthermore, several of these compounds are reported here to increase the cytotoxicity of chemotherapeutics synergistically and may be employed in combination chemotherapy.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.10.772818v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Single-cell RNA-sequencing data for Head and neck squamous cell carcinoma (HNSCC) are scattered across several independent studies, each processed with a different pipeline, reference and annotation scheme, which makes cross-study analysis difficult to reproduce. We processed 388 publicly available HNSCC whole-transcriptome FASTQs from 218 patients from 13 public studies through one uniform, version-controlled reproducible pipeline. We used a customized human papillomavirus (HPV) reference genome to process all samples. Because the cohort spans HPV-positive and -negative tumours and the pipeline aligned to a hybrid reference, the resource also carries a per-cell viral-load layer that human-only references lack. Together, we present here a HPV-quantified single-cell transcriptomic data resources that provides the HNSCC research community harmonized per-sample count matrices, reconciled author-reported metadata, and an integrated resulting atlas of 1,586,161 cells from 310 samples with batch-corrected embeddings and a tissue-matched cell-type annotation with detailed technical validation. To our knowledge, this is the largest uniformly processed HNSCC single-cell resource designed for reuse and extension.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.10.772974v1?rss=1" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -271,16 +169,136 @@
 </div><div class="paper" data-keywords="bioinformatics, cancer biology">
 <div class="paper-meta">
 <span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 11, 2026</span>
+<span class="date">Dec 12, 2026</span>
 <span class="journal">bioRxiv</span>
 </div>
 <div class="paper-content">
-<h2 class="paper-title">Inhibition of IGF1R by Linsitinib sensitizes cells to platinum-based chemotherapy in three-dimensional patient avatars of high-grade ovarian cancer</h2>
-<p class="paper-authors">Holthaus, D., Schiepanski, J. H., +16 authors, Hedemann, N.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> We showed that in vitro inhibition of IGF1R using Linsitinib sensitizes OC cells to platinum-based chemotherapy, and showed that co-treatment of Linsitsinib and platinum strongly reduced the required dose of platinum to induce similar cytotoxic effects, suggesting a potential clinical usage to reduce chemotherapy-induced side effects.</p>
+<h2 class="paper-title">Transcriptional and epigenomic landscape of a CSC-enriched paclitaxel-resistant ER+ breast cancer cell line</h2>
+<p class="paper-authors">Truong, T. H., Anderson, R., +11 authors, Ostrander, J. H.</p>
+<p class="paper-tldr"><strong>TL;DR:</strong> We show that PELP1 and SRC-3, in coordination with reprogrammed PR and STAT3 signaling, drive the epigenetic landscape of therapy-resistant ER+ breast cancer and identify a critical coregulator axis promoting CSC expansion.</p>
 <div class="paper-abstract">
-<p><strong>Abstract:</strong> Ovarian cancer (OC) is the leading cause of cancer related deaths in gynecological malignancies. Poor prognosis is largely caused by development of chemotherapy resistance during disease progression. Inhibition of A disintegrin and metalloprotease 17 (ADAM17) has been showing promising results in in vitro experiments to sensitize cancer cells to chemotherapy. Yet, there are no FDA-approved inhibitors available for clinical therapy. For identification of alternative targets downstream of ADAM17, we investigated the effect of Cisplatin induced, ADAM17 dependent activation of Receptor Tyrosine Kinase (RTK) and the ability to exploit targeted RTK inhibition for re-sensitization to Cisplatin treatment. Using semi-quantitative screening methods, we showed that Insulin-like growth factor 1 receptor (IGF1R) is highly phosphorylated during chemotherapy, which can be reduced by ADAM17 inhibition. We confirmed that in vitro inhibition of IGF1R using Linsitinib sensitizes OC cells to platinum-based chemotherapy. Using primary OC spheroids and organoids we demonstrated that co-treatment of Linsitinib and platinum strongly reduced the required dose of platinum to induce similar cytotoxic effects, suggesting a potential clinical usage to reduce chemotherapy-induced side effects. Importantly, in 3D-set-ups, significantly lower amounts of Linsitinib were required to induce a similar cytotoxic effect compared to 2D-set-ups. Applying functional testing in organoids revealed resistant patient groups that benefited most of either combinatorial treatment with Cisplatin and Linsitinib or Linsitinib-only. These results highlight the importance of functional patient stratification before treatment and re-evaluation of RTKs like IGF1R as essential mediators in chemoresistance in the era of personalized medicine and functional in vitro testing. Patient stratification and combinatorial treatments with comparably low dose of therapeutics might be an efficient way to overcome treatment resistance to platinum monotherapy in OC.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.10.772843v1?rss=1" target="_blank">
+<p><strong>Abstract:</strong> Background: Therapy resistance is a major clinical challenge in estrogen receptor-positive (ER+) breast cancer. Nuclear receptor (NR) coregulators PELP1 and SRC-3 exhibit nuclear and cytoplasmic functions that promote endocrine/chemotherapy resistance and breast cancer stem-like cell (CSC) phenotypes. We previously demonstrated that PELP1/SRC-3 cytoplasmic and nuclear complexes are enriched in therapy-resistant ER+ breast cancer. Here, we investigate how PELP1, SRC-3, ER, and progesterone receptor (PR) signaling cooperate to drive paclitaxel resistance (TaxR). Methods: We utilized a TaxR MCF7 model enriched for CSCs. The mouse mammary intraductal (MIND) model was used to assess tumor growth and metastasis. We integrated RNA-seq, ATAC-seq, and CUT&amp;RUN (targeting PELP1, SRC-3, ER, and PR) to characterize the epigenomic landscape. Phenotypic validation was performed using tumorsphere assays and siRNA-mediated knockdown. Results: In vivo studies showed that TaxR MIND xenografts do not increase primary tumor burden, but do exhibit increased circulating tumor cells, indicative of higher metastatic potential. RNA-seq of TaxR CSC-enriched tumorspheres revealed upregulation of genes associated with paclitaxel resistance (e.g., ABC transporters, tubulins, Hippo signaling). Based on these genes, we identified a 20-gene signature associated with decreased recurrence-free and overall survival in clinical datasets using KM Plotter. Comparison with cytoplasmic PELP1 models identified 114 overlapping genes linked to NR signaling, inflammatory response, and epithelial-mesenchymal transition. CUT&amp;RUN profiling identified enriched chromatin co-occupancy between PELP1 and SRC-3 in TaxR cells at selective regulatory regions. In contrast, mapping of PR occupancy defined a unique and non-overlapping genomic landscape, independent of PELP1/SRC-3, and enriched in a putative STAT1/3/5 DNA motif, suggesting an alternative transcriptional program linked to CSCs. RPPA and mass cytometry analysis confirmed upregulation of PR and STAT3 proteins in TaxR cells. Functional assays showed that both PR and STAT3 knockdown significantly inhibited tumorsphere formation, confirming their role in maintaining the CSC population. Conclusions: Our findings suggest that PELP1 and SRC-3, in coordination with reprogrammed PR and STAT3 signaling, drive the epigenetic landscape of therapy-resistant ER+ breast cancer. This study identifies a critical coregulator axis promoting CSC expansion. Targeting these vulnerabilities offers a potential strategy to overcome therapy resistance and prevent metastasis.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.10.772971v1?rss=1" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="bioinformatics, cancer biology">
+<div class="paper-meta">
+<span class="keyword">bioinformatics, cancer biology</span>
+<span class="date">Dec 12, 2026</span>
+<span class="journal">bioRxiv</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">Enhancer network remodeling sustains developmental transcriptional programs and reveals a CDK7 vulnerability in therapy resistant medulloblastoma.</h2>
+<p class="paper-authors">Smart, K., Wang, D., +5 authors, Vibhakar, R., veo, b.</p>
+<p class="paper-tldr"><strong>TL;DR:</strong> We demonstrate that WEE1 inhibitor resistance to WEE2 is associated with developmental reprogramming and enhancer remodeling within a conserved chromatin architecture, while retaining a therapeutically exploitable dependence on CDK7-regulated transcription.</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> Background. Acquired resistance limits the therapeutic potential of targeting replication stress in MYC-driven Group 3 medulloblastoma, yet the adaptive mechanisms that sustain resistant cells remain poorly understood. Methods. To examine the dependencies retained by cells that survive sustained therapeutic exposure by exploiting MYC-associated replication stress with the WEE1 inhibitor AZD1775. To define these mechanisms and associated vulnerabilities, we established models of resistance to AZD1775 and integrated transcriptomic and chromatin-contact profiling with analyses of recurrent patient tumors. Results. These analyses revealed reprogramming toward a progenitor_photoreceptor transcriptional state that overlaps with the expression program enriched in recurrent patient tumors. Despite broad preservation of CTCF-associated chromatin domain organization, H3K27ac HiChIP revealed remodeling of enhancer interactions and regulatory hubs associated with developmental gene programs. A genetic screen identified CDK7 as a therapeutic vulnerability candidate. CDK7 inhibition, in combination with AZD1775, suppressed cell growth and self-renewal and increased apoptosis. Treatment with the CDK7 inhibitor THZ1 minimized RNA polymerase II occupancy at distal regulatory elements, collapsing the resistant gene expression program. Conclusions. These findings demonstrate that WEE1 inhibitor resistance is associated with developmental reprogramming and enhancer remodeling within a conserved chromatin architecture, while retaining a therapeutically exploitable dependence on CDK7-regulated transcription.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.10.772937v1?rss=1" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="bioinformatics, cancer biology">
+<div class="paper-meta">
+<span class="keyword">bioinformatics, cancer biology</span>
+<span class="date">Dec 12, 2026</span>
+<span class="journal">bioRxiv</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">Heptamethine Cyanine-Chitosan Nanoparticle delivery of Rel A Inhibitor in Glioblastoma</h2>
+<p class="paper-authors">Kim, W., Yoon, S., +8 authors, Yu, J. S.</p>
+<p class="paper-tldr"><strong>TL;DR:</strong> We show that intranasal injection of heptamethine cyanine-modified chitosan nanoparticles with a zeta potential of +14.5 millivolts in a brain-directed approach to RelA nuclear translocation leads to long-term survival in intracranial glioblastoma.</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> Constitutive nuclear factor kappa B (NF-{kappa}B) signaling contributes to glioblastoma progression, but systemic inhibition of this pathway may compromise normal immune function. We therefore tested whether an inhibitor of RelA nuclear translocation, CRL1101, could be delivered intranasally to intracranial tumors. CRL1101 was formulated in heptamethine cyanine-modified chitosan nanoparticles by ionic gelation. The nanoparticles had a Z-average hydrodynamic diameter of 218.9 nanometers, a polydispersity index of 0.223, and a zeta potential of +14.5 millivolts. In murine glioma cells, fitted half-maximal inhibitory concentrations were similar for free and encapsulated drug, whereas encapsulation lowered fitted residual viability from 36.7% to 5.9%. In mice bearing orthotopic tumors, near-infrared imaging after intranasal dosing showed cranial enrichment of carrier-associated signal, and imaging of excised brains showed overlap between carrier-associated and tumor-associated fluorescence. Intranasal CRL1101 treatment is associated with lower intratumoral RelA nuclear localization. Nanoparticle treatment prolonged survival relative to untreated controls (unadjusted log-rank P = 0.0428), with four of seven treated animals alive at day 90. These results identify a brain-directed formulation that engaged its intended target within intracranial tumors and prolonged survival in an orthotopic glioma model, associated with sequestration of RelA in the cytosol and reduced nuclear activation of the NF-{kappa}B pathway.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.10.772989v1?rss=1" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="bioinformatics, cancer biology">
+<div class="paper-meta">
+<span class="keyword">bioinformatics, cancer biology</span>
+<span class="date">Dec 12, 2026</span>
+<span class="journal">bioRxiv</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">Blocking oncogenic protein synthesis creates an adaptive dependency on mitotic translation</h2>
+<p class="paper-authors">Kovalski, J. R., Novais, L. B., +4 authors, Ruggero, D.</p>
+<p class="paper-tldr"><strong>TL;DR:</strong> We identified genes required for survival under eIF4A inhibition and identified a mitotic translation program that enables adaptation to eIF 4A inhibition, which can be exploited to exploit therapeutic vulnerabilities.</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> Targeting translation factors that selectively support oncogenic programs is an attractive anticancer strategy. Yet not all tumors respond, and the mechanisms of resistance remain poorly understood. We asked how cancer cells preserve their fitness when selective translation initiation is blocked and whether this adaptation can be exploited therapeutically. We addressed this question in colorectal cancer (CRC), the second leading cause of cancer death in the United States, which shows limited response to zotatifin, a clinical-stage inhibitor of the RNA helicase eIF4A. eIF4A promotes translation of oncogenic drivers bearing polypurine sequences and structured 5' untranslated regions (5'UTRs) by unwinding RNA structures and facilitating translation initiation. We conducted a genome-wide CRISPR interference screen in zotatifin-treated CRC cells and identified genes required for survival under eIF4A inhibition, spanning transcription, endomembrane trafficking, and most strongly mitosis. Among the top sensitizing hits was Cyclin B1, the activating subunit of the master mitotic kinase CDK1. Disrupting Cyclin B1 or CDK1 in combination with zotatifin enhanced cell death across CRC lines, and combined CDK1 and eIF4A inhibition reduced tumor growth in mice. Cyclin B1 protein was also elevated in tumors from zotatifin-treated patients, supporting clinical relevance. Despite eIF4A inhibition, CCNB1 translation was selectively maintained, due in part to fewer polypurine motifs in its 5'UTR. Mechanistically, during zotatifin treatment, CDK1-Cyclin B1 activity sustains phosphorylation of DENR, a non-canonical initiation factor, thereby supporting translation of mitotic transcripts and CRC cell viability. Together, these findings reveal a mitotic translation program that enables adaptation to eIF4A inhibition and exposes actionable therapeutic vulnerabilities.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.10.773067v1?rss=1" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="bioinformatics, cancer biology">
+<div class="paper-meta">
+<span class="keyword">bioinformatics, cancer biology</span>
+<span class="date">Dec 12, 2026</span>
+<span class="journal">bioRxiv</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">Myc activity is essential in G2 to maintain mitotic commitment</h2>
+<p class="paper-authors">Loycano, M. A., Pienta, K., Amend, S. R.</p>
+<p class="paper-tldr"><strong>TL;DR:</strong> A new role for sustained Myc activity beyond the G1/S transition and establishes Myc as an essential protein for mitotic commitment in cancer cells.</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> Cancer remains a leading cause of death globally, with therapy resistance as the major barrier to cure. Endocycling, an alternative cell cycle in which cells bypass mitosis and undergo endoreplication, has been recognized as an adaptive cell state that enables survival following chemotherapy treatment. Endocycling phenotypes in development and stress response are characterized by high-Myc phenotypes. In this study, we found that that endocycling cancer cells following cisplatin or docetaxel treatment instead have a low-Myc phenotype when compared to proliferative cancer cells. Modulating Myc activity at different stages of the cell cycle was sufficient to dictate cell cycle fate in cancer cells. We found that loss of Myc activity in G2 induces mitotic bypass in both proliferative and endocycling cancer cells. Inducing a high-Myc phenotype in endocycling cancer cells using inducible MYC-ER models forces endocycling cancer cells into mitosis, where they undergo mitotic catastrophe. This study uncovers a new role for sustained Myc activity beyond the G1/S transition and establishes Myc as an essential protein for mitotic commitment.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.10.772931v1?rss=1" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="bioinformatics, cancer biology">
+<div class="paper-meta">
+<span class="keyword">bioinformatics, cancer biology</span>
+<span class="date">Dec 12, 2026</span>
+<span class="journal">bioRxiv</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">Adaptive Resistance to EGFR Inhibition Reveals a SMARCA4 Dependency in Glioblastoma</h2>
+<p class="paper-authors">Zhao, H., Chen, H., +16 authors, Xie, L.</p>
+<p class="paper-tldr"><strong>TL;DR:</strong> We identify a chromatin remodeling vulnerability in glioblastoma that can be exploited to improve therapeutic targeting and identify a new molecular dependency on SMARCA4 .</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> How cancer cells escape oncogene addiction and acquire new molecular dependencies during therapeutic adaptation remains poorly understood. In glioblastoma, EGFR amplification, frequently occuring on extrachromosomal DNA, promotes malignancy while paradoxically confers heightened sensitivity to EGFR inhibition. Prolonged EGFR inhibitor treatment produces resistant populations with rewired transcriptional and epigenetic states. Unbiased pharmacological screen followed by genetic perturbation identify a selective dependency on the SWI/SNF chromatin remodeler SMARCA4 in resistant cells. Acquired resistance is accompanied by extensive redistribution of SMARCA4 chromatin occupancy, while acute SMARCA4 degradation compromised accessibility at resistance-associated regulatory regions. Integrative genomic and functional analysis identify TCF4 as a resistance-associated transcription factor that converges with SMARCA4 at shared regulatory elements. Notably, SMARCA4 disruption preferentially impaired resistant cells, whereas combined EGFR and SMARCA4 targeting enhances therapeutic responses in treatment-naive cells. Together, these findings reveal how therapeutic adaptation reshapes cellular dependencies and identify an actionable chromatin remodeling vulnerability to improve therapeutic targeting.</p>
+<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.10.773013v1?rss=1" target="_blank">
+                Read full paper
+                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
+</svg>
+</a>
+</div>
+</div>
+</div><div class="paper" data-keywords="machine learning, cancer biology">
+<div class="paper-meta">
+<span class="keyword">machine learning, cancer biology</span>
+<span class="date">Dec 12, 2026</span>
+<span class="journal">Medical oncology (Northwood, London, England)</span>
+</div>
+<div class="paper-content">
+<h2 class="paper-title">Comparative analysis of machine learning methods for primary selection of diagnostic miRNAs based on small sample size data.</h2>
+<p class="paper-authors">M Y Konoshenko, O E Bryzgunova, E V Shutko, E A Murina, I A Ostaltsev, A A Ilyushchenko, Y M Danilova, S D Gorbunkov, K A Zykov, P P Laktionov</p>
+<p class="paper-tldr"><strong>TL;DR:</strong> A comparative analysis of machine learning methods - LASSO regression, random forest (RF), support vector machine (SVM), and support vector machines (RFE) - to find the best approach for selection of a primary panel of miRNA markers for cancer diagnostics.</p>
+<div class="paper-abstract">
+<p><strong>Abstract:</strong> In cancer diagnostics, machine learning methods are widely used to analyze expression data for a large number of potential markers in small cohorts of cancer and healthy patients. In this study, a comparative analysis of machine learning methods - LASSO regression, random forest (RF), support vector machine (SVM), was performed to reveal the best approach for selection of a oncodiagnostic miRNAs for subsequent verification. The analysis utilized data on circulating miRNA expression in prostate cancer (PC) and lung cancer (LC), as well as healthy donors (HD) considering the statistical characteristics of the samples and feature distributions. Results show the RF approach with prior feature selection using RFE or LASSO yield equal high quality and create stable, interpretable, cost-effective diagnostic panels with minimal risk of overfitting for both studied datasets, characterized by different size, distribution and class unbalance. The initial sets of 61-64 miRNA ratios were reduced to 3-7 the most informative miRNA ratios in marker panels enhancing diagnostic practicality. These findings highlight the potential of integrating regularization and ensemble methods to create interpretable, stable, and cost-effective tools for evidence-based selection of a primary panel of miRNA markers for subsequent verification cancer diagnostics microRNAs panels.</p>
+<a class="btn dark" href="https://pubmed.ncbi.nlm.nih.gov/43179471/" target="_blank">
                 Read full paper
                 <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
 <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
@@ -291,8 +309,8 @@
 </div></section>
 <section class="newsletter-credits">
 <h2>Behind the selection</h2>
-<p>Papers curated daily by my open-source project <a href="https://github.com/felipevzps/paper-trackr" target="_blank" rel="noopener">paper-trackr</a>.<br/>
-TL;DRs generated with BART-XSum weights from <a href="https://github.com/allenai/scitldr" target="_blank" rel="noopener">SciTLDR</a>.</p>
+<p>Papers curated daily by my open-source project <a href="https://github.com/felipevzps/paper-trackr" rel="noopener" target="_blank">paper-trackr</a>.<br/>
+        TL;DRs generated with BART-XSum weights from <a href="https://github.com/allenai/scitldr" rel="noopener" target="_blank">SciTLDR</a>.</p>
 </section>
 </main>
 <script>
