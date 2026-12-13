@@ -23,13 +23,30 @@
   </aside>
 
   <main class="newsletter-container">
-    <section class="newsletter-intro">
+    <header class="newsletter-intro">
       <h1>Latest in Science</h1>
-      <p>Papers published yesterday, filtered for the topics I follow.</p>
-    </section>
+    </header>
 
-    <!-- Filtro de keywords -->
-    <div class="filter-bar" id="filterBar"></div>
+    <div class="paper-toolbar">
+      <div id="filterBar" role="group" aria-label="Filter by research area"></div>
+      <div class="paper-tools">
+        <details class="paper-sort" id="paperSort">
+          <summary>Sort
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M2 5l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </summary>
+          <div class="sort-options" role="radiogroup" aria-label="Sort papers">
+            <label><input type="radio" name="order" value="new" checked/>Newest → Oldest</label>
+            <label><input type="radio" name="order" value="old"/>Oldest → Newest</label>
+          </div>
+        </details>
+        <label class="summary-toggle">
+          TL;DR
+          <input type="checkbox" id="showSummaries" role="switch" aria-label="Show TL;DR summaries" checked/>
+        </label>
+      </div>
+    </div>
 
     <section class="papers-list" id="papersList">
     </section>
@@ -55,44 +72,74 @@
       });
     });
 
-    // === FILTER SYSTEM ===
-    const papers = document.querySelectorAll('.paper');
+    const list = document.getElementById('papersList');
     const filterBar = document.getElementById('filterBar');
-
-    // Extrai keywords
-    const allKeywords = new Set();
-    papers.forEach(paper => {
-      paper.dataset.keywords.split(',').forEach(k => allKeywords.add(k.trim()));
+    const sort = document.getElementById('paperSort');
+    const summaries = document.getElementById('showSummaries');
+    const areas = new Set(['all']);
+    const papers = Array.from(list.querySelectorAll('.paper'), element => {
+      const topics = element.dataset.keywords.split(',').map(s => s.trim().toLowerCase()).filter(Boolean);
+      topics.forEach(topic => areas.add(topic));
+      return {
+        element, topics,
+        date: Date.parse(element.querySelector('.date').textContent)
+      };
     });
 
-    // Cria botões dinamicamente
-    const filters = ['all', ...Array.from(allKeywords)];
-    filters.forEach(keyword => {
-      const btn = document.createElement('button');
-      btn.className = 'filter-btn';
-      btn.textContent = keyword;
-      btn.dataset.umamiEvent = 'newsletter-filter-' + keyword;
-      if (keyword === 'all') btn.classList.add('active');
-      filterBar.appendChild(btn);
-    });
-
-    // Filtro de papers
-    filterBar.addEventListener('click', e => {
-      if (!e.target.classList.contains('filter-btn')) return;
-
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      e.target.classList.add('active');
-
-      const keyword = e.target.textContent;
-      papers.forEach(paper => {
-        if (keyword === 'all') {
-          paper.style.display = 'grid';
-        } else {
-          const hasKeyword = paper.dataset.keywords.toLowerCase().includes(keyword.toLowerCase());
-          paper.style.display = hasKeyword ? 'grid' : 'none';
+    for (const area of areas) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = area;
+      button.dataset.umamiEvent = 'newsletter-filter-' + area;
+      button.setAttribute('aria-pressed', area === 'all');
+      button.addEventListener('click', () => {
+        for (const item of filterBar.children) item.setAttribute('aria-pressed', item === button);
+        for (const {element, topics} of papers) {
+          element.hidden = area !== 'all' && !topics.includes(area);
         }
       });
+      filterBar.appendChild(button);
+    }
+
+    function sortPapers() {
+      const key = sort.querySelector('input:checked').value;
+      const sorted = papers.slice().sort((a, b) => {
+        if (isNaN(a.date) || isNaN(b.date)) return isNaN(a.date) - isNaN(b.date);
+        return key === 'new' ? b.date - a.date : a.date - b.date;
+      });
+      for (const paper of sorted) list.appendChild(paper.element);
+    }
+
+    function updateSummaries() {
+      list.classList.toggle('hide-summaries', !summaries.checked);
+    }
+
+    const sortTrigger = sort.querySelector('summary');
+    function closeSort() {
+      sort.open = false;
+      sortTrigger.focus({preventScroll: true});
+    }
+
+    sort.addEventListener('change', sortPapers);
+    sort.addEventListener('click', event => {
+      if (event.target.matches('input:not(:focus-visible)')) closeSort();
     });
+    sort.addEventListener('keydown', event => {
+      if (sort.open && (event.key === 'Escape' ||
+          (event.key === 'Enter' && event.target.matches('input')))) {
+        event.preventDefault();
+        closeSort();
+      }
+    });
+    document.addEventListener('click', event => {
+      if (sort.open && !sort.contains(event.target)) sort.open = false;
+    });
+    sort.addEventListener('focusout', event => {
+      if (event.relatedTarget && !sort.contains(event.relatedTarget)) sort.open = false;
+    });
+    summaries.addEventListener('change', updateSummaries);
+    sortPapers();
+    updateSummaries();
   </script>
 </body>
 </html>
