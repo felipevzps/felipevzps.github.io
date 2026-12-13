@@ -714,8 +714,11 @@ body {
 }
 
 .newsletter-intro h1 {
-  font-size: var(--font-size-4xl);
-  font-weight: var(--font-weight-semibold);
+  font-size: clamp(2.25rem, 7vw, 5.25rem);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: -0.055em;
+  line-height: 1.08;
+  text-wrap: balance;
   padding: var(--spacing-7-5xl) 0 var(--spacing-xl) 0;
 }
 
@@ -728,24 +731,47 @@ body {
   text-align: center;
 }
 
-.newsletter-footer {
-  color: var(--text-muted);
-  font-size: clamp(0.9rem, 1.5vw, 1.05rem);
-  text-wrap: balance;
+.newsletter-credits {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: clamp(1rem, 2vw, 1.5rem);
+  min-height: clamp(20rem, 32vw, 28rem);
+  margin-top: clamp(3rem, 6vw, 6rem);
+  padding: var(--spacing-3xl) clamp(1.25rem, 5vw, 4rem);
+  background: var(--color-gray-medium);
+  border-radius: var(--border-radius-xl);
   text-align: center;
-  margin-top: var(--spacing-2xl);
+  text-wrap: balance;
 }
 
-.newsletter-footer a {
-  color: var(--color-link);
+.newsletter-credits h2 {
+  font-size: clamp(1.875rem, 3.6vw, 3.5rem);
   font-weight: var(--font-weight-medium);
-  text-decoration: none;
-  border-bottom: var(--border-width) var(--border-style) transparent;
-  transition: all var(--transition-fast);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
 }
 
-.newsletter-footer a:hover {
-  border-bottom: var(--border-width) var(--border-style) var(--color-link);
+.newsletter-credits p {
+  max-width: 55ch;
+  color: var(--text-dimmer);
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  line-height: 1.6;
+  letter-spacing: -0.015em;
+}
+
+.newsletter-credits a {
+  color: var(--text-primary);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+  text-decoration-color: var(--text-ghost);
+  text-underline-offset: 0.22em;
+  transition: color var(--transition-fast);
+}
+
+.newsletter-credits a:is(:hover, :focus-visible) {
+  color: var(--color-link);
+  text-decoration-color: currentColor;
 }
 
 /* === FILTER BAR === */
@@ -1083,7 +1109,6 @@ body {
   }
 
   .newsletter-intro h1 {
-    font-size: 1.5rem;
     padding: var(--spacing-4xl) 0 var(--spacing-2xl) 0;
   }
 
