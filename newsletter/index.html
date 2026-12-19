@@ -1,380 +1,733 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Latest in Science | Felipe Vaz Peres</title>
-<link href="../assets/icon/photo_51.ico" rel="shortcut icon"/>
-<link href="../style.css" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
-<script data-domains="felipevzps.github.io,felipevzps.codeberg.page" data-host-url="https://umami-proxy.felipe-vzps.workers.dev" data-website-id="dac15830-c6a0-4446-b682-eff407735a47" defer="" src="https://umami-proxy.felipe-vzps.workers.dev/worker.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Latest in Science | Felipe Vaz Peres</title>
+  <link rel="shortcut icon" href="../assets/icon/photo_51.ico" />
+  <link rel="stylesheet" href="../style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script defer src="https://umami-proxy.felipe-vzps.workers.dev/worker.js" data-website-id="dac15830-c6a0-4446-b682-eff407735a47" data-host-url="https://umami-proxy.felipe-vzps.workers.dev" data-domains="felipevzps.github.io,felipevzps.codeberg.page"></script>
+  <style>
+    /* Match the site's fixed navigation at each breakpoint. */
+    .newsletter-container {
+      --gutter:clamp(1.5rem,4vw,3rem);
+      margin-top:clamp(8rem,19vh,11rem);
+      max-width:var(--content-max-width);
+      width:calc(100% - 2 * var(--gutter));
+    }
+    .newsletter-intro h1 {
+      padding:0 0 clamp(1rem,1.35vw,1.4rem);
+      font-size:clamp(2.25rem,4.4vw,3.125rem);
+      font-weight:400;
+      letter-spacing:-.045em;
+      line-height:1.08;
+    }
+    .paper-toolbar, .paper-toolbar #filterBar {border-bottom:none}
+    .paper-toolbar {padding-bottom:clamp(.75rem,1.9vw,2rem)}
+    .paper-tools {font-size:var(--font-size-md)}
+    .paper-toolbar #filterBar {font-size:clamp(1.25rem,2.25vw,1.3125rem);letter-spacing:-.025em;gap:0 1.65rem}
+    .paper-toolbar #filterBar {
+      min-width:0;
+      max-width:100%;
+      flex-wrap:nowrap;
+      overflow-x:auto;
+      overscroll-behavior-x:contain;
+      scrollbar-width:none;
+      user-select:none;
+    }
+    #filterBar::-webkit-scrollbar {display:none}
+    .paper-toolbar #filterBar button {flex:none;white-space:nowrap;font-weight:500;padding:0}
+    #filterBar button:focus-visible {outline-offset:-2px}
+    #filterBar.dragging, #filterBar.dragging button {cursor:grabbing}
+    .paper-title button {display:block;width:100%;padding:0;appearance:none;font:inherit;color:inherit;letter-spacing:inherit;text-align:left;border:0;background:none;cursor:pointer}
+    .paper-toolbar .sort-options {z-index:5}
+    #paperType .sort-options {width:min(14.5rem,85vw);padding:1rem;border-radius:9px}
+    #paperType .sort-options label {min-height:2.15rem;padding:0 .35rem}
+    #paperType .sort-options small {display:block;color:#aaa;margin:0 .35rem .5rem}
+    #paperType[open] .sliders, #paperType:not([open]) .close {display:none}
+    #paperType[open] summary {color:#aaa}
+    #emptyState {padding:2rem 0;color:#aaa}
+    #emptyState button {font:inherit;background:none;color:white;border:0;text-decoration:underline;cursor:pointer}
+    .paper-content,.paper-meta {min-width:0;overflow-wrap:anywhere}
+    .paper-meta small {order:2;color:#aaa;font-size:.81rem}
+    .paper-actions {display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1rem}
+    .paper-actions .btn {flex:none;margin:0;white-space:nowrap}
+    @media(max-width:360px){
+      .paper-actions {gap:.35rem}
+      .paper-actions .btn {padding-inline:.55rem;font-size:.75rem;gap:.25rem}
+    }
+    #paperType summary svg {width:18px;height:18px}
+    .paper-tools {gap:1.65rem}
+    @media(min-width:769px){
+      .paper {grid-template-columns:min(36%,22rem) minmax(0,1fr);gap:2rem;padding:2.25rem 0}
+      .paper-content {padding-right:0}
+      .paper-title {font-size:1.25rem;font-weight:500;letter-spacing:-.025em;line-height:1.2;margin-bottom:.85rem}
+      .paper-meta {gap:.55rem;padding-top:.2rem}
+      .paper-authors,.paper-tldr {font-size:.95rem}
+    }
+    @media(max-width:1024px){
+      .paper-toolbar #filterBar {gap:0 1.65rem;padding-bottom:.75rem;border-bottom:1px solid #222}
+      .paper-toolbar {gap:.75rem;padding-bottom:1.65rem}
+      .paper-tools {gap:1.65rem}
+      .summary-toggle {margin-left:auto}
+      #paperSort .sort-options {left:-4rem}
+    }
+    @media(max-width:768px){
+      .newsletter-container {--gutter:var(--spacing-xl);margin-top:clamp(6.5rem,14vh,8rem)}
+      .paper-toolbar #filterBar {font-size:1.12rem;gap:0 1.15rem}
+      .paper-tools {gap:1.1rem;font-size:.9rem}
+      .paper-toolbar {gap:.35rem;padding-bottom:.65rem}
+      .paper-toolbar #filterBar {padding-bottom:.35rem}
+    }
+    @media(max-width:520px){.newsletter-container {--gutter:var(--spacing-lg)}}
+    @media(max-width:390px){.paper-tools {gap:.7rem;flex-wrap:wrap}}
+  </style>
+  <noscript><style>.paper-toolbar,#emptyState button{display:none}.paper .paper-abstract{display:block}</style></noscript>
 </head>
 <body>
-<aside class="sidebar">
-<div class="sidebar-inner">
-<nav class="nav">
-<a data-umami-event="nav-home" href="../">FELIPEVZPS</a>
-<a data-umami-event="nav-research" href="../#research">RESEARCH</a>
-<a data-umami-event="nav-hackathon" href="../#hackathon">HACKATHON</a>
-<a data-umami-event="nav-latest-in-science" href="/newsletter/">LATEST IN SCIENCE</a>
-<a data-umami-event="nav-contact" href="../#contact">CONTACT</a>
-</nav>
-</div>
-</aside>
-<main class="newsletter-container">
-<header class="newsletter-intro">
-<h1>Latest in Science</h1>
-</header>
-<div class="paper-toolbar">
-<div aria-label="Filter by research area" id="filterBar" role="group"></div>
-<div class="paper-tools">
-<details class="paper-sort" id="paperSort">
-<summary>Sort
-            <svg aria-hidden="true" fill="none" height="14" viewbox="0 0 14 14" width="14">
-<path d="M2 5l5 5 5-5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path>
-</svg>
-</summary>
-<div aria-label="Sort papers" class="sort-options" role="radiogroup">
-<label><input checked="" name="order" type="radio" value="new"/>Newest → Oldest</label>
-<label><input name="order" type="radio" value="old"/>Oldest → Newest</label>
-</div>
-</details>
-<label class="summary-toggle">
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+      <nav class="nav">
+        <a href="../" data-umami-event="nav-home">FELIPEVZPS</a>
+        <a href="../#research" data-umami-event="nav-research">RESEARCH</a>
+        <a href="../#hackathon" data-umami-event="nav-hackathon">HACKATHON</a>
+        <a href="/newsletter/" data-umami-event="nav-latest-in-science">LATEST IN SCIENCE</a>
+        <a href="../#contact" data-umami-event="nav-contact">CONTACT</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="newsletter-container">
+    <header class="newsletter-intro">
+      <h1>Latest in Science</h1>
+    </header>
+
+    <div class="paper-toolbar">
+      <div id="filterBar" role="group" aria-label="Filter by research area"></div>
+      <div class="paper-tools">
+        <details class="paper-sort" id="paperType">
+          <summary aria-label="Filter by paper type">Filter
+            <svg class="sliders" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <path d="M1.5 4h6m4 0h3M1.5 12h3m4 0h6"/><circle cx="9.5" cy="4" r="2"/><circle cx="6.5" cy="12" r="2"/>
+            </svg>
+            <svg class="close" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6"><path d="M3 3l10 10M13 3L3 13"/></svg>
+          </summary>
+          <div class="sort-options" role="radiogroup" aria-label="Paper type">
+            <small>Paper type</small>
+            <label><input type="radio" name="kind" value="all"/><span>All<span class="type-count"></span></span></label>
+            <label><input type="radio" name="kind" value="journal_article" checked/><span>Journal Articles<span class="type-count"></span></span></label>
+            <label><input type="radio" name="kind" value="preprint"/><span>Preprints<span class="type-count"></span></span></label>
+          </div>
+        </details>
+        <details class="paper-sort" id="paperSort">
+          <summary>Sort
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M2 5l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </summary>
+          <div class="sort-options" role="radiogroup" aria-label="Sort papers">
+            <label><input type="radio" name="order" value="new" checked/>Newest → Oldest</label>
+            <label><input type="radio" name="order" value="old"/>Oldest → Newest</label>
+          </div>
+        </details>
+        <label class="summary-toggle">
           TL;DR
-          <input aria-label="Show TL;DR summaries" checked="" id="showSummaries" role="switch" type="checkbox"/>
-</label>
-</div>
-</div>
-<section class="papers-list" id="papersList"><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 17, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Interfacial contacts and scores in iterative pocket-directed peptide design with AstroPep</h2>
-<p class="paper-authors">Ma, X., Wang, T., +4 authors, Li, C.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> AstroPep-based models of peptide design show changes in local interaction and contact patterns between design rounds, which can obscure changes in overall scores.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Generative models can propose peptide sequences and structures for a chosen pocket on a protein surface. The scores used to rank these designs often summarize interactions across the entire protein-peptide interface. When a score improves between design rounds, it can be difficult to tell whether the peptide has gained contacts within the intended pocket or shifted to a different site. We examined 1,600 models from two rounds of peptide design with AstroPep across eight target-epitope systems. In the seven systems with traceable design histories, the set of fixed peptide positions changed after redocking in all 122 usable poses. In three of eight systems, the second-round model with the highest composite score made no contact with the target site. Median Rosetta separation energy and its area-normalized counterpart both fell in two systems (28SD and 9WRI). When each distinct sequence received equal weight, both measures fell only for human CtBP2 (9WRI). Models meeting all four prediction confidence thresholds were obtained only in 28SD. In a selected CtBP2 lineage, the peptide backbone shifted most at the N-terminus. The largest decrease in the local interaction score (6.07 Rosetta energy units) occurred at position 5, where the parent and descendant C atoms were only 0.27 [A] apart. All 11 models of the descendant sequence had lower scores at position 5 than both parent models, but only four also had lower separation energies than both. Local scores and contact patterns reveal changes that overall scores can obscure. Their effects on binding affinity require experimental testing.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.16.774492v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 17, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Cells are not sentences: rank-based tokenization in single-cell foundation models limits the capture of gene regulation</h2>
-<p class="paper-authors">Xue, Z., Gao, Y., +4 authors, Kotlarz, D.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> We show that rank-tokenized training can reinforce gene co-occurrence without capturing co-variation caused by gene regulation.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Single-cell foundation models (scFMs) learn representations of gene expression by treating cells as sequences of gene tokens, often ordered by expression rank. These models perform competitively in benchmarks of cell-type classification, yet they often provide limited improvements over simpler methods for regulatory network inference and perturbation prediction. Here we investigate whether these limitations relate to the gene relationships learned during pretraining. Specifically, we distinguish co-occurrence, reflecting shared rank contexts across cells, from co-variation, reflecting coordinated changes in expression levels. Two genes can occupy distant positions in expression-ranked sequences yet co-vary as a result of regulatory interactions. We thus test which relationships rank-based models learn and whether these model representations provide regulatory information beyond these statistical associations. During training, rank-tokenized transformers aligned their gene geometry with rank co-occurrence rather than co-variation, whereas expression-based approaches aligned substantially better. In GRN inference evaluation, rank-tokenized models recovered the simulated GRN at near-chance levels, while expression-aware approaches achieved higher recovery. In real single-cell data, pretrained embeddings recovered ChIP-seq interactions comparably to atlas-scale PCA and co-occurrence. Across T-cell states, changes in model-derived gene similarities showed little correspondence with changes in CRISPRi effects. Their representations also did not improve over a simple mean baseline in perturbation-response prediction, compared to substantially larger gains from external gene knowledge. Thus, capturing ranking-derived associations did not translate into substantial additional performance for regulatory prediction. These findings show that rank-tokenized training can reinforce gene co-occurrence without capturing co-variation caused by gene regulation. We identify expression encoding and training objectives as joint priorities for improving scFMs for regulatory inference and perturbation prediction. Our study exposes a limitation of adapting language-model formulations to single-cell data. Progress towards mechanistic cell modeling should therefore be assessed by whether alternative encoding approaches capture state-dependent gene regulatory effects, beyond their performance in cell-level classification and transfer.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.16.774671v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 17, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Protein language model enables metagenomic-scale reconstruction of viral structural evolution</h2>
-<p class="paper-authors">Kim, D., Weikert, F., +3 authors, Moi, D.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> We introduce ESM3Di, a framework for fine-tuning ESM protein language models on specialized datasets to predict Foldseek 3Di structural representations.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Structural phylogenetics promises to resolve deeper evolutionary relationships across the vast, rapidly evolving virosphere, but viral proteins are underrepresented in existing sequence-to-structure inference models. We introduce ESM3Di, a framework for fine-tuning ESM protein language models on specialized datasets to predict Foldseek 3Di structural representations. Combined with a novel phylogenetic pipeline, ESM3Di enables more accurate end-to-end reconstruction of viral structural evolution at metagenomic scale. ESM3Di is freely available at https://github.com/dessimozlab/esm3di.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.16.774483v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 17, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Single-cell meta-analysis reveals cell-type-specific transcriptional responses to cardiac injury in zebrafish</h2>
-<p class="paper-authors">Bari, S., Mostafa, F., +4 authors, Helal, M. M. U.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> We integrated three independent zebrafish single-cell RNA-sequencing datasets to identify cell-type-resolved injury-response programs that are consistent across studies, and identified a shared stromal ECM program as its most reproducible, cross-dataset-consistent feature.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Zebrafish (Danio rerio) regenerate cardiac tissue after injury, yet single-cell findings remain fragmented across independent studies, injury models, and time points. To identify cell-type-resolved injury-response programs that are consistent across studies, we integrated three independent zebrafish heart single-cell RNA-sequencing datasets (GSE227190, GSE159032, GSE262689; 22 samples, 77,375 high-quality cells, 0-14 days post-injury) using reciprocal principal-component analysis, and annotated clusters with a combined marker, database, and literature framework. Injury-responsive differential expression was computed per cell-type cluster using pseudobulk aggregation and DESeq2, followed by per-cluster Gene Ontology and KEGG over-representation analysis, and pseudotime trajectories were inferred with Monocle3. Integration resolved 26 transcriptionally distinct clusters, and the injury response was partitioned across cell types rather than being uniform. Three stromal populations (epicardial cells, perivascular cells, and fibroblasts) converged independently on an extracellular-matrix (ECM) organization and remodeling program (epicardial ECM organization, adjusted p = 6.9x10?{superscript 1}?), the most reproducible cross-dataset signal. Macrophages up-regulated actin-filament dynamics and neutrophils a glycolytic program, consistent with immune activation. Pseudotime inference further resolved cell-type-specific dynamics: fibroblasts showed progressive transcriptional advancement at 7-14 days post-injury and macrophages a sharp, transient shift at 1-day post-injury, whereas cardiomyocyte and endocardial populations showed no consistent injury-associated trajectory. This integrated atlas provides a cell-resolved transcriptional resource for zebrafish cardiac repair and identifies a shared stromal ECM program as its most reproducible, cross-dataset-consistent feature.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.16.774702v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 17, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">SpaGMD: spatial generalized matrix decomposition denoising improves the reliability of spatially variable gene detection and spatial co-expression module identification</h2>
-<p class="paper-authors">Shah, J., Wang, Y.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> Spatially correlated noise is a major cause of false-positive SVGs, so practitioners can keep their preferred method. We propose SpaGMD, a spatial generalized matrix decomposition that denoises expression upstream of any SVG method.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Spatially variable gene (SVG) detection methods often disagree. We hypothesize that spatially correlated noise is a major cause. Denoising, common in other analyses, rarely targets SVG detection. We propose SpaGMD, a spatial generalized matrix decomposition that denoises expression upstream of any SVG method, so practitioners keep their preferred method. SpaGMD models expression as low-rank shared programs, such as spatial co-expression modules, plus spatially correlated noise. By denoising each spot from its own profile, SpaGMD reduced false-positive SVGs for four methods in simulations and improved cross-method agreement and module detection in real data.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.16.774667v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 17, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Genomint-GKG Fungus Edition: an integrative omics system built on a GFA Knowledge Graph to explore the diversity of whole annotated pangenomes</h2>
-<p class="paper-authors">Gomes, M., de Boisseson, T., Robin, A., +10 authors, Bocs, S.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> We present the GFA Knowledge Graph (GKG, Neo4j), a multi-omic knowledge graph built on a pangenome variation graph, and Genomint (genomint.fr), an information system (Python, React) designed for exploring the GKG.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> The construction of pangenome graphs has become a common practice, yet their use in biological research remains challenging. Each physical assembly is annotated with its own coordinates, and there is no standard format for combining annotations from multiple genomes. Omics data often remains outside these graphs. In the context of pathogenic fungus Ganoderma boninense, the causative agent of basal stem rot of oil palm in Asia, new genomic and transcriptomic data, combined with publicly available data, required the development of new tools. We present the GFA Knowledge Graph (GKG, Neo4j), a multi-omic knowledge graph built on a pangenome variation graph, and Genomint (https://genomint.southgreen.fr), an information system (Python, React) designed for exploring the GKG. Annotations for each assembly are mapped onto the segments of the graph that they cover. Each object retains its original coordinates and is assigned an absolute coordinate, common to all haplotypes on a chromosome. This allows genes from several isolates to be viewed at the same locus. Afterward, one can return to the chromosome. Snarl alleles called from the variation graph, variants called against a reference genome, annotation, comparative genomics, transposable elements, and expression data are organized into modules, with each node label referring to an ontological term. Genomint-GKG provides access to the database in read-only mode through three interfaces: a filter-based explorer, a Cypher query editor, and a conversational assistant. All interfaces follow the same control path. The GSP-GKG instance (Ganoderma Super-Pangenome GKG) combines seven Ganoderma isolates across ten assemblies, comprising 30.1 million nodes and 204.9 million relationships. We tested it on the laccase genomic island because it contains a candidate gene for pathogenicity identified in the G. boninense NJ3 isolate. Cypher queries identified the pan-region of the island, the gene within the laccase family, its pangene, and its expression. The pan-region and the pangene are classified as either shell or core types, depending on the pangenomic partition level, specifically sample or pathogenicity groups, respectively. Of the six laccase genes in the pangene (five assemblies of G. Boninense and one of G. sinense), only three (three assemblies of G. Boninense NJ3 isolates) is overexpressed from the fifth day onwards under growth conditions in the presence of oil palm sawdust. This gene family is present in all seven isolates, with G. sinense carrying it at the same locus. The pathogen may carry a specific allelic form, with variations across the five assemblies, possibly linked to aggressiveness. The AI assistant identifies the candidate laccase when the question specifies where the annotation is located. Each response can be verified with the displayed query. Thus, the new Genomint-GSP-GKG tools offer a glimpse of the significant benefits of an integrated pangenomic approach compared to one based on a reference genome, without replacing the information systems using the latter approach, as these are complementary tools.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.15.774339v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 17, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">G-quadruplex-forming potential at repetitive and recombination-associated loci in Leishmania</h2>
-<p class="paper-authors">Hong, J., Sakura, T., +2 authors, Matsumoto, H.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> A new perspective on the genomic plasticity of Leishmania by studying G-quadruplex formation in repetitive DNA and its influence on recombination and repeat turnover.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Repetitive DNA contributes to the genomic plasticity of Leishmania, but the sequence features shaping its evolution remain poorly understood. Here, we integrated sequence prediction, published G4-seq and replication protein A subunit 1 (RPA1) ChIP-seq profiles, and thioflavin T assays to investigate G-quadruplex (G4)-forming potential at repetitive loci. Predicted G4-forming sequences (PQSs) were more abundant in intergenic regions than in protein-coding gene regions, and PQS and G4-seq analyses highlighted G4-forming potential at selected tandem gene arrays, intragenic repeats, and homologous repeats associated with DNA amplification. Thioflavin T assays supported the folding potential of selected sequences, while RPA1 signals showed local enrichment near intergenic PQSs. These findings support a reciprocal model in which G4 formation may influence recombination and repeat turnover, while duplication and sequence exchange reshape the distribution of G4-forming sequences. The identified loci provide a foundation for testing this interplay between DNA secondary structure and repeat evolution, offering a new perspective on the genomic plasticity of Leishmania.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.17.774740v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, synthetic biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, synthetic biology</span>
-<span class="date">Dec 17, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Bridging protein and nucleic-acid pockets for structure-based small-molecule design</h2>
-<p class="paper-authors">Gao, L., Li, Y., +6 authors, Lu, Z. J.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> We present Nucleic2smol, a Bayesian flow-based framework that transfers supervision from protein-ligand complexes to nucleic-acid binding pockets using shared physicochemical descriptors and learns priors for pocket-conditioned generation.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Deep learning methods for structure-based ligand generation are less developed for nucleic acids than for proteins. The scarcity of nucleic-acid-ligand complex structures limits model training, and protein-specific representations hinder the direct application of existing methods to nucleic-acid targets. Here, we present Nucleic2smol, a Bayesian flow-based framework that transfers supervision from protein-ligand complexes to nucleic-acid binding pockets using shared physicochemical descriptors and learns priors for pocket-conditioned generation through cross-modal distillation of simulated electron-density maps. On curated RNA benchmarks, Nucleic2smol outperformed six baseline generators in retrospective reference-ligand recovery, docking performance, drug-likeness, and synthetic accessibility. We then evaluated generated candidates experimentally against two targets. For the Clivia RNA aptamer, the predominant generated scaffold, 2,4-diphenylquinoline, bound the aptamer pocket and reduced cognate dye fluorescence in solution and in cells, with a measured DC50 of 3.3 M. For the KRAS promoter DNA G-quadruplex, a prioritised candidate reduced thioflavin T fluorescence in a competition assay (DC50, 22.4 M) and reduced transcription in cells. These results demonstrate that knowledge from protein pockets and ligands can be transferred to support structure-based ligand generation for nucleic acids.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.16.774698v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, cancer biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 17, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Fragment-based design and synthesis guided by X-ray screening to identify new lead chemotypes inhibiting ERK2 protein kinase</h2>
-<p class="paper-authors">Gelin, M., Bessin, Y., +10 authors, Busca, R.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> Fragment-based drug discovery using protein x-ray crystallography .</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Fragment-based drug discovery (FBDD) is a method for the identification of efficient starting points for drug discovery programs. X-ray fragment screening has emerged with the gain in data collection and treatment for x-ray crystallography at the different synchrotron worldwide. Herein, we describe the screening of fragment library against extracellular signal-regulated kinase 2 (ERK2) using protein x-ray crystallography. Fragments hits were optimized in potent adenosine triphosphate (ATP) binding pocket with IC50 in the nanomolar range.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.16.774529v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, cancer biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 17, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">A pan-cancer harmonized multi-omic drug response dataset for cell lines, organoids, and xenografts</h2>
-<p class="paper-authors">Jacobson, J., Mahlich, Y., +7 authors, Gosline, S. J.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> We introduce the Cancer Omics and Drug Experimental Response Dataset (CODERData) that includes a fully provenanced set of 18 harmonized datasets comprised of multi-omics and drug response across three types of cancer model systems: cell lines, patient-derived xenografts (PDX), and ex vivo organoid systems.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Computational algorithms have the potential to improve outcome for cancer drug therapy by learning patient-specific patterns in molecular data measurements to predict which drugs are likely to reduce tumor growth. However, development of these algorithms is limited by the scattered state of the current available data for training and validation, and their accuracy is limited by the general focus on only one type of cancer model system. Toward this end, we introduce the Cancer Omics and Drug Experimental Response Dataset (CODERData) that includes a fully provenanced set of 18 harmonized datasets comprised of multi-omics and drug response across three types of cancer model systems: cell lines, patient-derived xenografts (PDX), and ex vivo organoid systems. Data is updated through our federated build process that retrieves and curates data from its original sources and is accessible through the coderdata Python package that enables data download, formatting, splitting, and basic machine learning integration. The datasets can be accessed via our package or by direct download at https://pnnl-compbio.github.io/coderdata/.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.16.773118v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, cancer biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 17, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">OIP5-AS1 Promotes Malignant Progression and Cisplatin Resistance in Oral Squamous Cell Carcinoma Through miR-128-3p-Dependent Ferroptosis Suppression</h2>
-<p class="paper-authors">Gao, H., Chen, J., +6 authors, Wang, L.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> A novel long non-coding RNA OIP5-AS1/miR-128-3p/SLC7A11 regulatory axis that drives ferroptosis evasion and cisplatin resistance in oral squamous cell carcinoma .</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Oral squamous cell carcinoma (OSCC) is a highly aggressive malignancy characterized by poor prognosis and frequent resistance to cisplatin-based chemotherapy. Ferroptosis, an iron-dependent form of regulated cell death, has emerged as a critical mechanism in tumor progression and therapeutic response. However, the regulatory network linking non-coding RNAs to ferroptosis in OSCC remains largely undefined. In this study, we investigated the role of the long non-coding RNA OIP5-AS1 in OSCC progression and cisplatin resistance, focusing on its regulation of miR-128-3p-mediated ferroptosis. OIP5-AS1 expression was significantly upregulated in OSCC tissues, cell lines, and cisplatin-resistant CAL-27/DDP cells, whereas miR-128-3p expression was markedly downregulated. Functional assays demonstrated that OIP5-AS1 promoted proliferation, migration, invasion, and epithelial-mesenchymal transition while inhibiting apoptosis and ferroptosis in OSCC cells. Mechanistically, OIP5-AS1 acted as a competing endogenous RNA to sponge miR-128-3p, thereby relieving repression of its downstream target SLC7A11/xCT. This led to activation of the SLC7A11/xCT-GPX4 axis, suppression of lipid peroxidation, and reduced intracellular ROS and Fe2+ accumulation. Restoration of miR-128-3p reversed OIP5-AS1-induced ferroptosis resistance and attenuated malignant phenotypes both in vitro and in vivo. Moreover, miR-128-3p overexpression re-sensitized cisplatin-resistant OSCC cells by promoting ferroptotic cell death. Collectively, our findings identify a novel OIP5-AS1/miR-128-3p/SLC7A11 regulatory axis that drives ferroptosis evasion and cisplatin resistance in OSCC, highlighting a potential therapeutic target for improving treatment outcomes.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.15.774236v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div><div class="paper" data-keywords="bioinformatics, cancer biology">
-<div class="paper-meta">
-<span class="keyword">bioinformatics, cancer biology</span>
-<span class="date">Dec 17, 2026</span>
-<span class="journal">bioRxiv</span>
-</div>
-<div class="paper-content">
-<h2 class="paper-title">Developmentally informed protein profiling identifies opposing ASCL1/HTR3A and ERBB2/3 signatures associated with biologically and clinically distinct neuroblastoma phenotypes</h2>
-<p class="paper-authors">Sourada, L., Stejskalova, B., +4 authors, Skoda, J.</p>
-<p class="paper-tldr"><strong>TL;DR:</strong> We show that ASCL1-high and ERBB2/3-high states are biologically distinct tumor identities and associated with clinicopathological characteristics in neuroblastoma, and propose a possible transcriptional link between HTR3A and HTR1.</p>
-<div class="paper-abstract">
-<p><strong>Abstract:</strong> Background: Neuroblastoma exhibits remarkable inter- and intratumoral heterogeneity that reflects disrupted developmental programs of the sympathoadrenal lineage. Recent single-cell transcriptomic studies have identified multiple transient cell states during adrenal development. However, whether these developmental identities are recapitulated at the protein level and translated into molecular heterogeneity of neuroblastoma remains unclear. Methods: We systematically profiled 20 developmental markers by immunoblotting across a panel of 20 neuroblastoma cell lines, with a particular focus on ASCL1, HTR3A, ERBB3, and ERBB2. Clinical associations were evaluated in annotated patient datasets, while phenotype-associated traits were assessed using proliferation, migration, clonogenicity, and sphere-formation assays, together with tumorigenicity studies in NSG mice. Finally, BET bromodomain inhibition with JQ1 was used to suppress ASCL1 and assess its biological roles, including effects on HTR3A expression, whereas HTR3A was independently manipulated using RNA interference and lentiviral overexpression. Results: Comprehensive protein profiling revealed two opposing, coordinated expression signatures, the ASCL1-high and ERBB2/3-high states, corresponding to biologically distinct tumor identities and associated with clinicopathological characteristics. Functionally, ASCL1-high neuroblastoma cells exhibited enhanced clonogenicity and sphere-forming capacity, indicating enrichment of stem-like traits, a finding further corroborated by enhanced tumorigenicity in NSG mice. Mechanistically, pharmacological BET bromodomain inhibition selectively impaired sphere-forming capacity in ASCL1-high models, although proliferative responses were not limited to this signature, highlighting a particular vulnerability of the ASCL1-high program. JQ1-mediated ASCL1 suppression was accompanied by a rapid decrease in HTR3A transcripts, supporting a possible transcriptional link between ASCL1 and HTR3A. Remarkably, despite pronounced perturbation of HTR3A transcript levels following pharmacological inhibition, RNA interference, and lentiviral overexpression, no corresponding change in HTR3A immunoreactivity was detected, suggesting tight post-transcriptional buffering of HTR3A protein levels in neuroblastoma cells. Conclusion: Together, these findings provide new insight into the developmental and regulatory mechanisms underlying neuroblastoma heterogeneity and nominate ASCL1 and HTR3A proteins as promising candidates for future patient risk stratification studies.</p>
-<a class="btn dark" href="https://www.biorxiv.org/content/10.64898/2026.12.16.774513v1?rss=1" target="_blank">
-                Read full paper
-                <svg fill="none" style="width: 0.85rem; height: 0.85rem;" viewbox="0 0 11 12" width="11" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"></path>
-</svg>
-</a>
-</div>
-</div>
-</div></section>
-<section class="newsletter-credits">
-<h2>Behind the selection</h2>
-<p>Papers curated daily by my open-source project <a href="https://github.com/felipevzps/paper-trackr" rel="noopener" target="_blank">paper-trackr</a>.<br/>
-        TL;DRs generated with BART-XSum weights from <a href="https://github.com/allenai/scitldr" rel="noopener" target="_blank">SciTLDR</a>.</p>
-</section>
-</main>
-<script>
-    // === EXPAND / COLLAPSE PAPERS ===
-    document.querySelectorAll('.paper').forEach(paper => {
-      paper.addEventListener('click', e => {
-        // Ignora cliques em links
-        if (e.target.closest('a')) return;
+          <input type="checkbox" id="showSummaries" role="switch" aria-label="Show TL;DR summaries" checked/>
+        </label>
+      </div>
+    </div>
 
-        // Ignora clique se houver seleção de texto
-        const selection = window.getSelection();
-        if (selection && selection.toString().length > 0) return;
+    <p id="emptyState" role="status" hidden>No matching papers in this edition. <button type="button">Show all papers</button></p>
+    <section class="papers-list" id="papersList">
+<div class="paper" data-keywords="cancer biology" data-type="journal_article" data-date="2026-12-18"
+     data-id="8002">
+  <div class="paper-meta">
+    <span class="keyword">cancer biology</span>
+    <span class="date">Dec 18, 2026</span>
+    <span class="journal">European radiology experimental</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-8002">Preoperative resection margin status prediction in pancreatic ductal adenocarcinoma: a multi-modal integrative machine learning approach.</button></h2>
+    <p class="paper-authors">Sohaib Naim, Linda Ye, +10 authors, Kyunghyun Sung</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> A radiomics model for predicting resection margin status in pancreatic ductal adenocarcinoma .</p>
+    <div class="paper-abstract" id="text-8002">
+      <p><strong>Abstract:</strong> Pancreatic ductal adenocarcinoma (PDAC) has poor survival and limited durable treatment options. Optimal outcomes are achieved with high-resolution imaging, neoadjuvant chemotherapy (NAC), and surgery as indicated by resection margin status (RMS). This study aimed to develop and validate an integrative radiomics model (IRM) combining clinical, radiologic, and computed tomography (CT)-based radiomics features to predict RMS in PDAC patients following NAC.</p>
+      <div class="paper-actions"><a href="https://pubmed.ncbi.nlm.nih.gov/43210384/" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="cancer biology" data-type="journal_article" data-date="2026-12-16"
+     data-id="7974">
+  <div class="paper-meta">
+    <span class="keyword">cancer biology</span>
+    <span class="date">Dec 16, 2026</span>
+    <span class="journal">Cell reports methods</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7974">Multi-center detection of intestinal tumors via federated learning on gut microbiome data.</button></h2>
+    <p class="paper-authors">Yangyang Sun, Xingyun Chen, +2 authors, Xiaoquan Su</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> A privacy-aware federated learning framework for microbiome-based disease detection of intestinal tumors .</p>
+    <div class="paper-abstract" id="text-7974">
+      <p><strong>Abstract:</strong> Microbiome-based detection of intestinal tumors is challenged by limited single-cohort sample sizes, data privacy restrictions, and pronounced cross-cohort heterogeneity. FedMbio enables collaborative, cross-institutional microbiome-based disease detection by a privacy-aware federated learning framework. Specifically, FedMbio incorporates global prototypes of microbial signatures as shared semantic anchors, guiding normalized alignment of locally learned feature spaces without transmitting patient-level raw data. This design promotes cross-institutional alignment of disease-related representations and attenuates cohort-associated variation in the learned latent space. We applied FedMbio to 3,586 samples collected worldwide across 15 whole-genome sequencing (WGS) datasets and 6 16S rRNA gene amplicon sequencing (16S) datasets. datasets. FedMbio outperformed isolated local training and achieved detection performance comparable to centralized training, with particularly pronounced gains in precancerous adenoma detection. By enabling collaboration without pooling patient-level raw data or harmonizing microbiome features, FedMbio offers a scalable, privacy-aware framework for early intestinal tumor detection.</p>
+      <div class="paper-actions"><a href="https://pubmed.ncbi.nlm.nih.gov/43198528/" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="cancer biology" data-type="journal_article" data-date="2026-12-14"
+     data-id="7944">
+  <div class="paper-meta">
+    <span class="keyword">cancer biology</span>
+    <span class="date">Dec 14, 2026</span>
+    <span class="journal">IEEE reviews in biomedical engineering</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7944">Quantum Machine Learning for Cancer Research Under Real-World Constraints: Noise, Scale and Validation.</button></h2>
+    <p class="paper-authors">Ryuji Hamamoto, Satoshi Takahashi, +15 authors, Mamoru Kato</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> We propose minimum requirements for advancing QML from speculative computation to operational scientific claims, including noise robustness, data-scale alignment, external validation, reproducibility, uncertainty awareness, and protection against information leakage.</p>
+    <div class="paper-abstract" id="text-7944">
+      <p><strong>Abstract:</strong> Quantum machine learning (QML) is an emerging computational paradigm for analyzing complex, high-dimensional biomedical data, but its relevance to cancer research remains largely proof-of-concept. This review examines when QML can become a scientifically credible and practically testable methodology in oncology, organizing the field around three foundational axes: noise, scale, and validation. We first summarize the practical building blocks of QML and emphasize the need to report quantum-side parameters, including qubit number, circuit depth, shot budget, noise characteristics, and error-mitigation strategies, together with classical-side choices such as preprocessing, baseline methods, and hyperparameter search. We then present a task-centric overview of QML applications in cancer research, including multi-omics and single-cell integration, pathology and spatial omics, drug discovery, network and systems biology, and causal or perturbation modeling. Across these areas, we discuss conceptual opportunities and translational barriers. We propose minimum requirements for advancing QML from speculative computation to operational scientific claims, including noise robustness, data-scale alignment, external validation, reproducibility, uncertainty awareness, and protection against information leakage. Finally, we outline a pragmatic 2-5 year roadmap focused on hybrid quantum-classical design, standardized benchmarks, and disease-contextualized validation.</p>
+      <div class="paper-actions"><a href="https://pubmed.ncbi.nlm.nih.gov/43185820/" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="cancer biology" data-type="journal_article" data-date="2026-12-14"
+     data-id="7945">
+  <div class="paper-meta">
+    <span class="keyword">cancer biology</span>
+    <span class="date">Dec 14, 2026</span>
+    <span class="journal">Physics in medicine and biology</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7945">Biophysical model-based deep learning denoising for stabilized IMPULSED dMRI microenvironment parameter fitting.</button></h2>
+    <p class="paper-authors">Li W, Dai Y, +3 authors, Jia X.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> We propose a deep learning-based deep learning model-based model for dMRI signal denoising and improve the robustness of subsequent biophysical model fitting, with potential relevance to low-SNR settings.</p>
+    <div class="paper-abstract" id="text-7945">
+      <p><strong>Abstract:</strong> Objective.Diffusion-weighted MRI (dMRI) is a powerful tool for quantifying cellular microenvironment parameters. However, the inherently low signal-to-noise ratio (SNR) of dMRI can compromise the accuracy and reliability of parameter estimation. This study proposes a biophysical model-based deep learning (DL) denoising framework designed to enhance dMRI signal quality and improve the robustness of subsequent biophysical model fitting, with potential relevance to low-SNR settings such as clinical 1.5 T MRI acquisitions.Approach.A dataset of paired noise-free and Rician-noise-corrupted dMRI signals was generated using the imaging microstructural parameters using limited spectrally edited diffusion (IMPULSED)-dMRI signal model. Three denoising architectures were evaluated: convolutional neural networks (CNNs), multilayer perceptron (MLP), and long short-term memory (LSTM) networks. Denoised signals were then fitted to estimate cell diameter, intracellular volume fraction, and extracellular apparent diffusion coefficient. Performance was assessed using signal-domain mean absolute error (MAE), fitted-parameter MAE, and boundary solution rate in synthetic IMPULSED-dMRI data with known ground-truth parameters and inin vitroevaluation using HeLa and MC38 cell lines.Main results.DL-based processing substantially improved dMRI signal denoising. The MLP and LSTM achieved comparable denoising performance, and both outperformed the CNN. Averaged across all signals, the LSTM reduced denoising MAE from 5.97% to 1.58%. In the subsequent model fitting step, the LSTM produced modest reductions in parameter MAE, fromtofor, from 15.00% to 11.96% for, and fromtofor. The dominant benefit was fitting stabilization, with the overall boundary solution rate reduced from 57.6% to 17.7%. Inin vitroexperiments, relative to experimental references, the LSTM reduced MAE fromtoforand from 7.8 to 5.4 percentage points for, while reducing the mean overall boundary solution rate from 17.7% to 0%.Significance.The proposed framework improves dMRI signal quality and stabilizes subsequent IMPULSED-based microenvironmental parameter fitting. The primary value of this approach is improved fitting reliability under noisy dMRI conditions, with secondary gains in parameter accuracy, and it warrants further validation in heterogeneous tissues andin vivodatasets.</p>
+      <div class="paper-actions"><a href="https://pubmed.ncbi.nlm.nih.gov/43097732/" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="cancer biology" data-type="journal_article" data-date="2026-12-12"
+     data-id="7925">
+  <div class="paper-meta">
+    <span class="keyword">cancer biology</span>
+    <span class="date">Dec 12, 2026</span>
+    <span class="journal">Medical oncology (Northwood, London, England)</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7925">Comparative analysis of machine learning methods for primary selection of diagnostic miRNAs based on small sample size data.</button></h2>
+    <p class="paper-authors">M Y Konoshenko, O E Bryzgunova, E V Shutko, E A Murina, I A Ostaltsev, A A Ilyushchenko, Y M Danilova, S D Gorbunkov, K A Zykov, P P Laktionov</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> A comparative analysis of machine learning methods - LASSO regression, random forest (RF), support vector machine (SVM), and support vector machines (RFE) - to find the best approach for selection of a primary panel of miRNA markers for cancer diagnostics.</p>
+    <div class="paper-abstract" id="text-7925">
+      <p><strong>Abstract:</strong> In cancer diagnostics, machine learning methods are widely used to analyze expression data for a large number of potential markers in small cohorts of cancer and healthy patients. In this study, a comparative analysis of machine learning methods - LASSO regression, random forest (RF), support vector machine (SVM), was performed to reveal the best approach for selection of a oncodiagnostic miRNAs for subsequent verification. The analysis utilized data on circulating miRNA expression in prostate cancer (PC) and lung cancer (LC), as well as healthy donors (HD) considering the statistical characteristics of the samples and feature distributions. Results show the RF approach with prior feature selection using RFE or LASSO yield equal high quality and create stable, interpretable, cost-effective diagnostic panels with minimal risk of overfitting for both studied datasets, characterized by different size, distribution and class unbalance. The initial sets of 61-64 miRNA ratios were reduced to 3-7 the most informative miRNA ratios in marker panels enhancing diagnostic practicality. These findings highlight the potential of integrating regularization and ensemble methods to create interpretable, stable, and cost-effective tools for evidence-based selection of a primary panel of miRNA markers for subsequent verification cancer diagnostics microRNAs panels.</p>
+      <div class="paper-actions"><a href="https://pubmed.ncbi.nlm.nih.gov/43179471/" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="cancer biology" data-type="journal_article" data-date="2026-11-10"
+     data-id="7975">
+  <div class="paper-meta">
+    <span class="keyword">cancer biology</span>
+    <span class="date">Nov 10, 2026</span>
+    <span class="journal">Biochemical and biophysical research communications</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7975">Microplastics (MPs)-associated chemical components are associated with hepatocellular carcinoma (HCC) progression via genomic instability and spatial microenvironment remodeling: A study based on integrated multi-omics analysis.</button></h2>
+    <p class="paper-authors">Yuanyuan Chen, Huikang Yao, +4 authors, Mingqing Wang</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> A study of the liver cancer risk posed by BPA, DBP, DEHP, and other toxic microplastics.</p>
+    <div class="paper-abstract" id="text-7975">
+      <p><strong>Abstract:</strong> Microplastics (MPs) and their toxic components (BPA, DBP, DEHP) pose global health threats, with the liver as primary target. The mechanisms by which MPs may contribute to hepatocellular carcinoma (HCC) progression and spatial microenvironment remodeling remain poorly understood.</p>
+      <div class="paper-actions"><a href="https://pubmed.ncbi.nlm.nih.gov/43033798/" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="bioinformatics, synthetic biology" data-type="preprint" data-date="2026-12-18"
+     data-id="7988" hidden>
+  <div class="paper-meta">
+    <span class="keyword">bioinformatics, synthetic biology</span>
+    <span class="date">Dec 18, 2026</span>
+    <span class="journal">bioRxiv</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7988">SaltEnPep: Sandwich Strategy-based Expression and Systems Biology-guided Evaluation of Saltiness-Enhancing Peptides</button></h2>
+    <p class="paper-authors">Ravindran, R., Andrew, M., +9 authors, Kumar, S.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> We developed SaltEnPep, an integrated synthetic biology and process-engineering platform for producing defined saltiness-enhancing peptides in Escherichia coli.</p>
+    <div class="paper-abstract" id="text-7988">
+      <p><strong>Abstract:</strong> Excess dietary sodium remains a major contributor to hypertension, cardiovascular disease, and renal dysfunction, yet reformulation is difficult because salt simultaneously governs taste, preservation, texture, and processing performance. Saltiness-enhancing peptides could preserve perceived salt intensity at lower sodium concentrations, but conventional recovery from protein hydrolysates requires multiple purification steps, whereas direct recombinant expression of short peptides is limited by degradation, translational stress, and potential truncation during purification. We developed SaltEnPep, an integrated synthetic biology and process-engineering platform for producing defined saltiness-enhancing peptides in Escherichia coli. Two reported peptides, Pep_1 (EDEGEQPRPF) and Pep_2 (NQITKPNDVY), and a tandem fusion, Pep_3 (EDEGEQPRPFNQITKPNDVY), were embedded between Sce VMA1 and Mxe GyrA intein modules carrying chitin-binding domains, creating a dual-intein sandwich architecture designed for affinity purification and tagless peptide release. Molecular validation by NdeI/XhoI restriction analysis and Sanger sequencing of the full expression cassettes confirmed the expected inserts of the 7,338-bp Pep_1 and Pep_2 plasmids and the 7,368-bp Pep_3 plasmid. A Hill-function model linked IPTG concentration, promoter cooperativity, and protein-length-dependent expression capacity, predicting a broad saturation regime and potential expression constraints in the 781-791-residue fusions. SDS-PAGE and anti-CBD immunoblotting detected full-length products near 86 kDa after induction. Sequential optimization of chitin-alginate chromatography identified 5-mm beads, a 10-cm bed, pH 7.5, and 50 mM DTT as the most productive tested conditions, with maximal recovery after 28-29 h. UHPLC supported recombinant peptide recovery with relative purities of 50.8% for Pep_1, 92.7% for Pep_2, and 95.4% for Pep_3. Electronic-tongue profiling showed that all peptide-NaCl combinations shifted toward higher salt-associated responses than NaCl alone, corresponding to increases in the instrument&#x27;s salt-associated score of 77.08%, 68.75%, and 70.83% for Pep_1, Pep_2, and Pep_3, respectively. SaltEnPep therefore connects regulatory modelling, recombinant expression, affinity processing, chemical characterization, and sensory phenotype within a single systems-oriented workflow, providing a modular foundation for microbial production and future food-matrix validation of peptide-enabled sodium-reduction strategies. By treating construct architecture, induction, translation load, cleavage kinetics, product purity, and taste output as coupled design layers, the platform also establishes a quantitative basis for iterative optimization rather than isolated empirical screening across scales. This integration supports future optimization of scalable, food-compatible peptide manufacturing.</p>
+      <div class="paper-actions"><a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774123v1?rss=1" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="bioinformatics, synthetic biology" data-type="preprint" data-date="2026-12-18"
+     data-id="7989" hidden>
+  <div class="paper-meta">
+    <span class="keyword">bioinformatics, synthetic biology</span>
+    <span class="date">Dec 18, 2026</span>
+    <span class="journal">bioRxiv</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7989">DeepGeneFinder: a fast, accurate gene caller for prokaryotes and metagenomes</button></h2>
+    <p class="paper-authors">Zorea, A., Burstein, D.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> We present DeepGeneFinder, a gene caller based on a compact neural network, which predicts start sites of protein-coding genes in DNA more accurately than Prodigal and GeneMarkS-2.</p>
+    <div class="paper-abstract" id="text-7989">
+      <p><strong>Abstract:</strong> Identifying protein-coding genes in DNA is a key step in analyzing prokaryotic genomes and metagenomes. As sequencing expands, accurate, high-throughput gene prediction becomes increasingly important. We present DeepGeneFinder, a gene caller based on a compact neural network. It uses only short windows around each start codon and shares upstream features across overlapping candidates. Across 100 held-out bacterial genomes, it predicted start sites of curated Swiss-Prot proteins more accurately than Prodigal and GeneMarkS-2. It also achieved the highest accuracy on starts mapped experimentally in Escherichia coli. On the CAMI II metagenomic benchmark, F1 reached 0.876, versus 0.861 for MetaGeneMark-2 and 0.846 for metagenomic Prodigal. DeepGeneFinder&#x27;s throughput was 3.7 and 76.3 times that of Prodigal and MetaGeneMark-2, respectively. A faster variant, with accuracy comparable to MetaGeneMark-2, reached 341 Mbp per second, 24 times that of Prodigal. Although trained only on bacteria, the model generalized to archaea. DeepGeneFinder enables accurate annotation and re-annotation of large prokaryotic genome and metagenome collections on a single laptop GPU.</p>
+      <div class="paper-actions"><a href="https://www.biorxiv.org/content/10.64898/2026.12.12.773494v1?rss=1" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="bioinformatics, synthetic biology" data-type="preprint" data-date="2026-12-18"
+     data-id="7990" hidden>
+  <div class="paper-meta">
+    <span class="keyword">bioinformatics, synthetic biology</span>
+    <span class="date">Dec 18, 2026</span>
+    <span class="journal">bioRxiv</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7990">Rapid and robust pairwise genome alignment with high sensitivity</button></h2>
+    <p class="paper-authors">Gonzales-Irribarren, A., Mu, N. T., +2 authors, Hiller, M.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> We present hspZ, a GPU engine for the seed-and-filter stage of LASTZ, which increases GPU utilization and reduces computational overhead, identifying high-scoring segment pairs 50-times faster than KegAlign.</p>
+    <div class="paper-abstract" id="text-7990">
+      <p><strong>Abstract:</strong> Pairwise whole-genome alignments are fundamental for comparative genomics, but generating sensitive, high-quality alignments at scale remains computationally demanding. Here, we present hspZ, a GPU engine for the seed-and-filter stage of LASTZ. Through several algorithmic improvements, including more efficient seed indexing and a two-stage ungapped extension procedure, hspZ increases GPU utilization and reduces computational overhead, identifying high-scoring segment pairs 50-times faster than KegAlign. We integrate hspZ into make_lastz_chains, a containerized Nextflow pipeline that automates high-quality pairwise genome alignment generation. The pipeline combines sensitive alignment parameters with methods that provide robustness to incompletely-masked repeats, improve alignment specificity, and recover additional repeat-overlapping alignments. We show that make_lastz_chains increases alignment coverage across 92 mammalian genomes, with median gains of 1.58% in exons and 3.17% genome-wide, and enables alignments of diverse eukaryotes, including genomes as large as 82 Gb. Finally, we demonstrate its scalability by generating 7,661 pairwise alignments against eight vertebrate T2T references.</p>
+      <div class="paper-actions"><a href="https://www.biorxiv.org/content/10.64898/2026.12.12.773488v1?rss=1" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="bioinformatics, synthetic biology" data-type="preprint" data-date="2026-12-18"
+     data-id="7991" hidden>
+  <div class="paper-meta">
+    <span class="keyword">bioinformatics, synthetic biology</span>
+    <span class="date">Dec 18, 2026</span>
+    <span class="journal">bioRxiv</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7991">IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling</button></h2>
+    <p class="paper-authors">IterMIX Labs Team, Xu, S., Chen, X.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> We introduce IterFold-v0.8, a biomolecular structure predictor that achieves a top-ranked success rate of 77.4% on the FoldBench antibody-antigen benchmark (DockQ [≥] 0.23), compared with 75.6% for IsoDDE and 70.0% for OpenDDE.</p>
+    <div class="paper-abstract" id="text-7991">
+      <p><strong>Abstract:</strong> Protein design and the assembly of cellular machines both depend on the geometry of binding interfaces, yet predicting this geometry accurately from sequence remains challenging. Here we introduce IterFold-v0.8, a biomolecular structure predictor that achieves a top-ranked success rate of 77.4% on the FoldBench antibody-antigen benchmark (DockQ [≥] 0.23), compared with 75.6% for IsoDDE and 70.0% for OpenDDE. IterFold-v0.8 predicts 43.1% of interfaces with high accuracy (DockQ [≥] 0.80), substantially outperforming the other leading models evaluated at this threshold. We used these more accurate interface predictions to guide the de novo design of single-domain antibodies (VHHs) against four challenging human G protein-coupled receptors (GPCR), achieving a first-round hit rate of 56.0% (65 of 116 designs). Binding hit rates were approximately 6 times the published Chai-2 rate for CXCR4 and 20 times that for CXCR6, which lacked an experimental structure at the time of design. Large protein assemblies translate molecular interactions into cellular behavior by coordinating the activities of their constituent proteins in space and time. We therefore extended IterFold-v0.8 to reconstruct large protein assemblies from predicted subcomplexes. Compared with published results from Anthropic&#x27;s Claude-optimized Big mode, IterFold achieved higher global TM-scores for both the p97 double hexamer (0.982 versus 0.54) and the PA28-capped proteasome (0.995 versus 0.69). Its largest reconstruction captured the architecture of a 216-chain clathrin cage (TM-score 0.852) comprising 183,600 residues, 2.61 times the residue count of the largest system tested in the Big mode study. Starting from these reconstructed assemblies could substantially shorten molecular dynamics sampling times, making local virtual-cell simulations computationally feasible. IterFold-v0.8 thus provides a common molecular interaction foundation for protein design and virtual-cell modeling.</p>
+      <div class="paper-actions"><a href="https://www.biorxiv.org/content/10.64898/2026.12.12.769985v1?rss=1" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="bioinformatics, synthetic biology" data-type="preprint" data-date="2026-12-18"
+     data-id="7992" hidden>
+  <div class="paper-meta">
+    <span class="keyword">bioinformatics, synthetic biology</span>
+    <span class="date">Dec 18, 2026</span>
+    <span class="journal">bioRxiv</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7992">Temperature-switchable synthetic transcription factors for tunable gene expression in yeast</button></h2>
+    <p class="paper-authors">Gu, S., Rietdijk, H., +3 authors, Naseri, G.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> We developed temperature-switchable synthetic transcription factors in Saccharomyces cerevisiae by inserting engineered VMA1 inteins at selected cysteine sites in the plant-derived JUB1 DNA-binding domain.</p>
+    <div class="paper-abstract" id="text-7992">
+      <p><strong>Abstract:</strong> Engineering multienzyme pathways requires gene expression systems that combine a common regulatory input with gene-specific control of expression. We developed temperature-switchable synthetic transcription factors (ts-synTFs) in Saccharomyces cerevisiae by inserting engineered VMA1 inteins at selected cysteine sites in the plant-derived JUB1 DNA-binding domain. Varying the intein sequence, insertion site, activation domain, and number of promoter binding sites yielded graded transcriptional outputs. Reporter expression was high at 23 {degrees}C and strongly reduced at 37 {degrees}C. At 23 {degrees}C, the strongest configuration gave 3.3 times the fluorescence of the reporter driven by the constitutive TDH3 promoter. The strains tested showed no severe growth defect. Without adding a chemical inducer, we used the ts-synTFs to control a nine-enzyme pathway that converts tabersonine to vindoline, a plant-derived alkaloid and precursor of the anticancer drugs vinblastine and vincristine. Vindoline production reached 19.6 mg/L at 23 {degrees}C, to our knowledge the highest titer reported for this conversion in yeast shake-flask cultures. The separation of temperature sensing, DNA recognition, and transcriptional output provides a basis for extending this design to other orthogonal DNA-binding domains or programmable regulators such as CRISPR/dCas.</p>
+      <div class="paper-actions"><a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774552v1?rss=1" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="bioinformatics, synthetic biology" data-type="preprint" data-date="2026-12-18"
+     data-id="7993" hidden>
+  <div class="paper-meta">
+    <span class="keyword">bioinformatics, synthetic biology</span>
+    <span class="date">Dec 18, 2026</span>
+    <span class="journal">bioRxiv</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7993">Robust assembly of plant plastomes in yeast for synthetic biology</button></h2>
+    <p class="paper-authors">Meaney, J. S., Walker, E. J. L., +6 authors, Karas, B. J.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> We demonstrate the feasibility and transferability of extending plastome assembly across distantly related photosynthetic eukaryotes, using yeast homologous recombination to assemble complete plastomes in potato and tobacco.</p>
+    <div class="paper-abstract" id="text-7993">
+      <p><strong>Abstract:</strong> Synthetic plastomes represent an emerging frontier in plant engineering, offering the potential to redesign chloroplast function and introduce complex, coordinated genetic modifications with applications in biotechnology, agriculture, and environmental sustainability. However, extensive manipulation of plastid genomes remains a significant technical challenge. Here, we evaluated strategies for assembling complete plastomes in two members of the Solanaceae family, potato (Solanum tuberosum) and tobacco (Nicotiana tabacum), using yeast homologous recombination. Three approaches were investigated: transformation-associated recombination (TAR) cloning, PCR-based assembly, and pre-cloned assembly. While TAR cloning and PCR-based methods were unsuccessful in the respective species, the pre-cloned strategy achieved assembly efficiencies of [≥]90% for both an engineered potato plastome and a redesigned synthetic tobacco plastome. This approach, adapted from a recently established workflow for constructing Phaeodactylum tricornutum chloroplast genomes, demonstrates the feasibility and transferability of extending plastome assembly across distantly related photosynthetic eukaryotes. Successful recovery across yeast and bacterial hosts, together with sustained maintenance of the potato plastome in bacteria, further demonstrates the utility of microbial chassis for iterative plastome engineering. Given the conservation of plastome architecture across plant lineages, this framework is broadly applicable to the assembly of higher plant plastomes. Establishing a reliable method for synthetic plastome assembly represents an important first step toward overcoming the practical barriers to engineering synthetic chloroplasts and, ultimately, synthetic plants.</p>
+      <div class="paper-actions"><a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774653v1?rss=1" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="bioinformatics, synthetic biology" data-type="preprint" data-date="2026-12-18"
+     data-id="7994" hidden>
+  <div class="paper-meta">
+    <span class="keyword">bioinformatics, synthetic biology</span>
+    <span class="date">Dec 18, 2026</span>
+    <span class="journal">bioRxiv</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7994">Characterization of Rare Germline Variants in Brazilian Cancer Cohorts Using AI-Based Analysis Tools</button></h2>
+    <p class="paper-authors">Santos, G. G. C., Gomes, D. H. F., +2 authors, De Souza, J. E. S.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> A method for identifying and characterizing germline variants in Brazilian cancer cohorts using machine learning algorithms implemented by DTreePred.</p>
+    <div class="paper-abstract" id="text-7994">
+      <p><strong>Abstract:</strong> Genetic variant analysis and pathogenicity prediction are fundamental to precision medicine and oncology, guiding cancer diagnosis and treatment strategies. However, established databases and prediction tools often lack representative data from underrepresented populations, such as the Brazilian population, which can lead to imprecise variant interpretation and false clinical evidence. Therefore, the aim of this study was to develop a methodology for identifying and characterizing germline variants in Brazilian cancer cohorts using machine learning algorithms implemented by DTreePred. As a result, eight novel pathogenic germline variants were identified, and four variants from reference literature were reclassified. These findings relied primarily on the performance of DTreePred, whose functional results contrast with those of other algorithms, combined with the use of complementary in silico pathogenicity prediction tools. Integrating these approaches provided broader informational coverage, highlighting the identified variants as potential candidates for clinical actionability. Overall, this study contributes to bridging gaps in Brazilian genomic representation and advances medical genetics in the country, although further investigations are required for full functional validation.</p>
+      <div class="paper-actions"><a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773425v1?rss=1" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="bioinformatics, synthetic biology" data-type="preprint" data-date="2026-12-18"
+     data-id="7995" hidden>
+  <div class="paper-meta">
+    <span class="keyword">bioinformatics, synthetic biology</span>
+    <span class="date">Dec 18, 2026</span>
+    <span class="journal">bioRxiv</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7995">Cell knowledge curation via agent swarms</button></h2>
+    <p class="paper-authors">Silvestri, M., Sigillo, L., +5 authors, Petroni, F.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> A long-horizon AI agent that builds bespoke networks from literature, and show that a swarm of RAGNOs guided by fine-grained instructions can collectively curate molecular interaction networks on demand.</p>
+    <div class="paper-abstract" id="text-7995">
+      <p><strong>Abstract:</strong> Knowledge of how molecules interact within cells is scattered across the scientific literature. Molecular interaction networks aggregate this knowledge into coherent maps of how cells work. Analyses of omics data use them as prior knowledge, for example to infer which signal a cell received or the activity of transcription factors. Expert curators build these networks offline, which leads to three limitations: the networks draw on a small part of the literature, about 2% of the papers that mention at least two human proteins; new findings reach them about three years after publication; and their schema is fixed in advance and may not suit a given analysis. Here we introduce RAGNO (Retrieval Augmented Generation of Networks On-demand), a long-horizon AI agent that builds bespoke networks from literature, and show that a swarm of RAGNOs guided by fine-grained instructions can collectively curate molecular interaction networks on demand. Such a network takes the form that its instruction specifies and is built by searching the literature as it stands on the day of the request. On three established benchmarks, in which only the network changes, networks generated by RAGNO equal or outperform the resources they replace. With its signaling pathways, the ligand that stimulated a cell is identified from gene expression significantly more accurately than with a meta-database of curated resources. RAGNO regulons, the target genes of each transcription factor, perform on par with the best existing collection at identifying which factor was perturbed. The RAGNO network of kinase interactions in EGF signaling recovers up to three times as many experimentally supported interactions as existing resources. On expert-curated pathways, RAGNO recovers more of the curated interactions than any other system that we tested. Nothing in RAGNO is specific to these benchmarks, and a different task needs only a different instruction. This paper opens the way toward the generation of any on-demand literature-curated resource.</p>
+      <div class="paper-actions"><a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773372v1?rss=1" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="bioinformatics, synthetic biology" data-type="preprint" data-date="2026-12-18"
+     data-id="7996" hidden>
+  <div class="paper-meta">
+    <span class="keyword">bioinformatics, synthetic biology</span>
+    <span class="date">Dec 18, 2026</span>
+    <span class="journal">bioRxiv</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7996">Probabilistic inference of high-magnification single-cell images for liquid biopsy microscopy with generative conditional flow matching</button></h2>
+    <p class="paper-authors">Fardisi, A., Saadawy, A. H., +5 authors, Oberai, A. A.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> A conditional flow matching framework that learns from paired images to generate a distribution of plausible human-customized images from each high-throughput input.</p>
+    <div class="paper-abstract" id="text-7996">
+      <p><strong>Abstract:</strong> High-throughput immunofluorescence imaging enables scalable analysis of rare circulating cells but lacks the spatial detail and operator-optimized acquisition of human-customized high-magnification imaging. We developed MagnifAI, a conditional flow matching framework that learns from paired images to generate a distribution of plausible human-customized images from each high-throughput input. Across a heterogeneous held-out test set, inferred images more closely matched true human-customized images than the original inputs according to mean squared error, structural similarity, peak signal-to-noise ratio, and distributional measures. They also improved cell-segmentation agreement and enabled contact classification with high accuracy. Variability among generated samples localized less reliable regions and correlated strongly with reconstruction error. These results establish probabilistic image inference as a promising approach for extending detailed cellular analysis to high-throughput and archived microscopy datasets when direct high-magnification re-imaging is impractical or infeasible.</p>
+      <div class="paper-actions"><a href="https://www.biorxiv.org/content/10.64898/2026.12.17.775012v1?rss=1" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="bioinformatics, synthetic biology" data-type="preprint" data-date="2026-12-18"
+     data-id="7997" hidden>
+  <div class="paper-meta">
+    <span class="keyword">bioinformatics, synthetic biology</span>
+    <span class="date">Dec 18, 2026</span>
+    <span class="journal">bioRxiv</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7997">A Large-Scale Experimental Benchmark of Open-Source Generative Antibody Design Methods</button></h2>
+    <p class="paper-authors">Sledzieski, S., Ismoldayeva, A., +4 authors, Jing, B.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> A wet-lab benchmark that compares six open-source antibody design methods on the shared task of designing nanobodies against 17 therapeutic targets.</p>
+    <div class="paper-abstract" id="text-7997">
+      <p><strong>Abstract:</strong> Generative antibody design methods have proliferated, but comparisons of experimental hit rates are confounded by differences in targets, compute budgets, and binding assays, making community assessment of progress difficult. We introduce a wet-lab benchmark that compares six open-source antibody design methods on the shared task of designing nanobodies against 17 therapeutic targets. We matched the computational and experimental conditions and tested up to 24 designs per panel via surface plasmon resonance (SPR). Of 2,445 designs, 178 bind, with a median apparent KD of 310 nM. The best methods yield binders for up to 15 of the 17 targets and attain per-design success rates up to 13.8%. Across methods, mean ipTM from an independent cofolding model correlates with per-design success rates (r = 0.78) and the fraction of targets with a binder (r = 0.92). We also examined the effects of panel selection on framework usage and sequence diversity, the predicted epitope coverage of binders, and differences in sequence and interface properties between designed and natural VHHs. We release all tested sequences and their sensorgrams for community inspection and reanalysis.</p>
+      <div class="paper-actions"><a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774732v1?rss=1" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="bioinformatics, cancer biology" data-type="preprint" data-date="2026-12-18"
+     data-id="7998" hidden>
+  <div class="paper-meta">
+    <span class="keyword">bioinformatics, cancer biology</span>
+    <span class="date">Dec 18, 2026</span>
+    <span class="journal">bioRxiv</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7998">Aneuploid pq split chromosomes are associated with reduced survival in human cancers</button></h2>
+    <p class="paper-authors">Schukken, K. M., Desai, T. S., +2 authors, Aitken, S. J.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> Aneuploidy is a hallmark of cancer, occurs in 90% of human tumors, and is associated with reduced patient survival. We find that patients with pq split chromosomes showed significantly shorter median survival than those with whole chromosome aneuploids.</p>
+    <div class="paper-abstract" id="text-7998">
+      <p><strong>Abstract:</strong> Aneuploidy is a hallmark of cancer, occurs in 90% of human tumors, and is associated with reduced patient survival. Previously, whole chromosome aneuploidy and arm-level aneuploidy have been considered largely interchangeable, differing only in the degree of imbalance. Here, we define &quot;pq split&quot; as (sub)metacentric chromosomes in which the p and q arms exhibit differing copy numbers. We analyze MSK-MET and TCGA patient cohorts to investigate the effects of pq split chromosomes and whole chromosome aneuploidy on patient overall survival. We find that patients with pq split chromosomes showed significantly shorter median survival than those with whole chromosome aneuploidies. Tumors with a higher number of pq split chromosomes showed lower median survival across multiple cancer types and for the majority of metacentric chromosomes. We also report some exceptions where a specific pq split chromosome is associated with longer median survival than whole chromosome aneuploidy, such as chromosome 16 in breast cancer and chromosome 10 in brain cancers. Overall, the number of pq split chromosomes in tumors is significantly associated with a reduced median patient survival in a pan-cancer analysis.</p>
+      <div class="paper-actions"><a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773391v1?rss=1" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="bioinformatics, cancer biology" data-type="preprint" data-date="2026-12-18"
+     data-id="7999" hidden>
+  <div class="paper-meta">
+    <span class="keyword">bioinformatics, cancer biology</span>
+    <span class="date">Dec 18, 2026</span>
+    <span class="journal">bioRxiv</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7999">Geometric Analysis Reveals Collagen Reticularity as a Prognostic Biomarker in Recurrent and/or Metastatic Head and Neck Squamous Cell Carcinoma</button></h2>
+    <p class="paper-authors">Bouilhol, E., Sudaka, A., +14 authors, Van Obberghen-Schilling, E.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> We identify stromal collagen architecture as a prognostic marker and as a tissue feature associated with primary resistance to anti-PD-1 therapy in advanced HNSCC.</p>
+    <div class="paper-abstract" id="text-7999">
+      <p><strong>Abstract:</strong> Fibrillar collagens are major structural components of the tumor extracellular matrix, yet their spatial organization remains underexploited as a source of clinically relevant biomarkers. We developed ECMQuant, a computational framework combining stain separation, collagen segmentation, deep learning, and quantitative morphological analysis to characterize stromal collagen architecture from routine Hematoxylin, Eosin, Saffron (HES)-stained histological sections. ECMQuant was applied to 1,889 regions of interest from tumors of 188 immunotherapy-naive patients with recurrent and/or metastatic head and neck squamous cell carcinoma (HNSCC) enrolled in the TopNivo trial (NCT03226756). We assessed both objective response (CR/PR versus SD/PD) and primary resistance (PD versus CR/PR/SD). Objective response was not associated with the composite collagen indices, whereas primary resistance was associated with higher directional order and lower reticularity (FDR-adjusted q = 0.0167 for both). Survival analyses showed that low-directional-order/high-reticularity tumors had the most favorable outcomes, whereas high-directional-order/low-reticularity tumors had the poorest survival. In a multivariable Cox model including all 188 patients and adjusting for biopsy site and biopsy type, the unfavorable phenotype was associated with shorter overall survival (HR = 2.67, 95% CI 1.51- 4.72; P = 7.4 x 10[-4]). These findings identify collagen architecture as a prognostic marker and as a tissue feature associated with primary resistance to anti-PD-1 therapy in advanced HNSCC.</p>
+      <div class="paper-actions"><a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773183v1?rss=1" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="bioinformatics, cancer biology" data-type="preprint" data-date="2026-12-18"
+     data-id="8000" hidden>
+  <div class="paper-meta">
+    <span class="keyword">bioinformatics, cancer biology</span>
+    <span class="date">Dec 18, 2026</span>
+    <span class="journal">bioRxiv</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-8000">Systematic dependency mapping identifies novel gene dependencies and clinically tractable targets in small cell lung cancer</button></h2>
+    <p class="paper-authors">Goel, A., Augert, A.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> We identify and uncover novel lineage specific, genetic and transcriptional subset gene dependencies and therapeutic targets for small cell lung cancer (SCLC) .</p>
+    <div class="paper-abstract" id="text-8000">
+      <p><strong>Abstract:</strong> Small cell lung cancer (SCLC) is a devastating neuroendocrine tumor of the lung that accounts for approximately 15% of all lung malignancies. Due to its highly proliferative nature, early and widespread metastatic potential and recalcitrant features, the 5-year overall survival for patients diagnosed with extensive stage SCLC (ES-SCLC) remains below 10%. The addition of immunotherapies to mainstay frontline platinum-based chemotherapy has improved overall survival, with 10-15% of patients exhibiting durable long-term benefits. Recently, DLL3-directed bispecific T cell engagers have extended survival in the maintenance and relapsed setting. Despite these important clinical advances, effective therapeutic treatments still lack for the majority of patients diagnosed with SCLC. Unlike lung adenocarcinoma (LUAD) which harbors actionable oncogenic mutations such as EGFR and KRAS, SCLC is a tumor type that is driven by biallelic loss of the tumor suppressor genes RB1 and TP53, mutations in genes that encode for epigenetic regulators (ERs), NOTCH receptors, cell cycle regulators and amplification and/or overexpression of both oncogenic and lineage specific transcription factors (TFs), none of which are currently targetable with clinical grade inhibitors. While functional genomic and drug screens have yielded novel therapeutic targets, genome-wide efforts have profiled a modest number of SCLC models. Thus, to date, no comprehensive cataloging of gene dependencies for pan-SCLC, genotype and/or transcriptional subtypes has been performed. Here, by mining two of the largest CRISPR-Cas9 screen and analytical datasets spanning thousands of cancer cell lines (Broad and Sanger institutes), we identify known and uncover novel lineage specific, genetic and transcriptional subset gene dependencies and therapeutic targets. The SCLC dependencies can be categorized into several modules: the SCF-SKP2 and neddylation axis, E2F-driven DNA replication, de novo purine and folate metabolism, the mevalonate pathway, and a pronounced and graded requirement for mitochondrial translation and oxidative phosphorylation. Conversely, SCLC is uncoupled from receptor tyrosine kinase, PI3K-AKT-mTOR and adhesion signaling to a degree not seen in other lineages. To identify SCLC-specific vulnerabilities, we further compared SCLC with neuroblastoma and with other neuroendocrine carcinomas. These analyses revealed core set of dependencies shared across neuroendocrine tumors regardless of the cell of origin, for example ASCL1, FDPS and SDHC, and dependencies restricted to SCLC, among them SKP2, E2F3, MAT2A and IPPK. Analysis at the level of individual models shows that the mitochondrial requirement is present across all transcriptional subtypes but more pronounced in POU2F3+ SCLC cell lines and that MYC-family (MYC, MYCL, MYCN) amplification defines a selective requirement for HOPS-complex endolysosomal trafficking. Finally, a covariate-shift transfer-learning framework for synthetic lethal interactions (SLIs) prediction independently recovered CCNE2, SKP2 and E2F3 as partners of RB1 loss, converging on the same displaced cell-cycle requirement, and nominated DNAJC19 as synthetic lethal with low expression of its paralog DNAJC15. Collectively these analyses provide a cross-validated catalog of pan-SCLC, neuroendocrine-shared, subtype and genotype selective dependencies and nominate several targets with existing clinical grade inhibitors. Functional validation in cell based and preclinical models coupled with mechanistic studies will determine the viable nature of such targets, reveal novel biology and pave the way for novel therapeutic strategies.</p>
+      <div class="paper-actions"><a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773388v1?rss=1" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="bioinformatics, cancer biology" data-type="preprint" data-date="2026-12-18"
+     data-id="8001" hidden>
+  <div class="paper-meta">
+    <span class="keyword">bioinformatics, cancer biology</span>
+    <span class="date">Dec 18, 2026</span>
+    <span class="journal">bioRxiv</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-8001">Gold nanoparticles act as a second neutron absorber rather than a nanoscale radiosensitizer in boron neutron capture therapy</button></h2>
+    <p class="paper-authors">Pathak, I., Cheruku, S., +5 authors, Sohn, J. J.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> We show that gold nanoparticles enhance the tumor dose in BNCT at organ and cellular level.</p>
+    <div class="paper-abstract" id="text-8001">
+      <p><strong>Abstract:</strong> Boron uptake in tumors treated with boron neutron capture therapy (BNCT) is heterogeneous. Using gold nanoparticles (GNPs) as an adjunct has been introduced, but dosage of gold added in a BNCT field has not been quantified. This study used TOPAS 3.9 (Geant4 10.7) to test whether GNPs enhance the tumor dose in BNCT at organ and cellular level. The organ-scale model used a tissue phantom, tumor containing 50 ppm or 20 ppm of enriched 10B at 3 cm or 8 cm depth, idealized 1/E epithermal beam both with and without IAEA level contamination, and gold at 5-20 mg Au/g. The cell-scale model used single GNPs (10-50 nm) driven by the tumor particle spectra and by 198Au decay. At 50 ppm boron, gold raised the physical tumor dose during irradiation by 1.8 +/- 0.2%, 3.2 +/- 0.3% and 6.0 +/- 0.4% at 5, 10 and 20 mg Au/g. 197Au capture removed boron dose (-2.7% at 20 mg Au/g) and its capture gammas raised the electron dose (+45%), leaving the relative biological effectiveness (RBE)-weighted dose unchanged (+0.1 +/- 0.3%). After accounting for Au decay within the tumor, the total gain in tumor dose was 5.3-17.7% and in RBE-weighted dose (time-integrated, weight 1.0) 1.1-3.7%. Gold at 20 mg Au/g increased the RBE-weighted tumor dose by 3.8 +/- 0.5% during irradiation and 11.6 +/- 0.6% when the decay was added in at 20 ppm B. Most of the additional prompt electron dose in BNCT is not from photoelectric or Auger emission, but is from 197Au capture gamma. The biggest gain is the 198Au decay dose, which assumes gold retention, and is dependent on the weighting of low-dose-rate dose, so it is reported separately. The gains take 10-20 mg Au/g in the tumor, and the nanoscale hot spot is negligible.</p>
+      <div class="paper-actions"><a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773282v1?rss=1" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+<div class="paper" data-keywords="bioinformatics, synthetic biology" data-type="preprint" data-date="2026-12-17"
+     data-id="7976" hidden>
+  <div class="paper-meta">
+    <span class="keyword">bioinformatics, synthetic biology</span>
+    <span class="date">Dec 17, 2026</span>
+    <span class="journal">bioRxiv</span>
+    
+  </div>
+  <div class="paper-content">
+    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-7976">Interfacial contacts and scores in iterative pocket-directed peptide design with AstroPep</button></h2>
+    <p class="paper-authors">Ma, X., Wang, T., +4 authors, Li, C.</p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> AstroPep-based models of peptide design show changes in local interaction and contact patterns between design rounds, which can obscure changes in overall scores.</p>
+    <div class="paper-abstract" id="text-7976">
+      <p><strong>Abstract:</strong> Generative models can propose peptide sequences and structures for a chosen pocket on a protein surface. The scores used to rank these designs often summarize interactions across the entire protein-peptide interface. When a score improves between design rounds, it can be difficult to tell whether the peptide has gained contacts within the intended pocket or shifted to a different site. We examined 1,600 models from two rounds of peptide design with AstroPep across eight target-epitope systems. In the seven systems with traceable design histories, the set of fixed peptide positions changed after redocking in all 122 usable poses. In three of eight systems, the second-round model with the highest composite score made no contact with the target site. Median Rosetta separation energy and its area-normalized counterpart both fell in two systems (28SD and 9WRI). When each distinct sequence received equal weight, both measures fell only for human CtBP2 (9WRI). Models meeting all four prediction confidence thresholds were obtained only in 28SD. In a selected CtBP2 lineage, the peptide backbone shifted most at the N-terminus. The largest decrease in the local interaction score (6.07 Rosetta energy units) occurred at position 5, where the parent and descendant C atoms were only 0.27 [A] apart. All 11 models of the descendant sequence had lower scores at position 5 than both parent models, but only four also had lower separation energies than both. Local scores and contact patterns reveal changes that overall scores can obscure. Their effects on binding affinity require experimental testing.</p>
+      <div class="paper-actions"><a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774492v1?rss=1" target="_blank" rel="noopener" class="btn dark">Read full paper
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
+        </svg>
+      </a></div>
+    </div>
+  </div>
+</div>
+    </section>
+    <section class="newsletter-credits">
+      <h2>Behind the selection</h2>
+      <p>Papers curated daily by my open-source project <a href="https://github.com/felipevzps/paper-trackr" target="_blank" rel="noopener">paper-trackr</a>.<br/>
+        TL;DRs generated with BART-XSum weights from <a href="https://github.com/allenai/scitldr" target="_blank" rel="noopener">SciTLDR</a>.</p>
+    </section>
+  </main>
 
-        paper.classList.toggle('expanded');
-      });
-    });
-
+  <script>
     const list = document.getElementById('papersList');
     const filterBar = document.getElementById('filterBar');
     const sort = document.getElementById('paperSort');
+    const type = document.getElementById('paperType');
+    const empty = document.getElementById('emptyState');
     const summaries = document.getElementById('showSummaries');
     const areas = new Set(['all']);
+    let area = 'all';
     const papers = Array.from(list.querySelectorAll('.paper'), element => {
-      const topics = element.dataset.keywords.split(',').map(s => s.trim().toLowerCase()).filter(Boolean);
+      const topics = element.dataset.keywords.split(',').map(s => s.trim()).filter(Boolean);
       topics.forEach(topic => areas.add(topic));
-      return {
-        element, topics,
-        date: Date.parse(element.querySelector('.date').textContent)
-      };
+      element.addEventListener('click', event => {
+        if (event.target.closest('a') || (event.detail && window.getSelection()?.toString())) return;
+        const expanded = element.classList.toggle('expanded');
+        element.querySelector('.paper-title button').setAttribute('aria-expanded', expanded);
+      });
+      return {element, topics, ...element.dataset};
     });
 
-    for (const area of areas) {
+    function update() {
+      const kind = type.querySelector(':checked').value;
+      const newest = sort.querySelector(':checked').value === 'new';
+      papers.sort((a,b) => {
+        if (!a.date || !b.date) return Number(!a.date) - Number(!b.date) || a.id-b.id;
+        return (newest ? -1 : 1) * a.date.localeCompare(b.date) || a.id-b.id;
+      });
+      const counts = {all:0, journal_article:0, preprint:0};
+      for (const paper of papers) {
+        const inArea = area === 'all' || paper.topics.includes(area);
+        if (inArea) {
+          counts.all++;
+          if (paper.type === 'journal_article' || paper.type === 'preprint') counts[paper.type]++;
+        }
+        paper.element.hidden = !inArea || (kind !== 'all' && kind !== paper.type);
+        list.appendChild(paper.element);
+      }
+      for (const option of type.querySelectorAll('input[name="kind"]')) {
+        option.closest('label').querySelector('.type-count').textContent = ' (' + counts[option.value] + ')';
+      }
+      empty.hidden = counts[kind] > 0;
+      for (const item of filterBar.children) item.setAttribute('aria-pressed', item.dataset.area === area);
+    }
+
+    // Touch and trackpads scroll natively. Mouse dragging starts only after a threshold.
+    let drag;
+    filterBar.addEventListener('pointerdown', event => {
+      if (event.pointerType !== 'mouse' || event.button !== 0 ||
+          filterBar.scrollWidth <= filterBar.clientWidth) return;
+      drag = {id:event.pointerId, x:event.clientX, left:filterBar.scrollLeft};
+    });
+    filterBar.addEventListener('pointermove', event => {
+      if (!drag || event.pointerId !== drag.id) return;
+      if (!(event.buttons & 1)) { drag = null; return; }
+      const delta = drag.x - event.clientX;
+      if (!filterBar.hasPointerCapture(drag.id)) {
+        if (Math.abs(delta) < 5) return;
+        filterBar.setPointerCapture(drag.id);
+        filterBar.classList.add('dragging');
+      }
+      filterBar.scrollLeft = drag.left + delta;
+    });
+    for (const name of ['pointerup', 'pointercancel', 'lostpointercapture']) {
+      filterBar.addEventListener(name, event => {
+        if (drag?.id !== event.pointerId) return;
+        drag = null;
+        filterBar.classList.remove('dragging');
+      });
+    }
+
+    for (const label of areas) {
       const button = document.createElement('button');
       button.type = 'button';
-      button.textContent = area;
-      button.dataset.umamiEvent = 'newsletter-filter-' + area;
-      button.setAttribute('aria-pressed', area === 'all');
-      button.addEventListener('click', () => {
-        for (const item of filterBar.children) item.setAttribute('aria-pressed', item === button);
-        for (const {element, topics} of papers) {
-          element.hidden = area !== 'all' && !topics.includes(area);
-        }
-      });
+      button.textContent = label;
+      button.dataset.area = label;
+      button.dataset.umamiEvent = 'newsletter-filter-' + label;
+      button.addEventListener('click', () => {area = label; update();});
       filterBar.appendChild(button);
     }
-
-    function sortPapers() {
-      const key = sort.querySelector('input:checked').value;
-      const sorted = papers.slice().sort((a, b) => {
-        if (isNaN(a.date) || isNaN(b.date)) return isNaN(a.date) - isNaN(b.date);
-        return key === 'new' ? b.date - a.date : a.date - b.date;
+    empty.querySelector('button').addEventListener('click', () => {
+      area = 'all';
+      type.querySelector('[value="all"]').checked = true;
+      update();
+      filterBar.firstElementChild.focus();
+    });
+    for (const panel of [sort, type]) {
+      const trigger = panel.querySelector('summary');
+      panel.addEventListener('change', update);
+      panel.addEventListener('toggle', () => {
+        if (panel.open) (panel === sort ? type : sort).open = false;
       });
-      for (const paper of sorted) list.appendChild(paper.element);
+      panel.addEventListener('keydown', event => {
+        if (panel.open && (event.key === 'Escape' ||
+            (event.key === 'Enter' && event.target.matches('input')))) {
+          event.preventDefault();
+          panel.open = false;
+          trigger.focus({preventScroll:true});
+        }
+      });
+      panel.addEventListener('click', event => {
+        if (event.target.matches('input') && event.detail) {
+          panel.open = false;
+          trigger.focus({preventScroll:true});
+        }
+      });
+      panel.addEventListener('focusout', event => {
+        if (event.relatedTarget && !panel.contains(event.relatedTarget)) panel.open = false;
+      });
+      document.addEventListener('click', event => {
+        if (!panel.contains(event.target)) panel.open = false;
+      });
     }
-
     function updateSummaries() {
       list.classList.toggle('hide-summaries', !summaries.checked);
     }
-
-    const sortTrigger = sort.querySelector('summary');
-    function closeSort() {
-      sort.open = false;
-      sortTrigger.focus({preventScroll: true});
-    }
-
-    sort.addEventListener('change', sortPapers);
-    sort.addEventListener('click', event => {
-      if (event.target.matches('input:not(:focus-visible)')) closeSort();
-    });
-    sort.addEventListener('keydown', event => {
-      if (sort.open && (event.key === 'Escape' ||
-          (event.key === 'Enter' && event.target.matches('input')))) {
-        event.preventDefault();
-        closeSort();
-      }
-    });
-    document.addEventListener('click', event => {
-      if (sort.open && !sort.contains(event.target)) sort.open = false;
-    });
-    sort.addEventListener('focusout', event => {
-      if (event.relatedTarget && !sort.contains(event.relatedTarget)) sort.open = false;
-    });
     summaries.addEventListener('change', updateSummaries);
-    sortPapers();
+    type.querySelector('[value="journal_article"]').checked = true;
+    update();
     updateSummaries();
   </script>
 </body>
