@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <title>Home | Felipe Vaz Peres</title>
-  <meta name="description" content="I work at the intersection of machine learning and biology, developing models to improve early cancer detection."/>
+  <meta name="description" content="I work at the intersection of machine learning and biology, developing interpretable models to improve early cancer detection."/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <meta charset="UTF-8"/>
   <link rel="canonical" href="https://felipevzps.codeberg.page/"/>
@@ -11,58 +11,51 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
   <script defer src="https://umami-proxy.felipe-vzps.workers.dev/worker.js" data-website-id="dac15830-c6a0-4446-b682-eff407735a47" data-host-url="https://umami-proxy.felipe-vzps.workers.dev" data-domains="felipevzps.github.io,felipevzps.codeberg.page"></script>
 </head>
-<body>
+<body class="home-page">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 11 12" fill="none">
+      <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
   <!-- LOADING -->
   <div id="loading-overlay">
     <div class="loading-spinner"></div>
   </div>
 
-  <!-- SIDEBAR -->
-  <aside class="sidebar">
-    <div class="sidebar-inner"> 
-      <nav class="nav">
-        <a href="/" data-umami-event="nav-home">FELIPEVZPS</a>
-        <a href="#research" data-umami-event="nav-research">RESEARCH</a>
-        <a href="#hackathon" data-umami-event="nav-hackathon">HACKATHON</a>
-        <a href="newsletter/" data-umami-event="nav-latest-in-science">LATEST IN SCIENCE</a>
-        <a href="#contact" data-umami-event="nav-contact">CONTACT</a>
-      </nav>
-    </div>
-  </aside>
-
   <main class="content">
     
     <!-- HERO SECTION -->
-    <section class="hero">
+    <section id="about" class="hero">
+      <aside class="sidebar hero-sidebar">
+        <div class="sidebar-inner">
+          <nav class="nav">
+            <a href="#about" data-umami-event="nav-about">About</a>
+            <a href="#research" data-umami-event="nav-research">Research</a>
+            <a href="#hackathon" data-umami-event="nav-hackathon">Hackathon</a>
+            <a href="newsletter/" data-umami-event="nav-latest-in-science">Latest in Science</a>
+            <a href="#contact" data-umami-event="nav-contact">Contact</a>
+          </nav>
+        </div>
+      </aside>
       <div class="hero-inner">
-        <h1 class="hero-name"></h1>
-      
         <div class="hero-description">
           <p>
-            I work at the intersection of machine learning and biology, developing models to improve early cancer detection.
+            I work at the intersection of machine learning and biology, developing interpretable models to improve cancer detection and computational approaches to understanding biological complexity.
           </p>
-          <p>
-            I am particularly interested in computational approaches to cancer research, omics, non-coding RNA, and developing efficient & reproducible workflows.
-          </p>
-        </div>
-
-        <div class="hero-footer">
-          <span>DATA SCIENTIST</span>
-          <span>BIOINFORMATICIAN</span>
-          <span>RESEARCHER</span>
         </div>
       </div>
+      <a class="hero-cue" href="#research" data-umami-event="hero-scroll-research">selected research ↓</a>
     </section>
 
     <!-- RESEARCH SECTION -->
     <section id="research" class="section">
-      <h2 class="section-title">RESEARCH</h2>
+      <h2 class="section-title">Research</h2>
 
       <!-- FILTER BAR -->
       <div class="filter-bar" id="researchFilterBar"></div>
 
       <!-- EARLY CANCER DETECTION -->
-      <div class="research-category" data-category="ai-medicine">
+      <div id="ai-medicine" class="research-category" data-category="ai-medicine">
         <!-- RESEARCH HERO -->
         <div class="research-hero">
           <div class="research-hero-image">
@@ -71,17 +64,13 @@
           <div class="research-hero-content">
             <h3 class="research-hero-headline">Decoding cancer patterns through explainable AI</h3>
             <div class="research-hero-description">
-                <p>Machine learning can capture the complex, non-linear relationships underlying cancer risk, but that complexity makes models hard to interpret. For a model to matter clinically, clinicians must be able to understand and trust its predictions.</p>
-                <p>I am particularly interested in transparent models, where the path to a prediction matters as much as the prediction itself. This is the philosophy behind my work at <a href="https://huna.ai/" target="_blank" data-umami-event="link-to-huna">Huna</a>, developing and validating interpretable models for early cancer detection.</p>
+                <p>Cancer risk involves complex, non-linear relationships that machine learning can help capture. These methods offer new possibilities for improving risk estimation and supporting earlier cancer detection.</p>
+                <p>I am particularly interested in transparent models, where the path to a prediction matters as much as the prediction itself. This philosophy guides my work at <a href="https://huna.ai/" target="_blank" data-umami-event="link-to-huna">Huna</a>, where I develop and validate interpretable models for early cancer detection.</p>
             </div>
           </div>
         </div>
 
-        <section class="projects-intro">
-          <div class="projects-intro-container">
-            <h2>Our research at Huna</h2>
-            </div>
-        </section>
+        <h3 class="projects-title">Our research at Huna</h3>
 
         <!-- PROJECT CARDS -->
         <div class="card-grid">
@@ -90,7 +79,7 @@
             <div class="card-image"><img src="assets/cards/1.webp" alt="Multicenter prostate cancer risk stratification - card"/><span class="card-year">[2026]</span></div>
             <div class="card-body">
               <h3>Multicenter prostate cancer risk stratification</h3>
-              <p>We developed a model in a multicenter Brazilian study, demonstrating consistent performance across 421 clinical settings and 10 states.<p/>
+              <p>We developed a model in a multicenter Brazilian cohort, demonstrating consistent performance across 421 clinical settings and 10 states.</p>
               <div class="card-buttons">
                 <a href="https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1994895/full" class="btn white" target="_blank" data-umami-event="btn-paper-psa-model-2026">Paper</a>
               </div>
@@ -112,7 +101,7 @@
       </div>
 
       <!-- SUGARCANE PAN-OMICS -->
-      <div class="research-category" data-category="sugarcane-panomics">
+      <div id="sugarcane-panomics" class="research-category" data-category="sugarcane-panomics">
         <!-- RESEARCH HERO -->
         <div class="research-hero reverse">
           <div class="research-hero-image">
@@ -127,11 +116,7 @@
           </div>
         </div>
 
-        <section class="projects-intro">
-          <div class="projects-intro-container">
-            <h2>Our research at LabBCES</h2>
-            </div>
-        </section>
+        <h3 class="projects-title">Our research at LabBCES</h3>
 
         <!-- PROJECT CARDS -->
         <div class="card-grid">
@@ -157,9 +142,7 @@
                 <a href="https://teses.usp.br/teses/disponiveis/64/64133/tde-22052025-110836/en.html" class="btn white" target="_blank" data-umami-event="btn-thesis-sugarcane-rnaome">Thesis</a>
                 <a href="https://github.com/labbces/sugarcane_RNAome" class="btn dark" target="_blank" data-umami-event="btn-code-sugarcane-rnaome">
                   Code
-                  <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                    <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
+                  <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
                 </a>
               </div>
             </div>
@@ -174,9 +157,7 @@
                 <a href="docs/ISMB2022_FVP_Presentation.pdf" class="btn white" target="_blank" data-umami-event="btn-ismb-talk">Presentation</a>
                 <a href="https://github.com/labbces/SCPT" class="btn dark" target="_blank" data-umami-event="btn-code-scpt">
                   Code
-                  <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                    <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
+                  <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
                 </a>
               </div>
             </div>
@@ -186,7 +167,7 @@
       </div>
 
       <!-- COMPUTATIONAL REPRODUCIBILITY -->
-      <div class="research-category" data-category="computational-reproducibility">
+      <div id="computational-reproducibility" class="research-category" data-category="computational-reproducibility">
         <!-- RESEARCH HERO -->
         <div class="research-hero">
           <div class="research-hero-image">
@@ -203,11 +184,7 @@
           </div>
         </div>
 
-        <section class="projects-intro">
-          <div class="projects-intro-container">
-            <h2>Pipelines I've built/contributed for reproducible research</h2>
-            </div>
-        </section>
+        <h3 class="projects-title">Pipelines I've built/contributed for reproducible research</h3>
 
         <!-- PROJECT CARDS -->
         <div class="card-grid">
@@ -219,9 +196,7 @@
               <div class="card-buttons">
                 <a href="https://github.com/felipevzps/KAPT" class="btn dark" target="_blank" data-umami-event="btn-code-kapt">
                   Code
-                  <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                    <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
+                  <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
                 </a>
               </div>
             </div>
@@ -235,9 +210,7 @@
               <div class="card-buttons">
                 <a href="https://github.com/SantosRAC/transcriptome_microbiome_integration" class="btn dark" target="_blank" data-umami-event="btn-code-tm-integration">
                   Code
-                  <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                    <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
+                  <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
                 </a>
               </div>
             </div>
@@ -251,9 +224,7 @@
               <div class="card-buttons">
                 <a href="https://github.com/SantosRAC/R2C" class="btn dark" target="_blank" data-umami-event="btn-code-r2c">
                   Code
-                  <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                    <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
+                  <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
                 </a>
               </div>
             </div>
@@ -267,9 +238,7 @@
               <div class="card-buttons">
                 <a href="https://github.com/felipevzps/seabed-symphony" class="btn dark" target="_blank" data-umami-event="btn-code-seabed-symphony">
                   Code
-                  <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                    <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
+                  <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
                 </a>
               </div>
             </div>
@@ -283,9 +252,7 @@
               <div class="card-buttons">
                 <a href="https://github.com/labbces/YAATAP" class="btn dark" target="_blank" data-umami-event="btn-code-yaatap">
                   Code
-                  <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                    <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
+                  <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
                 </a>
               </div>
             </div>
@@ -295,14 +262,14 @@
       </div>
 
       <!-- SOFTWARE DEVELOPMENT -->
-      <div class="research-category" data-category="software-development">
+      <div id="software-development" class="research-category" data-category="software-development">
         <!-- RESEARCH HERO -->
         <div class="research-hero reverse">
           <div class="research-hero-image">
             <img src="assets/cover/4.webp" alt="software development - cover"/>
           </div>
           <div class="research-hero-content">
-            <h3 class="research-hero-headline">Open-source tools for science</h3>
+            <h3 class="research-hero-headline">Open-source tools</h3>
             <div class="research-hero-description">
 
                 <p>My path into software development emerged from the biological sciences. Working with massive sequencing datasets, I realized that modern biology demands the ability to design, automate, and scale computational analyses across terabytes of information.</p> 
@@ -312,11 +279,7 @@
           </div>
         </div>
 
-        <section class="projects-intro">
-          <div class="projects-intro-container">
-            <h2>A selection of open-source tools and applications</h2>
-            </div>
-        </section>
+        <h3 class="projects-title">A selection of open-source tools and applications</h3>
 
         <!-- PROJECT CARDS -->
         <div class="card-grid">
@@ -330,9 +293,7 @@
                 <a href="newsletter/index.html" class="btn white" target="_blank" data-umami-event="btn-demo-paper-trackr">Demo</a>
                 <a href="https://github.com/felipevzps/paper-trackr" class="btn dark" target="_blank" data-umami-event="btn-code-paper-trackr">
                   Code
-                  <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                    <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
+                  <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
                 </a>
               </div>
             </div>
@@ -347,9 +308,7 @@
                 <a href="docs/contfree-ngs_2021.pdf" class="btn white" target="_blank" data-umami-event="btn-paper-contfree-ngs">Paper</a>
                 <a href="https://github.com/labbces/ContFree-NGS" class="btn dark" target="_blank" data-umami-event="btn-code-contfree-ngs">
                   Code
-                  <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                    <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
+                  <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
                 </a>
               </div>
             </div>
@@ -361,7 +320,7 @@
 
     <!-- HACKATHON SECTION -->
     <section id="hackathon" class="section">
-      <h2 class="section-title">HACKATHON</h2>
+      <h2 class="section-title">Hackathon</h2>
 
       <div class="card-grid">
         <div class="oa-card">
@@ -373,9 +332,7 @@
               <a href="https://lbb.rsg-brazil.com/sobre" class="btn white" target="_blank" data-umami-event="btn-about-lbb">About</a>
               <a href="https://github.com/Wet-Lab-Sucks" class="btn dark" target="_blank" data-umami-event="btn-code-lbb">
                 Code
-                <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                  <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
+                <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
               </a>
             </div>
           </div>
@@ -390,9 +347,7 @@
               <a href="https://github.com/mendelics/lbb-mendelics-2021" class="btn white" target="_blank" data-umami-event="btn-about-mendelics">About</a>
               <a href="https://github.com/felipevzps/x880rsfvj" class="btn dark" target="_blank" data-umami-event="btn-code-mendelics">
                 Code
-                <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                  <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
+                <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
               </a>
             </div>
           </div>
@@ -414,49 +369,37 @@
 
     <!-- CONTACT -->
     <section id="contact" class="section">
-      <h2 class="section-title">CONTACT</h2>
+      <h2 class="section-title">Contact</h2>
         <div class="contact-list">
 
             <a href="mailto:felipe.vzps@gmail.com" class="contact-row" data-umami-event="contact-email">
                 <span>Email</span>
-                <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                  <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
+                <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
             </a>
             
             <a href="https://www.linkedin.com/in/felipevzps/" target="_blank" class="contact-row" data-umami-event="contact-linkedin">
                 <span>LinkedIn</span>
-                <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                  <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
+                <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
             </a>
 
             <a href="https://github.com/felipevzps" target="_blank" class="contact-row" data-umami-event="contact-github">
                 <span>GitHub</span>
-                <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                  <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
+                <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
             </a>
 
             <a href="https://scholar.google.com/citations?user=jLu_yMIAAAAJ" target="_blank" class="contact-row" data-umami-event="contact-google-scholar">
                 <span>Google Scholar</span>
-                <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                  <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
+                <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
             </a>
         
-            <a href=" https://lattes.cnpq.br/7229062652523810" target="_blank" class="contact-row" data-umami-event="contact-lattes">
+            <a href="https://lattes.cnpq.br/7229062652523810" target="_blank" class="contact-row" data-umami-event="contact-lattes">
                 <span>Currículo Lattes</span>
-                <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                  <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
+                <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
             </a>
            
             <a href="docs/fvp_cv.pdf" target="_blank" class="contact-row" data-umami-event="contact-cv">
                 <span>Curriculum Vitae</span>
-                <svg width="11" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 0.85rem; height: 0.85rem;">
-                  <path d="M1.70985 4.5H7.7804M7.7804 4.5V10.5705M7.7804 4.5L0.780396 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
+                <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
             </a>
 
         </div>
@@ -485,12 +428,13 @@
       btn.textContent = categoryLabels[category] || category;
       btn.dataset.umamiEvent = 'filter-' + category;
       if (index === 0) btn.classList.add('active');
+      btn.setAttribute('aria-pressed', String(index === 0));
       researchFilterBar.appendChild(btn);
     });
 
     // show first category as default
     researchCategories.forEach((cat, i) => {
-      cat.style.display = i === 0 ? 'block' : 'none';
+      cat.hidden = i !== 0;
     });
 
     // change category
@@ -499,8 +443,11 @@
       const selected = e.target.dataset.category;
       document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
       e.target.classList.add('active');
+      document.querySelectorAll('#researchFilterBar .filter-btn').forEach(b => {
+        b.setAttribute('aria-pressed', String(b === e.target));
+      });
       researchCategories.forEach(cat => {
-        cat.style.display = (cat.dataset.category === selected) ? 'block' : 'none';
+        cat.hidden = cat.dataset.category !== selected;
       });
     });
   });

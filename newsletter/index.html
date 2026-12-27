@@ -9,10 +9,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <script defer src="https://umami-proxy.felipe-vzps.workers.dev/worker.js" data-website-id="dac15830-c6a0-4446-b682-eff407735a47" data-host-url="https://umami-proxy.felipe-vzps.workers.dev" data-domains="felipevzps.github.io,felipevzps.codeberg.page"></script>
   <style>
-    /* Match the site's fixed navigation at each breakpoint. */
     .newsletter-container {
       --gutter:clamp(1.5rem,4vw,3rem);
-      margin-top:clamp(8rem,19vh,11rem);
+      margin-top:10rem;
       max-width:var(--content-max-width);
       width:calc(100% - 2 * var(--gutter));
     }
@@ -74,7 +73,7 @@
       #paperSort .sort-options {left:-4rem}
     }
     @media(max-width:768px){
-      .newsletter-container {--gutter:var(--spacing-xl);margin-top:clamp(6.5rem,14vh,8rem)}
+      .newsletter-container {--gutter:var(--spacing-xl);margin-top:12rem}
       .paper-toolbar #filterBar {font-size:1.12rem;gap:0 1.15rem}
       .paper-tools {gap:1.1rem;font-size:.9rem}
       .paper-toolbar {gap:.35rem;padding-bottom:.65rem}
@@ -85,15 +84,15 @@
   </style>
   <noscript><style>.paper-toolbar,#emptyState button{display:none}.paper .paper-abstract{display:block}</style></noscript>
 </head>
-<body>
+<body class="newsletter-page">
   <aside class="sidebar">
     <div class="sidebar-inner">
       <nav class="nav">
-        <a href="../" data-umami-event="nav-home">FELIPEVZPS</a>
-        <a href="../#research" data-umami-event="nav-research">RESEARCH</a>
-        <a href="../#hackathon" data-umami-event="nav-hackathon">HACKATHON</a>
-        <a href="/newsletter/" data-umami-event="nav-latest-in-science">LATEST IN SCIENCE</a>
-        <a href="../#contact" data-umami-event="nav-contact">CONTACT</a>
+        <a href="../#about" data-umami-event="nav-about">About</a>
+        <a href="../#research" data-umami-event="nav-research">Research</a>
+        <a href="../#hackathon" data-umami-event="nav-hackathon">Hackathon</a>
+        <a href="/newsletter/" data-umami-event="nav-latest-in-science">Latest in Science</a>
+        <a href="../#contact" data-umami-event="nav-contact">Contact</a>
       </nav>
     </div>
   </aside>
