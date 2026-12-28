@@ -16,6 +16,21 @@
       max-width:var(--content-max-width);
       width:calc(100% - 2 * var(--gutter));
     }
+    .newsletter-page .top-bar {
+      position:sticky;
+      top:0;
+      z-index:100;
+      padding:clamp(1rem,3vh,2rem) clamp(1.5rem,4vw,3rem);
+      background:var(--color-black);
+    }
+    .newsletter-page .top-bar .sidebar-inner {
+      width:min(var(--content-max-width),calc(100vw - 2 * clamp(1rem,4vw,3rem)));
+      max-width:var(--content-max-width);
+    }
+    .newsletter-page .top-bar-nav {width:100%;align-items:center}
+    .newsletter-page .top-bar-nav .top-bar-name {margin-right:auto;color:var(--color-white)}
+    .newsletter-page .top-bar-nav:has(a:hover) .top-bar-name {color:var(--color-white)}
+    .newsletter-page .top-bar-nav a {font-size:clamp(1.05rem,1.35vw,1.1rem);letter-spacing:0;line-height:1.45}
     .newsletter-intro h1 {
       padding:0 0 clamp(1rem,1.35vw,1.4rem);
       font-size:clamp(2.25rem,4.4vw,3.125rem);
@@ -75,12 +90,15 @@
     }
     @media(max-width:768px){
       .newsletter-container {--gutter:var(--spacing-xl);margin-top:12rem}
+      .newsletter-page .top-bar {padding:1.2rem 1.5rem}
+      .newsletter-page .top-bar-nav {gap:.65rem}
+      .newsletter-page .top-bar-nav a {font-size:.82rem}
       .paper-toolbar #filterBar {font-size:1.12rem;gap:0 1.15rem}
       .paper-tools {gap:1.1rem;font-size:.9rem}
       .paper-toolbar {gap:.35rem;padding-bottom:.65rem}
       .paper-toolbar #filterBar {padding-bottom:.35rem}
     }
-    @media(max-width:520px){.newsletter-container {--gutter:var(--spacing-lg)}}
+    @media(max-width:520px){.newsletter-container {--gutter:var(--spacing-lg)}.newsletter-page .top-bar {padding:1.2rem}}
     @media(max-width:390px){.paper-tools {gap:.7rem;flex-wrap:wrap}}
   </style>
   <noscript><style>#loading-overlay,.paper-toolbar,#emptyState button{display:none}.paper .paper-abstract{display:block}</style></noscript>
@@ -91,12 +109,13 @@
     <img src="../assets/icon/loader.webp" alt="" width="96" height="96">
   </div>
 
-  <aside class="sidebar">
+  <aside class="sidebar top-bar">
     <div class="sidebar-inner">
-      <nav class="nav">
-        <a href="../#about" data-umami-event="nav-about">About</a>
-        <a href="../#research" data-umami-event="nav-research">Research</a>
-        <a href="../#contact" data-umami-event="nav-contact">Contact</a>
+      <nav class="nav top-bar-nav" aria-label="Sections">
+        <a class="top-bar-name" href="../#about" data-umami-event="topbar-home">Felipe Vaz Peres</a>
+        <a href="../#research" data-umami-event="topbar-research">Research</a>
+        <a href="../#hackathon" data-umami-event="topbar-hackathons">Hackathons</a>
+        <a href="../#contact" data-umami-event="topbar-contact">Contact</a>
       </nav>
     </div>
   </aside>
