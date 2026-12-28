@@ -72,8 +72,6 @@ body {
   color: var(--color-black);
 }
 
-@keyframes spin { to { transform: rotate(360deg); } }
-
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(10px); }
   to   { opacity: 1; transform: translateY(0); }
@@ -95,15 +93,6 @@ body {
 #loading-overlay.hidden {
   opacity: 0;
   visibility: hidden;
-}
-
-.loading-spinner {
-  width: 50px;
-  height: 50px;
-  border: 3px solid var(--color-gray-light);
-  border-top-color: var(--color-white);
-  border-radius: 50%;
-  animation: spin 0.8s linear infinite;
 }
 
 /* Navegação */

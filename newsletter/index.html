@@ -4,7 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Latest in Science</title>
-  <link rel="shortcut icon" href="../assets/icon/photo_51.ico" />
+  <link rel="shortcut icon" href="../assets/icon/white_icon.ico" />
+  <link rel="preload" as="image" href="../assets/icon/loader.webp">
   <link rel="stylesheet" href="../style.css" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <script defer src="https://umami-proxy.felipe-vzps.workers.dev/worker.js" data-website-id="dac15830-c6a0-4446-b682-eff407735a47" data-host-url="https://umami-proxy.felipe-vzps.workers.dev" data-domains="felipevzps.github.io,felipevzps.codeberg.page"></script>
@@ -82,9 +83,14 @@
     @media(max-width:520px){.newsletter-container {--gutter:var(--spacing-lg)}}
     @media(max-width:390px){.paper-tools {gap:.7rem;flex-wrap:wrap}}
   </style>
-  <noscript><style>.paper-toolbar,#emptyState button{display:none}.paper .paper-abstract{display:block}</style></noscript>
+  <noscript><style>#loading-overlay,.paper-toolbar,#emptyState button{display:none}.paper .paper-abstract{display:block}</style></noscript>
 </head>
 <body class="newsletter-page">
+  <!-- LOADING -->
+  <div id="loading-overlay">
+    <img src="../assets/icon/loader.webp" alt="" width="96" height="96">
+  </div>
+
   <aside class="sidebar">
     <div class="sidebar-inner">
       <nav class="nav">
@@ -728,6 +734,19 @@
     type.querySelector('[value="journal_article"]').checked = true;
     update();
     updateSummaries();
+  </script>
+
+  <!-- LOADING SCRIPT -->
+  <script>
+    window.addEventListener('load', () => {
+      const loadingOverlay = document.getElementById('loading-overlay');
+      const minTime = 1200;
+
+      setTimeout(() => {
+        loadingOverlay.classList.add('hidden');
+        setTimeout(() => loadingOverlay.remove(), 500);
+      }, Math.max(0, minTime - performance.now()));
+    });
   </script>
 </body>
 </html>
