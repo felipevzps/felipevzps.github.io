@@ -33,7 +33,6 @@
           <nav class="nav">
             <a href="#about" data-umami-event="nav-about">About</a>
             <a href="#research" data-umami-event="nav-research">Research</a>
-            <a href="newsletter/" data-umami-event="nav-latest-in-science">Latest in Science</a>
             <a href="#contact" data-umami-event="nav-contact">Contact</a>
           </nav>
         </div>
@@ -45,7 +44,13 @@
           </p>
         </div>
       </div>
-      <a class="hero-cue" href="#research" data-umami-event="hero-scroll-research">selected research ↓</a>
+      <div class="hero-actions">
+        <a class="hero-cue" href="#research" data-umami-event="hero-scroll-research">selected research ↓</a>
+        <a class="hero-latest" href="newsletter/" data-umami-event="nav-latest-in-science">
+          latest in science
+          <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+        </a>
+      </div>
     </section>
 
     <!-- RESEARCH SECTION -->

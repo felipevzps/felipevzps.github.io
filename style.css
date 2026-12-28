@@ -217,16 +217,50 @@ body {
   line-height: 1.45;
 }
 
-.hero-cue {
+.hero-actions {
   position: absolute;
+  right: 0;
   bottom: 2rem;
   left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+}
+
+.hero-actions > a { pointer-events: auto; }
+
+.hero-latest,
+.hero-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: var(--font-size-xl);
   color: var(--text-ghost);
   text-decoration: none;
   transition: color var(--fast);
 }
 
+.hero-latest:hover,
 .hero-cue:hover { color: var(--color-white); }
+
+.hero-latest .icon {
+  width: 0.95rem;
+  height: 0.95rem;
+}
+
+/* Stack both hero links on the left on narrow screens. */
+@media (max-width: 639px) {
+  .hero-actions {
+    right: auto;
+    left: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+  }
+
+  .hero-latest { order: -1; }
+}
 
 /* Seções */
 #research { padding-top: 4rem; }
