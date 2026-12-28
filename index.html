@@ -24,6 +24,17 @@
     <img src="assets/icon/loader.webp" alt="" width="96" height="96">
   </div>
 
+  <aside class="sidebar top-bar">
+    <div class="sidebar-inner">
+      <nav class="nav top-bar-nav" aria-label="Sections">
+        <a class="top-bar-name" href="#about" data-umami-event="topbar-home">Felipe Vaz Peres</a>
+        <a href="#research" data-umami-event="topbar-research">Research</a>
+        <a href="#hackathon" data-umami-event="topbar-hackathons">Hackathons</a>
+        <a href="#contact" data-umami-event="topbar-contact">Contact</a>
+      </nav>
+    </div>
+  </aside>
+
   <main class="content">
     
     <!-- HERO SECTION -->
@@ -31,8 +42,8 @@
       <aside class="sidebar hero-sidebar">
         <div class="sidebar-inner">
           <nav class="nav">
-            <a href="#about" data-umami-event="nav-about">About</a>
             <a href="#research" data-umami-event="nav-research">Research</a>
+            <a href="#hackathon" data-umami-event="nav-hackathons">Hackathons</a>
             <a href="#contact" data-umami-event="nav-contact">Contact</a>
           </nav>
         </div>
@@ -471,6 +482,15 @@
         setTimeout(() => loadingOverlay.remove(), 500);
       }, Math.max(0, minTime - performance.now()));
     });
+  </script>
+
+  <script>
+    (() => {
+      const bar = document.querySelector('.top-bar');
+      new IntersectionObserver(([hero]) => {
+        bar.classList.toggle('visible', hero.intersectionRatio < 0.2);
+      }, { threshold: 0.2 }).observe(document.getElementById('about'));
+    })();
   </script>
 
   <script src="assets/sounds/hover-sounds.js"></script>
