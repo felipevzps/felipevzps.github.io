@@ -633,6 +633,31 @@ body {
   line-height: 1.45;
 }
 
+/* Shared top bar appearance; page-specific positioning stays below. */
+.sidebar:not(.hero-sidebar).top-bar {
+  padding: clamp(1rem, 3vh, 2rem) clamp(1.5rem, 4vw, 3rem);
+  background: var(--color-black);
+}
+
+.top-bar .top-bar-nav { width: 100%; align-items: center; }
+.top-bar .top-bar-nav .top-bar-name { margin-right: auto; color: var(--color-white); }
+.top-bar .top-bar-nav:has(a:hover) .top-bar-name { color: var(--color-white); }
+.top-bar .top-bar-nav a {
+  font-size: clamp(1.05rem, 1.35vw, 1.1rem);
+  letter-spacing: 0;
+  line-height: 1.45;
+}
+
+@media (max-width: 768px) {
+  .sidebar:not(.hero-sidebar).top-bar { padding: 1.2rem 1.5rem; }
+  .top-bar .top-bar-nav { gap: 0.65rem; }
+  .sidebar:not(.hero-sidebar).top-bar .top-bar-nav a { font-size: 0.82rem; }
+}
+
+@media (max-width: 520px) {
+  .sidebar:not(.hero-sidebar).top-bar { padding-inline: 1.2rem; }
+}
+
 .newsletter-container {
   width: calc(100% - 4rem);
   max-width: var(--content-max-width);
@@ -951,7 +976,6 @@ body {
   position: fixed;
   inset: 0 0 auto;
   z-index: 100;
-  padding-inline: var(--gutter);
   visibility: hidden;
   opacity: 0;
   transform: translateY(-100%);
@@ -960,9 +984,6 @@ body {
 
 .home-page .top-bar.visible { visibility: visible; opacity: 1; transform: none; }
 .home-page .top-bar .sidebar-inner { max-width: var(--page-width); }
-.home-page .top-bar .top-bar-nav { width: 100%; align-items: center; }
-.home-page .top-bar .top-bar-name { margin-right: auto; color: var(--color-white); }
-.home-page .top-bar .top-bar-nav:has(a:hover) .top-bar-name { color: var(--color-white); }
 
 @media (max-width: 768px) {
   .home-page .top-bar {
@@ -972,16 +993,6 @@ body {
   }
 
   .home-page .hero-sidebar { display: none; }
-  .home-page .top-bar .nav { gap: 0.65rem; }
-  .home-page .top-bar .nav a { font-size: clamp(0.65rem, 2.7vw, 0.82rem); }
-}
-
-@media (min-width: 1100px) {
-  .home-page .top-bar .nav a { font-size: clamp(1.167rem, 1.35vw, 1.222rem); }
-}
-
-@media (max-width: 400px) {
-  .home-page .top-bar .nav { gap: 0.9rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

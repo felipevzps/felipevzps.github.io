@@ -20,17 +20,11 @@
       position:sticky;
       top:0;
       z-index:100;
-      padding:clamp(1rem,3vh,2rem) clamp(1.5rem,4vw,3rem);
-      background:var(--color-black);
     }
     .newsletter-page .top-bar .sidebar-inner {
       width:min(var(--content-max-width),calc(100vw - 2 * clamp(1rem,4vw,3rem)));
       max-width:var(--content-max-width);
     }
-    .newsletter-page .top-bar-nav {width:100%;align-items:center}
-    .newsletter-page .top-bar-nav .top-bar-name {margin-right:auto;color:var(--color-white)}
-    .newsletter-page .top-bar-nav:has(a:hover) .top-bar-name {color:var(--color-white)}
-    .newsletter-page .top-bar-nav a {font-size:clamp(1.05rem,1.35vw,1.1rem);letter-spacing:0;line-height:1.45}
     .newsletter-intro h1 {
       padding:0 0 clamp(1rem,1.35vw,1.4rem);
       font-size:clamp(2.25rem,4.4vw,3.125rem);
@@ -90,15 +84,12 @@
     }
     @media(max-width:768px){
       .newsletter-container {--gutter:var(--spacing-xl);margin-top:12rem}
-      .newsletter-page .top-bar {padding:1.2rem 1.5rem}
-      .newsletter-page .top-bar-nav {gap:.65rem}
-      .newsletter-page .top-bar-nav a {font-size:.82rem}
       .paper-toolbar #filterBar {font-size:1.12rem;gap:0 1.15rem}
       .paper-tools {gap:1.1rem;font-size:.9rem}
       .paper-toolbar {gap:.35rem;padding-bottom:.65rem}
       .paper-toolbar #filterBar {padding-bottom:.35rem}
     }
-    @media(max-width:520px){.newsletter-container {--gutter:var(--spacing-lg)}.newsletter-page .top-bar {padding:1.2rem}}
+    @media(max-width:520px){.newsletter-container {--gutter:var(--spacing-lg)}}
     @media(max-width:390px){.paper-tools {gap:.7rem;flex-wrap:wrap}}
   </style>
   <noscript><style>#loading-overlay,.paper-toolbar,#emptyState button{display:none}.paper .paper-abstract{display:block}</style></noscript>
@@ -286,28 +277,6 @@
     <div class="paper-abstract" id="text-8068">
       <p><strong>Abstract:</strong> Acrolein, a highly reactive α,β-unsaturated aldehyde abundant in tobacco smoke and polluted air, is an established environmental carcinogen linked to prostate cancer (PCa). How it promotes PCa at the molecular level, however, remains poorly understood.We built a four-step bioinformatic pipeline drawing on the Comparative Toxicogenomics Database (CTD), The Cancer Genome Atlas (TCGA), and single-cell RNA-seq data (GSE153892) to probe the mechanisms by which acrolein drives PCa.Overlapping 2,608 acrolein-responsive targets with 514 PCa-specific differentially expressed genes yielded 76 candidates. Single-cell analysis showed that acrolein-target signatures are distributed unevenly across cell types, with the strongest enrichment in macrophages. Screening 101 machine-learning algorithms produced a three-gene acrolein-related risk score (ARRS: REXO2, PTGS2, and DES) that predicted disease-free survival not only in the TCGA training cohort but also in two independent cohorts (GSE116918 and MSKCC); ARRS-based stratification further separated tumors with distinct microenvironment architectures. In gain- and loss-of-function experiments, REXO2 acted as an oncogenic effector: knockdown slowed proliferation and wound closure and increased apoptosis, whereas overexpression did the opposite in PC3 and DU145 cells. Acrolein treatment (1 μM, 72 h) boosted proliferation and migration, inhibited apoptosis, and raised REXO2 protein levels. In rescue experiments, silencing REXO2 blunted these malignant phenotypes with or without acrolein, placing REXO2 downstream of acrolein and accounting for part, though not all, of its tumor-promoting activity in PCa.These findings define an acrolein-responsive prognostic signature and identify REXO2 as a downstream effector connecting environmental pollutant exposure to PCa progression.</p>
       <div class="paper-actions"><a href="https://pubmed.ncbi.nlm.nih.gov/43237576/" target="_blank" rel="noopener" class="btn dark">Read full paper
-        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
-          <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
-        </svg>
-      </a></div>
-    </div>
-  </div>
-</div>
-<div class="paper" data-keywords="cancer biology" data-type="journal_article" data-date="2026-12-21"
-     data-id="8039">
-  <div class="paper-meta">
-    <span class="keyword">cancer biology</span>
-    <span class="date">Dec 21, 2026</span>
-    <span class="journal">Cell reports</span>
-    
-  </div>
-  <div class="paper-content">
-    <h2 class="paper-title"><button type="button" aria-expanded="false" aria-controls="text-8039">Metabofon infers tumor metabolomes from transcriptomic signatures to map oncogenic vulnerabilities.</button></h2>
-    <p class="paper-authors">Theodoros Karalis, Aurelien Tripp, +4 authors, George Poulogiannis</p>
-    <p class="paper-tldr"><strong>TL;DR:</strong> We developed Metabofon, a machine learning framework that predicts metabolite levels from gene expression across multiple cancer types, and implemented it as a user-friendly web platform. Using this approach, we reconstructed the metabolic landscape of human tumors in the context of distinct oncogenic alterations.</p>
-    <div class="paper-abstract" id="text-8039">
-      <p><strong>Abstract:</strong> Metabolomics provides a direct functional readout of tumor physiology but lags behind other omics in enabling disease monitoring and prognostication. This limitation stems from the scarcity of large-scale metabolomic datasets and the technical challenges of measuring chemically diverse metabolites with widely varying abundancies. To address this, we developed Metabofon, a machine learning framework that predicts metabolite levels from gene expression across multiple cancer types, and implemented it as a user-friendly web platform. Using this approach, we reconstructed the metabolic landscape of human tumors in the context of distinct oncogenic alterations. Leveraging these predictions, we identified and experimentally validated de novo pyrimidine synthesis as a selective vulnerability in PIK3CA-mutant breast cancer. Overall, this work establishes a scalable framework for inferring metabolomic states from transcriptomic data, enabling metabolic profiling in samples lacking direct measurements and facilitating the discovery of actionable metabolic dependencies in cancer.</p>
-      <div class="paper-actions"><a href="https://pubmed.ncbi.nlm.nih.gov/43222286/" target="_blank" rel="noopener" class="btn dark">Read full paper
         <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none">
           <path d="M2 2h8v8M2 10l8-8" stroke="currentColor" stroke-linecap="round"/>
         </svg>
