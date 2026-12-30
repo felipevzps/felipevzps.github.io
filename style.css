@@ -65,6 +65,92 @@ body {
   color: var(--text-primary);
 }
 
+/* 404 page */
+.not-found-page {
+  --hero-font: clamp(1.05rem, 1.35vw, 1.35rem);
+  min-height: 100vh;
+  min-height: 100dvh;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.not-found-page .sidebar:not(.hero-sidebar).not-found-top-bar {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 100;
+  padding: clamp(1rem, 3vh, 2rem) clamp(1.5rem, 4vw, 3rem);
+  background: var(--color-black);
+}
+
+.not-found-page .not-found-top-bar .sidebar-inner {
+  width: 100%;
+  max-width: var(--content-max-width);
+  margin-inline: auto;
+}
+
+.not-found {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, auto);
+  column-gap: 3rem;
+  row-gap: 1.5rem;
+  align-items: center;
+}
+
+.not-found-mascot {
+  display: grid;
+  grid-row: 1 / span 2;
+}
+
+.not-found-mascot img {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: auto;
+}
+
+.not-found-mascot .happy { visibility: hidden; }
+
+.not-found .hero-description {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.not-found-home {
+  grid-column: 2;
+  justify-self: start;
+}
+
+.not-found:has(.not-found-home:is(:hover, :focus-visible)) .happy { visibility: visible; }
+.not-found:has(.not-found-home:is(:hover, :focus-visible)) .sad { visibility: hidden; }
+
+@media (max-width: 640px) {
+  .not-found-page { padding: 1.5rem; }
+
+  .not-found {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 1.5rem;
+  }
+
+  .not-found-mascot {
+    width: 8rem;
+    grid-row: auto;
+    justify-self: center;
+  }
+
+  .not-found-home {
+    grid-column: 1;
+    justify-self: start;
+  }
+}
+
+@media (max-width: 768px) {
+  .not-found-page .not-found-top-bar { padding: 1.2rem 1.5rem; }
+}
+
+@media (max-width: 520px) {
+  .not-found-page .not-found-top-bar { padding-inline: 1.2rem; }
+}
+
 .newsletter-page { display: block; }
 
 ::selection {
