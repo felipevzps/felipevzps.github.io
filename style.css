@@ -166,6 +166,10 @@ body {
 /* === 3. COMPONENTES === */
 
 /* Loading */
+html:has(#loading-overlay:not(.hidden)) {
+  overflow: hidden;
+}
+
 #loading-overlay {
   position: fixed;
   inset: 0;
